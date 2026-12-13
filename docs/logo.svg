@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B2028" />
+      <stop offset="100%" stop-color="#12151A" />
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0B556" />
+      <stop offset="100%" stop-color="#DE9B35" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="#2A313C" stroke-width="2.5" />
+  <!-- HUD 取景角 -->
+  <path d="M18,30 L18,18 L30,18 M98,18 L110,18 L110,30 M18,98 L18,110 L30,110 M98,110 L110,110 L110,98"
+        fill="none" stroke="#5D79AE" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+  <!-- 雷达细环 -->
+  <circle cx="64" cy="64" r="38" fill="none" stroke="#5D79AE" stroke-width="1.2" opacity="0.3" />
+  <!-- 狙击镜外圈 -->
+  <circle cx="64" cy="64" r="28" fill="none" stroke="url(#amber)" stroke-width="3.6" />
+  <!-- 十字准星 -->
+  <path d="M64,24 L64,41 M64,87 L64,104 M24,64 L41,64 M87,64 L104,64"
+        stroke="url(#amber)" stroke-width="3.6" stroke-linecap="round" />
+  <!-- CT 蓝展开词本 -->
+  <path d="M49,53 L62.5,56.5 L62.5,76 L49,72.5 Z M79,53 L65.5,56.5 L65.5,76 L79,72.5 Z"
+        fill="#5D79AE" fill-opacity="0.28" stroke="#5D79AE" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- 中心焦点 -->
+  <circle cx="64" cy="64" r="3.4" fill="#DE9B35" />
+</svg>

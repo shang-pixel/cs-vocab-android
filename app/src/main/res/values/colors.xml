@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hud_bg">#FF12151A</color>
+    <color name="hud_card">#FF1B2028</color>
+    <color name="hud_amber">#FFDE9B35</color>
+    <color name="hud_ct_blue">#FF5D79AE</color>
+</resources>

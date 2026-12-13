@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 强制深色：不提供 values-night 变体，始终使用暗黑 HUD 主题 -->
+    <style name="Theme.CSVocab" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hud_bg</item>
+        <item name="android:colorBackground">@color/hud_bg</item>
+        <item name="android:colorAccent">@color/hud_amber</item>
+    </style>
+</resources>

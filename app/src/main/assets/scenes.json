@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "mlg-columbus-2016-coldzera-mirage",
+      "event": "MLG Columbus 2016",
+      "player": "coldzera",
+      "team": "Luminosity",
+      "map": "Mirage",
+      "stage": "Semi-final vs Liquid",
+      "weapon": "AWP",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "loopStartMs": 2000,
+      "loopEndMs": 9000,
+      "commentary": "Coldzera is desperate now, he has to make something happen... he jumps — OH MY GOD! An absolutely incredible double kill in mid-air! That is the most spectacular shot of the entire tournament, and the crowd in Columbus is going insane!",
+      "translation": "Coldzera 已经被逼到绝境，他必须做点什么……他起跳了——我的天！空中跳狙双杀，简直不可思议！这是整届赛事最精彩的一枪，哥伦布的观众已经疯了！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "desperate",
+          "forms": [],
+          "phonetic": "/ˈdespərət/",
+          "level": "CET4",
+          "pos": "adj.",
+          "meaning": "绝望的；不顾一切的；极度渴望的",
+          "memoryTip": "de(去掉) + sper(希望) + ate → 希望被拿掉 → 绝望的。画面：被 Liquid 压在 Mirage B 点跳台，coldzera 陷入绝境（desperate），只能搏命起跳盲狙——绝望之下的不顾一切。",
+          "example": "The defending squad made a desperate push to save the match point."
+        },
+        {
+          "word": "absolutely",
+          "forms": [],
+          "phonetic": "/ˈæbsəluːtli/",
+          "level": "CET4",
+          "pos": "adv.",
+          "meaning": "完全地；绝对地；（加强语气）简直",
+          "memoryTip": "CS 英语解说最高频口头禅！absolute(绝对的) + ly。只要出现神仙操作，解说必喊 “absolutely insane / absolutely incredible”——听到它就知道高光名场面来了。",
+          "example": "That mid-air shot was absolutely unbelievable."
+        },
+        {
+          "word": "incredible",
+          "forms": [],
+          "phonetic": "/ɪnˈkredəbl/",
+          "level": "CET4",
+          "pos": "adj.",
+          "meaning": "难以置信的；惊人的",
+          "memoryTip": "in(不) + cred(相信，同 credit 信用) + ible(能…的) → 不能相信的。跳在半空、瞬镜一发双杀——全场观众都不敢相信自己的眼睛，这就是 incredible。",
+          "example": "Luminosity pulled off an incredible comeback from match point down."
+        },
+        {
+          "word": "spectacular",
+          "forms": [],
+          "phonetic": "/spekˈtækjələ(r)/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "壮观的；惊人的；引人注目的",
+          "memoryTip": "spect(看，同 inspect 检视武器 / spectator 观战者) + acular → 值得所有人围观的 → 壮观的。这一枪甚至被 Valve 画成了 Mirage B 点的永久涂鸦，所有 spectator 都在仰望。",
+          "example": "The semi-final delivered a spectacular show for fans worldwide."
+        },
+        {
+          "word": "tournament",
+          "forms": ["tournaments"],
+          "phonetic": "/ˈtʊənəmənt/",
+          "level": "CET6",
+          "pos": "n.",
+          "meaning": "锦标赛；联赛",
+          "memoryTip": "tourn(转，同 turn) + ament → 一轮轮淘汰“转”下去的赛事 → 锦标赛。Major 就是最高规格的 tournament，而这一枪定义了整届赛事。",
+          "example": "Sixteen elite rosters qualified for the Major tournament."
+        },
+        {
+          "word": "insane",
+          "forms": [],
+          "phonetic": "/ɪnˈseɪn/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "疯狂的；惊人的；荒唐的",
+          "memoryTip": "in(不) + sane(神志清醒的) → 失去理智的 → 疯狂的。哥伦布场馆观众席全体起立尖叫，“the crowd is going insane”——全场嗨翻了。",
+          "example": "The arena went completely insane after the jumping double."
+        }
+      ]
+    },
+    {
+      "id": "eleague-boston-2018-cloud9-inferno",
+      "event": "ELEAGUE Major Boston 2018",
+      "player": "Skadoodle",
+      "team": "Cloud9",
+      "map": "Inferno",
+      "stage": "Grand Final vs FaZe",
+      "weapon": "AWP",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "loopStartMs": 1500,
+      "loopEndMs": 8500,
+      "commentary": "Cloud9 have to stay calm under enormous pressure in double overtime... and the bomb is defused! Cloud9 have achieved the impossible! They are your Major champions, a historic victory for North America!",
+      "translation": "双加时，Cloud9 必须在巨大的压力下保持冷静……炸弹拆除了！Cloud9 完成了不可能的任务！他们就是本届 Major 冠军——北美历史性的胜利！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "calm",
+          "forms": [],
+          "phonetic": "/kɑːm/",
+          "level": "CET4",
+          "pos": "adj. / v.",
+          "meaning": "冷静的；平静的；使镇定",
+          "memoryTip": "注意字母 l 不发音，读作 /kɑːm/。联想 Skadoodle 的著名“面瘫脸”：双加时决胜局心跳稳如冰山——calm 到连字母 l 都懒得发音。",
+          "example": "Stay calm and hold the crossfire with your teammate."
+        },
+        {
+          "word": "enormous",
+          "forms": [],
+          "phonetic": "/ɪˈnɔːməs/",
+          "level": "CET4",
+          "pos": "adj.",
+          "meaning": "巨大的；庞大的",
+          "memoryTip": "e(超出) + norm(标准，同 normal 正常) + ous → 超出正常标准的 → 巨大的。Major 决赛决胜图打到双加时，心理压力早已超出 normal 范围——enormous pressure。",
+          "example": "There was enormous pressure on both teams during double overtime."
+        },
+        {
+          "word": "pressure",
+          "forms": [],
+          "phonetic": "/ˈpreʃə(r)/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "压力；压强；迫使",
+          "memoryTip": "press(按压、推进) + ure → 压力。FaZe 银河战舰全员压进包点，Cloud9 顶着压力（under pressure）稳稳拆包；under pressure 是四六级阅读与听力高频短语。",
+          "example": "Under intense pressure, Stewie2K anchored B site alone."
+        },
+        {
+          "word": "achieve",
+          "forms": ["achieved", "achieves", "achieving"],
+          "phonetic": "/əˈtʃiːv/",
+          "level": "CET4",
+          "pos": "v.",
+          "meaning": "实现；达到；赢得（成功）",
+          "memoryTip": "a + chieve(≈ chief 顶端/首领) → 登上顶端。赛前并不被看好的 Cloud9 逆转夺冠——achieve the impossible；名词 achievement 就是 Steam 成就徽章。",
+          "example": "They finally achieved their lifelong dream of lifting a Major trophy."
+        },
+        {
+          "word": "historic",
+          "forms": [],
+          "phonetic": "/hɪˈstɒrɪk/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "有历史意义的；载入史册的",
+          "memoryTip": "六级高频辨析：historic = 具有历史转折意义的（北美史上首个 Major 冠军）；historical = 与历史题材相关的。能被写进 CS 编年史的奇迹才配叫 historic。",
+          "example": "Boston witnessed a historic night for North American esports."
+        },
+        {
+          "word": "victory",
+          "forms": ["victories"],
+          "phonetic": "/ˈvɪktəri/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "胜利；成功",
+          "memoryTip": "vict(征服，同 convict / evict) + ory → 征服之事 → 胜利。拆包读条结束、全场高举 V 字手势，波士顿主场见证北美捧杯。",
+          "example": "The dramatic victory cemented Cloud9's place in Major history."
+        }
+      ]
+    },
+    {
+      "id": "pgl-stockholm-2021-s1mple-nuke",
+      "event": "PGL Major Stockholm 2021",
+      "player": "s1mple",
+      "team": "NAVI",
+      "map": "Nuke",
+      "stage": "Grand Final vs G2",
+      "weapon": "AWP",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "loopStartMs": 1000,
+      "loopEndMs": 8000,
+      "commentary": "s1mple anticipates every single move, he eliminates two with surgical precision, and Natus Vincere are on the verge of claiming the Major! This is a performance that will define his legacy!",
+      "translation": "s1mple 预判了对手的每一步，以手术刀般的精准连杀两人，NAVI 已经站在捧起 Major 奖杯的边缘！这是一场将定义他职业生涯传奇的表现！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "anticipate",
+          "forms": ["anticipates", "anticipated", "anticipating"],
+          "phonetic": "/ænˈtɪsɪpeɪt/",
+          "level": "CET6",
+          "pos": "v.",
+          "meaning": "预期；预料；预判",
+          "memoryTip": "anti(= ante 提前) + cip(抓取，同 capture) + ate → 提前抓在手里 → 预判。s1mple 在对手拉枪前早已提前架死枪线——CS 里的顶级“意识预判”就是 anticipate。",
+          "example": "He anticipated the late flank and secured the entry frag."
+        },
+        {
+          "word": "eliminate",
+          "forms": ["eliminates", "eliminated", "eliminating"],
+          "phonetic": "/ɪˈlɪmɪneɪt/",
+          "level": "CET6",
+          "pos": "v.",
+          "meaning": "消除；淘汰；（比赛中）击杀",
+          "memoryTip": "e(出) + limin(门槛，同 limit) + ate → 踢出门槛之外 → 淘汰、消灭。右上角 Killfeed 连续刷屏就是 eliminate，战队止步淘汰赛也叫 be eliminated。",
+          "example": "NAVI eliminated every opponent without dropping a single map."
+        },
+        {
+          "word": "precision",
+          "forms": [],
+          "phonetic": "/prɪˈsɪʒn/",
+          "level": "CET6",
+          "pos": "n.",
+          "meaning": "精确；精准度",
+          "memoryTip": "pre(提前) + cis(切割，同 scissors 剪刀) + ion → 提前量好精准切下 → 精确。“surgical precision”手术刀般的精准：大狙准星丝毫不差地锁在对手头线。",
+          "example": "His crosshair placement demonstrated extraordinary precision."
+        },
+        {
+          "word": "verge",
+          "forms": [],
+          "phonetic": "/vɜːdʒ/",
+          "level": "CET6",
+          "pos": "n. / v.",
+          "meaning": "边缘；濒临",
+          "memoryTip": "六级必考固定搭配 on the verge of（濒临、即将）。决赛来到冠军点，NAVI 一只脚已经踏在冠军的 verge 上——离一图未丢夺冠只差最后一口气。",
+          "example": "G2 were on the verge of forcing a third map before the comeback."
+        },
+        {
+          "word": "claim",
+          "forms": ["claims", "claimed", "claiming"],
+          "phonetic": "/kleɪm/",
+          "level": "CET4",
+          "pos": "v. / n.",
+          "meaning": "声称；索取；赢得（奖杯、冠军）",
+          "memoryTip": "谐音联想 clam(蛤蜊紧夹)：把属于自己的奖杯牢牢抱进怀里。体育解说高频表达 claim the title / claim the Major = 夺冠；机场行李提取处叫 baggage claim。",
+          "example": "Natus Vincere claimed their first Major title in Stockholm."
+        },
+        {
+          "word": "performance",
+          "forms": ["performances"],
+          "phonetic": "/pəˈfɔːməns/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "表现；表演；性能",
+          "memoryTip": "perform(执行、表现) + ance。赛后 HLTV Rating 就是在评估选手的 performance；同时电脑 FPS“性能”也是 performance，一词双熟。",
+          "example": "s1mple delivered a tournament-best individual performance."
+        },
+        {
+          "word": "legacy",
+          "forms": [],
+          "phonetic": "/ˈleɡəsi/",
+          "level": "CET6",
+          "pos": "n.",
+          "meaning": "遗产；（留给后世的）传奇、历史地位",
+          "memoryTip": "联想 legend(传奇)，leg- 都带着“流传后世”的意象。捧起斯德哥尔摩 Major 奖杯那一刻，s1mple 的历史传奇（legacy）彻底圆满。",
+          "example": "Winning undefeated cemented his legacy among the all-time greats."
+        }
+      ]
+    },
+    {
+      "id": "esl-cologne-2014-olofmeister-overpass",
+      "event": "ESL One Cologne 2014",
+      "player": "olofmeister",
+      "team": "Fnatic",
+      "map": "Overpass",
+      "stage": "Semi-final vs Dignitas",
+      "weapon": "DEFUSE",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "loopStartMs": 1500,
+      "loopEndMs": 8500,
+      "commentary": "The flames are consuming the bombsite, yet olofmeister refuses to hesitate! With extraordinary courage, he makes the ultimate sacrifice to secure a critical round — an immortal moment etched into Counter-Strike history!",
+      "translation": "烈焰正在吞噬包点，但 olofmeister 毫不犹豫！凭借非凡的勇气，他做出终极牺牲拿下了关键一分——一个被永远镌刻进反恐精英史册的不朽瞬间！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "consume",
+          "forms": ["consumes", "consumed", "consuming"],
+          "phonetic": "/kənˈsjuːm/",
+          "level": "CET4",
+          "pos": "v.",
+          "meaning": "消耗；吞噬；烧毁",
+          "memoryTip": "con(全部) + sume(拿取，同 assume / resume) → 全部拿光 → 消耗、吞噬。燃烧瓶的烈火正在吞噬（consuming）整个 B 包点，血量飞速见底！",
+          "example": "Fire quickly consumed the corner around the planted bomb."
+        },
+        {
+          "word": "hesitate",
+          "forms": ["hesitates", "hesitated", "hesitating"],
+          "phonetic": "/ˈhezɪteɪt/",
+          "level": "CET4",
+          "pos": "v.",
+          "meaning": "犹豫；踌躇",
+          "memoryTip": "口诀记忆：he(他) + sit(坐着) + ate → 站在火里还“坐着不动”就是犹豫！但 olofmeister 面对燃烧瓶一毫秒都没 hesitate，直接摁住 E 键强拆。",
+          "example": "Never hesitate when the defuse timer is running out."
+        },
+        {
+          "word": "extraordinary",
+          "forms": [],
+          "phonetic": "/ɪkˈstrɔːdnri/",
+          "level": "CET4",
+          "pos": "adj.",
+          "meaning": "非凡的；意想不到的；极其出色的",
+          "memoryTip": "extra(超出) + ordinary(普通的) → 超出寻常的 → 非凡的。常人见到燃烧瓶都会松手保枪，唯独他展现出非凡胆识——火中强拆封神。",
+          "example": "Pulling off a defuse inside a Molotov takes extraordinary nerve."
+        },
+        {
+          "word": "courage",
+          "forms": [],
+          "phonetic": "/ˈkʌrɪdʒ/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "勇气；胆量",
+          "memoryTip": "词根 cour = cor(心，同 core 核心 / encourage 鼓励) → 内心的力量 → 勇气。在烈焰中顶着只剩个位数血量拆包，这就是实打实的 courage。",
+          "example": "It took immense courage to stay on the bomb until the last tick."
+        },
+        {
+          "word": "sacrifice",
+          "forms": ["sacrifices", "sacrificed", "sacrificing"],
+          "phonetic": "/ˈsækrɪfaɪs/",
+          "level": "CET4",
+          "pos": "n. / v.",
+          "meaning": "牺牲；献出",
+          "memoryTip": "sacr(神圣，同 sacred) + fice(做) → 献祭、牺牲。拆包成功的瞬间人也倒在火海里——用自己一条命的 sacrifice，换来了整队 15:14 赛点。",
+          "example": "He made a selfless sacrifice so his team could reach match point."
+        },
+        {
+          "word": "critical",
+          "forms": [],
+          "phonetic": "/ˈkrɪtɪkl/",
+          "level": "CET4",
+          "pos": "adj.",
+          "meaning": "关键的；危急的；批评的",
+          "memoryTip": "crit(判断、分水岭，同 crisis 危机) + ical → 决定成败的分水岭 → 关键的。游戏里“暴击”也是 critical hit；14:14 天王山局就是最 critical 的一回合。",
+          "example": "Winning that critical round shifted the entire match."
+        },
+        {
+          "word": "immortal",
+          "forms": [],
+          "phonetic": "/ɪˈmɔːtl/",
+          "level": "CET6",
+          "pos": "adj. / n.",
+          "meaning": "不朽的；永垂不朽的；不朽人物",
+          "memoryTip": "im(不) + mort(死亡，同 mortal 凡人) + al → 不会死的 → 不朽的。虽然角色倒在了火里，但 Overpass B 包点那幅“火中拆包”涂鸦让这一幕永远 immortal。",
+          "example": "Valve honored the play with an immortal graffiti on Overpass."
+        }
+      ]
+    },
+    {
+      "id": "dh-london-2015-happy-inferno",
+      "event": "DreamHack Open London 2015",
+      "player": "Happy",
+      "team": "EnVyUs",
+      "map": "Inferno",
+      "stage": "Grand Final vs TSM",
+      "weapon": "DEAGLE",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "loopStartMs": 1000,
+      "loopEndMs": 8000,
+      "commentary": "Happy steps into Banana with a Desert Eagle and unleashes a devastating sequence of headshots! Five consecutive kills through the smoke — it is sheer chaos, completely shattering the enemy momentum in an astonishing ace!",
+      "translation": "Happy 手持沙漠之鹰踏入香蕉道，打出一连串毁灭性的爆头！穿烟五连杀——现场一片混乱，用一场令人震惊的五杀彻底击碎了对手的势头！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "devastating",
+          "forms": [],
+          "phonetic": "/ˈdevəsteɪtɪŋ/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "毁灭性的；极具破坏力的",
+          "memoryTip": "de(向下/彻底) + vast(空旷、荒芜，同 waste) + ating → 扫荡成一片荒芜 → 毁灭性的。一把 700 块沙鹰在香蕉道团灭全副武装的 TSM，破坏力堪称 devastating。",
+          "example": "A single eco-round win can have a devastating effect on enemy economy."
+        },
+        {
+          "word": "sequence",
+          "forms": ["sequences"],
+          "phonetic": "/ˈsiːkwəns/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "连续；一连串；次序",
+          "memoryTip": "sequ(跟随，同 sequel 续集 / consequence 后果) + ence → 一个紧跟一个 → 序列、一连串。一枪接一枪节奏分明的爆头，就是一段完美的 sequence。",
+          "example": "The replay showed the exact sequence of five one-taps."
+        },
+        {
+          "word": "consecutive",
+          "forms": [],
+          "phonetic": "/kənˈsekjətɪv/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "连续不断的；连贯的",
+          "memoryTip": "con(一起) + secut(= sequ 跟随，同 sequence) + ive → 接连不断跟着来的 → 连续的。five consecutive kills = 五连杀；three consecutive Majors = Major 三连冠。",
+          "example": "He landed five consecutive headshots with a Desert Eagle."
+        },
+        {
+          "word": "chaos",
+          "forms": [],
+          "phonetic": "/ˈkeɪɒs/",
+          "level": "CET6",
+          "pos": "n.",
+          "meaning": "混乱；无秩序状态",
+          "memoryTip": "注意读音 /ˈkeɪɒs/（ch 发 /k/）。烟雾弹里枪声大作、TSM 阵型瞬间大乱，解说员也语无伦次——满屏都是 sheer chaos（彻底的混乱）。",
+          "example": "A well-timed flashbang turned the execute into total chaos."
+        },
+        {
+          "word": "shatter",
+          "forms": ["shatters", "shattered", "shattering"],
+          "phonetic": "/ˈʃætə(r)/",
+          "level": "CET6",
+          "pos": "v.",
+          "meaning": "粉碎；打碎；彻底破坏（信心、势头）",
+          "memoryTip": "拟声记忆：“哗啦”一声玻璃碎掉的声音 → shatter。这一波沙鹰翻盘就像一记重锤，直接把对手的心理防线与经济彻底 shatter。",
+          "example": "The unexpected ace shattered the opponents' confidence."
+        },
+        {
+          "word": "momentum",
+          "forms": [],
+          "phonetic": "/məˈmentəm/",
+          "level": "CET6",
+          "pos": "n.",
+          "meaning": "势头；动力；动量",
+          "memoryTip": "来自物理“动量（mv）”，词根 mov(移动，同 move) 的变体。CS 比赛极其讲究“气势/势头”：打出一波连胜或翻盘，就是把 momentum 拉到己方这边。",
+          "example": "Calling a tactical timeout can stop the enemy's momentum."
+        },
+        {
+          "word": "astonishing",
+          "forms": [],
+          "phonetic": "/əˈstɒnɪʃɪŋ/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "令人大为震惊的；惊人的",
+          "memoryTip": "a + ston(≈ thunder 雷击，同 stun 击晕) + ishing → 像被雷劈晕一样 → 震惊的。沙鹰穿烟爆头五杀，连对手都被打懵了——astonishing ace。",
+          "example": "Fans watched in silence at the astonishing pistol-round clutch."
+        }
+      ]
+    },
+    {
+      "id": "blast-paris-2023-zywoo-nuke",
+      "event": "BLAST.tv Paris Major 2023",
+      "player": "ZywOo",
+      "team": "Vitality",
+      "map": "Nuke",
+      "stage": "Grand Final vs GamerLegion",
+      "weapon": "AWP",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "loopStartMs": 3000,
+      "loopEndMs": 10000,
+      "commentary": "ZywOo remains completely composed as Vitality execute a flawless retake! Such a dominant display before a thunderous Paris crowd — we are witnessing a glorious triumph that closes an entire era!",
+      "translation": "Vitality 执行了一次无懈可击的回防，ZywOo 全程沉着冷静！在雷鸣般的巴黎主场观众面前打出如此统治级的表现——我们正在见证一场为整个时代画上句号的辉煌胜利！",
+      "sourceNote": "据经典赛事解说改编，非逐字稿",
+      "words": [
+        {
+          "word": "compose",
+          "forms": ["composes", "composed", "composing"],
+          "phonetic": "/kəmˈpəʊz/",
+          "level": "CET4",
+          "pos": "v.",
+          "meaning": "使镇静；组成；创作（composed adj. 沉着的）",
+          "memoryTip": "com(共同) + pose(放置) → 把情绪稳稳“放”在一起 → 镇静、沉着。巴黎主场万人山呼海啸，ZywOo 依然 stay composed（稳如泰山）。",
+          "example": "Even in a 1v3 clutch, he stays remarkably composed."
+        },
+        {
+          "word": "execute",
+          "forms": ["executes", "executed", "executing"],
+          "phonetic": "/ˈeksɪkjuːt/",
+          "level": "CET6",
+          "pos": "v.",
+          "meaning": "执行；实施；（战术）一波进攻展开",
+          "memoryTip": "ex(出来) + secute(= sequ 跟随，同 consecutive) → 一步步跟进到底 → 执行。CS 术语里最经典的词：A execute = A 点战术爆弹一波执行！",
+          "example": "Vitality executed their textbook A-site retake to perfection."
+        },
+        {
+          "word": "flawless",
+          "forms": [],
+          "phonetic": "/ˈflɔːləs/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "完美的；无瑕疵的",
+          "memoryTip": "flaw(瑕疵、裂纹) + less(无) → 没有一丝瑕疵的。全员满编无伤回防，零失误配合——在 CS 里这就叫 flawless retake。",
+          "example": "Their utility coordination made the defense completely flawless."
+        },
+        {
+          "word": "dominant",
+          "forms": [],
+          "phonetic": "/ˈdɒmɪnənt/",
+          "level": "CET6",
+          "pos": "adj.",
+          "meaning": "占主导地位的；有统治力的",
+          "memoryTip": "domin(主人、统治，同 domain 领域) + ant → 像主人一样统治全场的。整届巴黎 Major 未失一图，ZywOo 荣膺 MVP，堪称最具统治力（dominant）的夺冠之旅。",
+          "example": "Vitality showcased a dominant run throughout the playoffs."
+        },
+        {
+          "word": "witness",
+          "forms": ["witnesses", "witnessed", "witnessing"],
+          "phonetic": "/ˈwɪtnəs/",
+          "level": "CET4",
+          "pos": "v. / n.",
+          "meaning": "目击；见证；目击者",
+          "memoryTip": "wit(知道、智慧) + ness → 亲眼知晓的人 → 见证者/见证。2023 巴黎 Major 是 CS:GO 时代的最后一届 Major，现场观众共同 witnessing 历史落幕。",
+          "example": "Millions of viewers witnessed the final CS:GO Major championship."
+        },
+        {
+          "word": "triumph",
+          "forms": ["triumphs", "triumphed"],
+          "phonetic": "/ˈtraɪʌmf/",
+          "level": "CET6",
+          "pos": "n. / v.",
+          "meaning": "伟大胜利；凯旋；大获成功",
+          "memoryTip": "源自古罗马将军凯旋仪式，巴黎地标凯旋门（Arc de Triomphe）就是同源词！在巴黎拿下 Major 夺冠，字面意义上的 triumph（凯旋）。",
+          "example": "Lifting the trophy in Paris was the ultimate triumph for Vitality."
+        },
+        {
+          "word": "era",
+          "forms": ["eras"],
+          "phonetic": "/ˈɪərə/",
+          "level": "CET4",
+          "pos": "n.",
+          "meaning": "时代；纪元",
+          "memoryTip": "CS 电竞圈天天挂在嘴边的词：Astralis era（A 队王朝）、CS:GO era（CS:GO 时代）。短短 3 个字母，四六级作文和阅读必用核心词。",
+          "example": "The Paris Major marked the glorious finale of the CS:GO era."
+        }
+      ]
+    }
+  ]
+}
