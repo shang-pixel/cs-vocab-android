@@ -2,16 +2,22 @@
 
 All notable changes to **CS Vocab (`cs-vocab-android`)** are documented in this file.
 
+## [2.0.0] - 2026-12-13
+
+### Added
+- **12 场 CS 经典 + 近五年（2021–2025）新名场面与 92 词零重复词库**：
+  - 新增 2024 上海 Major `donk` Mirage 1v5、2025 奥斯汀 Major `ZywOo` Inferno、2024 卡托维兹 `donk` Anubis、2024 哥本哈根首届 CS2 Major `jL` Ancient、2022 里约 Major `Jame` Dust2、2022 安特卫普 Major `ropz` Nuke 等近五年新解说语料。
+  - 打破仅限解说词的边界，系统覆盖 **解说原词（62 词）+ 地图报点词（19 词：Palace / Connector / Jungle / Canal / Temple / Vent / Ramp / Lobby / Arch / Boiler 等）+ 战队名词（11 词：Vitality / Spirit / Liquid / HEROIC / Eternal / FURIA / Imperial / Complexity / Legacy / Passion / Aurora）**。
+- **听解说填空模式（Cloze Test）**：
+  - 顶部嵌入 Media3 播放器循环名场面片段，支持一键切换「静音 / 原声」与重播；中部实时挖空四六级核心词；底部 4 个大尺寸拇指友好战术选项按钮。
+  - 选对触发轻微震动反馈 + 选项变绿 + `SoundPool` 播放内置 `res/raw/headshot.mp3` 爆头音效；选错触发强双段震动 + 绿色高亮正解 + 自动加入残局错题本。
+- **3D 翻转闪卡模式（Flashcard）**：
+  - 支持左右滑动切词，点击触发 3D Y 轴翻转动画；正面展示按地图色系定制的 CS2 战术雷达视觉图与单词音标，背面展示中文释义、高亮原句、联想记忆法与「一键看原片」跳转按钮。
+- **Room 数据库本地持久化（`CsVocabDatabase`）**：
+  - 持久化每个单词的学习状态（未学 / 复习中·残局 / 已斩杀）、名场面状态与每日学习统计（今日学习、今日斩杀、填空爆头率、连续打卡天数与近 7 日活跃趋势），彻底杀进程重启零丢失。
+- **轻量可直装 APK**：启用 R8 混淆与资源压缩并自动签名，安装包缩减至约 **2.4 MB**。
+
 ## [1.0.0] - 2026-12-13
 
 ### Added
-- **CS2 暗黑战术 HUD 强制深色主题**：精准还原 `#12151A` 深色背景、`#1B2028` 战术卡片、`#DE9B35` 琥珀橙高亮与 `#5D79AE` CT 蓝辅助色，配合竖屏单手 3-Tab `NavigationBar`。
-- **名场面精听（Tab 1）**：
-  - 16:9 固定比例 **AndroidX Media3 (ExoPlayer)** 视频播放器，支持播放/暂停、纤细战术 HUD 进度条拖动、CT 蓝 **A-B 片段循环**与 `0.75x / 1.0x / 1.25x` 倍速切换。
-  - **Killfeed（击杀播报）** 信息条，实时联动赛事、选手、武器、地图与掌握状态边框色。
-  - 英文解说原句使用现代 Compose `LinkAnnotation.Clickable` 将四六级核心词（含时态/复数变形）琥珀橙高亮，点击弹出 `ModalBottomSheet` 展示国际音标、CET-4/6 等级、中文释义、**名场面联想记忆法**与例句跟读。
-  - 支持盲听模式（一键隐藏/显示中文译文）、左右手势滑动切换名场面与悬浮「斩杀 / 残局」双态操作栏。
-- **战术刷词（Tab 2）**：支持「翻卡精刷」与「盲狙四选一」双刷词模式、残局优先 / CET-4 / CET-6 筛选与连杀徽章（`2K DOUBLE` ~ `ACE`）。
-- **错题/词库（Tab 3）**：内置词汇斩杀率 HUD 统计卡（四级/六级分项进度条）、实时关键词检索（词形/释义/选手/地图）、状态与等级双维度过滤，并支持从词卡一键跳转至原名场面精听。
-- **离线原生发音**：集成 Android `TextToSpeech`（美式英语），支持单词、例句与整句解说一键离线朗读。
-- **内置 6 场 CS Major 经典名场面与 40 个四六级核心词**（`assets/scenes.json`）与完整 JUnit 单元测试校验。
+- 首个开源版本：CS2 暗黑战术 HUD 强制深色主题、Media3 16:9 精听播放器、Killfeed 击杀播报条、琥珀橙点击高亮解说与 `ModalBottomSheet` 记忆抽屉、离线原生 TTS 发音及 6 场基础名场面。

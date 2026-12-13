@@ -1,4 +1,4 @@
-name: Android CI & Debug APK
+name: Android CI & Release APK
 
 on:
   push:
@@ -9,7 +9,7 @@ on:
 
 jobs:
   build-and-test:
-    name: Unit Test, Lint & Build APK
+    name: Unit Test, Lint & Build Lightweight APK
     runs-on: ubuntu-latest
 
     steps:
@@ -34,12 +34,12 @@ jobs:
       - name: Run Android Lint
         run: ./gradlew :app:lintDebug --stacktrace
 
-      - name: Assemble Debug APK
-        run: ./gradlew :app:assembleDebug --stacktrace
+      - name: Assemble Lightweight Signed Release APK
+        run: ./gradlew :app:assembleRelease --stacktrace
 
-      - name: Upload Debug APK Artifact
+      - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: CS-Vocab-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: CS-Vocab-release-apk
+          path: app/build/outputs/apk/release/app-release.apk
           retention-days: 30

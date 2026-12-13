@@ -27,6 +27,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.csvocab.app.data.CetLevel
 import com.csvocab.app.data.MasteryStatus
+import com.csvocab.app.data.WordCategory
 
 /** CS2 暗黑战术 HUD 强制深色配色表 */
 object Hud {
@@ -36,7 +37,7 @@ object Hud {
     val Amber = Color(0xFFDE9B35)
     val CtBlue = Color(0xFF5D79AE)
     val TRed = Color(0xFFC9483C)
-    val SuccessGreen = Color(0xFF4CAF7D)
+    val SuccessGreen = Color(0xFF38B26E)
     val TextPrimary = Color(0xFFE6E8EB)
     val TextSecondary = Color(0xFF8B94A3)
     val Line = Color(0xFF2A313C)
@@ -123,21 +124,41 @@ fun LevelBadge(level: CetLevel, compact: Boolean = false) {
 }
 
 @Composable
+fun CategoryBadge(category: WordCategory) {
+    val color = when (category) {
+        WordCategory.COMMENTARY -> Hud.Amber
+        WordCategory.CALLOUT -> Hud.CtBlue
+        WordCategory.TEAM -> Hud.SuccessGreen
+    }
+    Text(
+        text = category.label,
+        color = color,
+        fontSize = 10.sp,
+        fontWeight = FontWeight.Bold,
+        modifier = Modifier
+            .clip(RoundedCornerShape(3.dp))
+            .background(color.copy(alpha = 0.14f))
+            .border(1.dp, color.copy(alpha = 0.55f), RoundedCornerShape(3.dp))
+            .padding(horizontal = 6.dp, vertical = 2.dp),
+    )
+}
+
+@Composable
 fun StatusBadge(status: MasteryStatus) {
     val c = when (status) {
-        MasteryStatus.KILLED -> Hud.Amber
+        MasteryStatus.KILLED -> Hud.SuccessGreen
         MasteryStatus.CLUTCH -> Hud.CtBlue
         MasteryStatus.NEW -> Hud.TextSecondary
     }
     Text(
-        text = status.label,
+        text = status.shortLabel,
         color = c,
         fontSize = 10.sp,
         fontWeight = FontWeight.Bold,
         modifier = Modifier
             .clip(RoundedCornerShape(3.dp))
-            .background(c.copy(alpha = 0.12f))
-            .border(1.dp, c.copy(alpha = 0.8f), RoundedCornerShape(3.dp))
+            .background(c.copy(alpha = 0.14f))
+            .border(1.dp, c.copy(alpha = 0.75f), RoundedCornerShape(3.dp))
             .padding(horizontal = 6.dp, vertical = 2.dp),
     )
 }

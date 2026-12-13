@@ -3,6 +3,8 @@
 
     <!-- 在线播放名场面视频片段 -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 战术刷词选对/选错震动触觉反馈 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
         android:allowBackup="true"

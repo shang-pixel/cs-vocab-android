@@ -8,6 +8,7 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.withStyle
 import com.csvocab.app.data.VocabWord
 import com.csvocab.app.ui.theme.Hud
 
@@ -18,8 +19,7 @@ data class WordMatch(
 )
 
 /**
- * 纯 Kotlin 词汇匹配算法（支持词形变化、忽略大小写、全词边界、最长非重叠优先），
- * 抽离为顶层函数方便 JVM 单元测试。
+ * 纯 Kotlin 词汇匹配算法（支持词形变化、忽略大小写、全词边界、最长非重叠优先）。
  */
 fun findWordMatches(text: String, words: List<VocabWord>): List<WordMatch> {
     if (text.isEmpty() || words.isEmpty()) return emptyList()
@@ -56,7 +56,7 @@ fun findWordMatches(text: String, words: List<VocabWord>): List<WordMatch> {
 }
 
 /**
- * 将解说原句构建为带 LinkAnnotation.Clickable（Compose 现代替代 ClickableText）的 AnnotatedString，
+ * 将解说原句构建为带 LinkAnnotation.Clickable 的 AnnotatedString，
  * 四六级核心词汇以琥珀橙 #DE9B35 高亮并支持点击弹出详情抽屉。
  */
 fun buildCommentaryAnnotatedString(
@@ -101,3 +101,66 @@ fun buildCommentaryAnnotatedString(
         }
     }
 }
+
+/**
+ * 听解说填空模式（Cloze Test）专用文本构建器：
+ * - 未作答时，将目标词替换为醒目的琥珀橙战术挖空槽 `[ ______ ]`
+ * - 作答后，自动填回原句中的准确词形并按对错标绿/标橙高亮
+ */
+fun buildClozeAnnotatedString(
+    commentary: String,
+    targetWord: VocabWord,
+    answered: Boolean,
+    isCorrect: Boolean,
+): AnnotatedString {
+    val matches = findWordMatches(commentary, listOf(targetWord))
+    if (matches.isEmpty()) {
+        return AnnotatedString(commentary)
+    }
+    return buildAnnotatedString {
+        var cursor = 0
+        matches.forEach { hit ->
+            if (hit.start > cursor) {
+                append(commentary.substring(cursor, hit.start))
+            }
+            if (!answered) {
+                withStyle(
+                    SpanStyle(
+                        color = Hud.Amber,
+                        fontWeight = FontWeight.ExtraBold,
+                        background = Hud.Amber.copy(alpha = 0.20f),
+                    )
+                ) {
+                    append(" [ ________ ] ")
+                }
+            } else {
+                val fillColor = if (isCorrect) Hud.SuccessGreen else Hud.Amber
+                withStyle(
+                    SpanStyle(
+                        color = fillColor,
+                        fontWeight = FontWeight.ExtraBold,
+                        background = fillColor.copy(alpha = 0.20f),
+                        textDecoration = TextDecoration.Underline,
+                    )
+                ) {
+                    append(commentary.substring(hit.start, hit.end))
+                }
+            }
+            cursor = hit.end
+        }
+        if (cursor < commentary.length) {
+            append(commentary.substring(cursor))
+        }
+    }
+}
+
+/** 闪卡背面：纯高亮标注当前单词的解说原句 */
+fun buildSingleWordHighlight(
+    commentary: String,
+    targetWord: VocabWord,
+): AnnotatedString = buildClozeAnnotatedString(
+    commentary = commentary,
+    targetWord = targetWord,
+    answered = true,
+    isCorrect = false,
+)

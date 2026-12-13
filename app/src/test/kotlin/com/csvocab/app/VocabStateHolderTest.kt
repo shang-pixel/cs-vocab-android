@@ -2,57 +2,54 @@ package com.csvocab.app
 
 import com.csvocab.app.data.CetLevel
 import com.csvocab.app.data.HighlightScene
+import com.csvocab.app.data.InMemoryVocabRepository
 import com.csvocab.app.data.MasteryStatus
-import com.csvocab.app.data.ProgressStore
 import com.csvocab.app.data.VocabWord
+import com.csvocab.app.data.WordCategory
 import com.csvocab.app.viewmodel.VocabStateHolder
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.TestScope
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.time.LocalDate
 
+@OptIn(ExperimentalCoroutinesApi::class)
 class VocabStateHolderTest {
-
-    private class InMemoryProgressStore : ProgressStore {
-        var index = 0
-        val scenes = mutableMapOf<String, MasteryStatus>()
-        val words = mutableMapOf<String, MasteryStatus>()
-        override fun getCurrentIndex(): Int = index
-        override fun setCurrentIndex(index: Int) { this.index = index }
-        override fun getSceneStatus(sceneId: String): MasteryStatus? = scenes[sceneId]
-        override fun setSceneStatus(sceneId: String, status: MasteryStatus) { scenes[sceneId] = status }
-        override fun getWordStatus(word: String): MasteryStatus? = words[word.lowercase()]
-        override fun setWordStatus(word: String, status: MasteryStatus) { words[word.lowercase()] = status }
-        override fun setSceneAndWordsStatus(sceneId: String, words: List<String>, status: MasteryStatus) {
-            scenes[sceneId] = status
-            words.forEach { this.words[it.lowercase()] = status }
-        }
-    }
 
     private fun fixtureScenes(): List<HighlightScene> = listOf(
         HighlightScene(
             id = "s1",
-            event = "MLG Columbus 2016",
-            player = "coldzera",
-            team = "Luminosity",
+            event = "PW Shanghai Major 2024",
+            year = 2024,
+            eraTag = "CS2",
+            player = "donk",
+            team = "Team Spirit",
             map = "Mirage",
-            stage = "SF",
-            weapon = "AWP",
+            calloutZone = "PALACE",
+            stage = "PO",
+            weapon = "AK-47",
             videoUrl = "",
             loopStartMs = 1000,
             loopEndMs = 5000,
-            commentary = "desperate incredible",
-            translation = "绝望而不可思议",
+            commentary = "Team Spirit palace relentless",
+            translation = "绿龙宫殿毫不留情",
             words = listOf(
-                VocabWord("desperate", emptyList(), "/d/", CetLevel.CET4, "adj.", "绝望的", "tip"),
-                VocabWord("incredible", emptyList(), "/i/", CetLevel.CET4, "adj.", "惊人的", "tip"),
+                VocabWord("spirit", emptyList(), "/s/", CetLevel.CET4, WordCategory.TEAM, "n.", "精神", "tip"),
+                VocabWord("palace", emptyList(), "/p/", CetLevel.CET4, WordCategory.CALLOUT, "n.", "宫殿", "tip"),
             ),
         ),
         HighlightScene(
             id = "s2",
             event = "PGL Stockholm 2021",
+            year = 2021,
+            eraTag = "CS:GO",
             player = "s1mple",
             team = "NAVI",
             map = "Nuke",
+            calloutZone = "VENT",
             stage = "GF",
             weapon = "AWP",
             videoUrl = "",
@@ -61,52 +58,63 @@ class VocabStateHolderTest {
             commentary = "precision legacy",
             translation = "精准传奇",
             words = listOf(
-                VocabWord("precision", emptyList(), "/p/", CetLevel.CET6, "n.", "精准", "tip"),
-                VocabWord("legacy", emptyList(), "/l/", CetLevel.CET6, "n.", "传奇", "tip"),
+                VocabWord("precision", emptyList(), "/p/", CetLevel.CET6, WordCategory.COMMENTARY, "n.", "精准", "tip"),
+                VocabWord("legacy", emptyList(), "/l/", CetLevel.CET6, WordCategory.TEAM, "n.", "传奇", "tip"),
             ),
         ),
     )
 
     @Test
-    fun `next and previous wrap around and persist index`() {
-        val store = InMemoryProgressStore()
-        val holder = VocabStateHolder(fixtureScenes(), store)
-
-        assertEquals(0, holder.currentIndex)
-        holder.previous()
-        assertEquals(1, holder.currentIndex)
-        assertEquals(1, store.index)
-
-        holder.next()
-        assertEquals(0, holder.currentIndex)
-        assertEquals(0, store.index)
-
-        assertTrue(holder.goToSceneById("s2"))
-        assertEquals(1, holder.currentIndex)
-    }
-
-    @Test
-    fun `marking scene propagates to all scene words and updates stats`() {
-        val store = InMemoryProgressStore()
+    fun `cloze attempts persist mastery and daily stats across full restart`() = runTest {
+        val dispatcher = UnconfinedTestDispatcher(testScheduler)
+        val repo = InMemoryVocabRepository()
         val scenes = fixtureScenes()
-        val holder = VocabStateHolder(scenes, store)
+        val today = LocalDate.of(2026, 12, 13)
 
-        holder.markScene(scenes[0], MasteryStatus.KILLED)
-        assertEquals(MasteryStatus.KILLED, holder.sceneStatus["s1"])
-        assertEquals(MasteryStatus.KILLED, holder.statusOf(scenes[0].words[0]))
-        assertEquals(MasteryStatus.KILLED, holder.statusOf(scenes[0].words[1]))
+        val firstSession = VocabStateHolder(
+            scenes = scenes,
+            repository = repo,
+            scope = TestScope(dispatcher),
+            ioDispatcher = dispatcher,
+            todayProvider = { today },
+        )
 
-        holder.markWord(scenes[1].words[0], MasteryStatus.CLUTCH)
-        assertEquals(MasteryStatus.CLUTCH, holder.sceneStatus["s2"])
+        // 听解说填空：第一题答对（已斩杀），第二题答错（自动加入残局）
+        firstSession.recordClozeAttempt(scenes[0].words[0], isCorrect = true)
+        firstSession.recordClozeAttempt(scenes[0].words[1], isCorrect = false)
+        firstSession.goTo(1)
 
-        val stats = holder.computeStats()
+        val todayStat = firstSession.todayRecord()
+        assertEquals(2, todayStat.studiedCount)
+        assertEquals(1, todayStat.masteredCount)
+        assertEquals(1, todayStat.wrongCount)
+        assertEquals(50, todayStat.headshotRatePct)
+        assertEquals(1, firstSession.streakDays())
+
+        // 模拟 App 彻底关闭后重新冷启动：从同一 Repository 加载
+        val restartedSession = VocabStateHolder(
+            scenes = scenes,
+            repository = repo,
+            scope = TestScope(dispatcher),
+            ioDispatcher = dispatcher,
+            todayProvider = { today },
+        )
+
+        assertEquals(1, restartedSession.currentIndex)
+        assertEquals(MasteryStatus.KILLED, restartedSession.statusOf(scenes[0].words[0]))
+        assertEquals(MasteryStatus.CLUTCH, restartedSession.statusOf(scenes[0].words[1]))
+        assertEquals(MasteryStatus.NEW, restartedSession.statusOf(scenes[1].words[0]))
+        assertEquals(2, restartedSession.todayRecord().studiedCount)
+        assertEquals(50, restartedSession.todayRecord().headshotRatePct)
+
+        val stats = restartedSession.computeStats()
         assertEquals(4, stats.totalWords)
-        assertEquals(2, stats.killedWords)
+        assertEquals(1, stats.killedWords)
         assertEquals(1, stats.clutchWords)
-        assertEquals(2, stats.cet4Total)
-        assertEquals(2, stats.cet4Killed)
-        assertEquals(2, stats.cet6Total)
-        assertEquals(0, stats.cet6Killed)
-        assertEquals(0.5f, stats.masteryRatio, 0.001f)
+        assertEquals(2, stats.unlearnedWords)
+        assertEquals(1, stats.commentaryCount)
+        assertEquals(1, stats.calloutCount)
+        assertEquals(2, stats.teamCount)
+        assertTrue(restartedSession.lastSevenDays().size == 7)
     }
 }

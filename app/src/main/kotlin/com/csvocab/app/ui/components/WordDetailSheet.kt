@@ -44,6 +44,7 @@ import androidx.compose.ui.unit.sp
 import com.csvocab.app.data.HighlightScene
 import com.csvocab.app.data.MasteryStatus
 import com.csvocab.app.data.VocabWord
+import com.csvocab.app.ui.theme.CategoryBadge
 import com.csvocab.app.ui.theme.Hud
 import com.csvocab.app.ui.theme.LevelBadge
 import com.csvocab.app.ui.theme.StatusBadge
@@ -97,7 +98,7 @@ fun WordDetailContent(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
-        // 顶部：单词 + 等级 + 发音按钮
+        // 顶部：单词 + 发音按钮
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
                 text = word.word,
@@ -105,8 +106,6 @@ fun WordDetailContent(
                 fontSize = 30.sp,
                 fontWeight = FontWeight.Bold,
             )
-            Spacer(Modifier.width(10.dp))
-            LevelBadge(word.level)
             Spacer(Modifier.weight(1f))
             IconButton(
                 onClick = { onSpeak(word.word) },
@@ -125,19 +124,21 @@ fun WordDetailContent(
             }
         }
 
-        // 音标 + 当前状态
+        // 音标 + CET 等级 + 来源维度（解说/报点/战队） + 状态
         Row(
             verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
             modifier = Modifier.padding(top = 4.dp),
         ) {
             Text(
                 text = word.phonetic,
                 color = Hud.TextSecondary,
                 fontFamily = Hud.Mono,
-                fontSize = 15.sp,
+                fontSize = 14.sp,
             )
+            LevelBadge(word.level, compact = true)
+            CategoryBadge(word.category)
             if (status != MasteryStatus.NEW) {
-                Spacer(Modifier.width(10.dp))
                 StatusBadge(status)
             }
         }
@@ -165,7 +166,7 @@ fun WordDetailContent(
 
         Spacer(Modifier.height(16.dp))
 
-        // 名场面联想记忆法（战术情报卡）
+        // 名场面 / 报点 / 战队联想记忆法
         Column(
             Modifier
                 .fillMaxWidth()
@@ -189,7 +190,7 @@ fun WordDetailContent(
                             .background(Hud.CtBlue.copy(alpha = 0.18f))
                             .border(1.dp, Hud.CtBlue.copy(alpha = 0.6f), RoundedCornerShape(4.dp))
                             .clickable { onJumpToScene(sourceScene) }
-                            .padding(horizontal = 7.dp, vertical = 3.dp),
+                            .padding(horizontal = 8.dp, vertical = 4.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Icon(
@@ -200,7 +201,7 @@ fun WordDetailContent(
                         )
                         Spacer(Modifier.width(4.dp))
                         Text(
-                            text = "精听原片段",
+                            text = "一键看原片",
                             color = Hud.TextPrimary,
                             fontSize = 10.sp,
                             fontWeight = FontWeight.SemiBold,

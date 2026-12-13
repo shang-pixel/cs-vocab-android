@@ -23,6 +23,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -39,7 +40,10 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
+import com.csvocab.app.audio.TacticalFeedbackActions
+import com.csvocab.app.audio.rememberTacticalFeedback
 import com.csvocab.app.audio.rememberWordTts
+import com.csvocab.app.data.HighlightScene
 import com.csvocab.app.data.VocabWord
 import com.csvocab.app.ui.bank.BankScreen
 import com.csvocab.app.ui.components.WordDetailBottomSheet
@@ -64,9 +68,11 @@ class MainActivity : ComponentActivity() {
                 val vm: VocabViewModel = viewModel()
                 val player = rememberExoPlayer()
                 val speak = rememberWordTts()
+                val feedback = rememberTacticalFeedback()
                 CsVocabShell(
                     state = vm.state,
                     player = player,
+                    feedback = feedback,
                     onSpeak = speak,
                 )
             }
@@ -84,11 +90,19 @@ enum class HudTab(val label: String, val icon: ImageVector) {
 fun CsVocabShell(
     state: VocabStateHolder,
     player: ExoPlayer?,
+    feedback: TacticalFeedbackActions,
     onSpeak: (String) -> Unit,
     initialTab: HudTab = HudTab.Listen,
 ) {
     var tab by rememberSaveable { mutableStateOf(initialTab) }
     var sheetWord by remember { mutableStateOf<VocabWord?>(null) }
+    var replayJumpToken by remember { mutableIntStateOf(0) }
+
+    val jumpToOriginalClip: (HighlightScene) -> Unit = { scene ->
+        state.goToSceneById(scene.id)
+        replayJumpToken++
+        tab = HudTab.Listen
+    }
 
     Scaffold(
         containerColor = Hud.Bg,
@@ -106,17 +120,17 @@ fun CsVocabShell(
                     HudTab.Listen -> ListenScreen(
                         state = state,
                         player = player,
+                        replayJumpToken = replayJumpToken,
                         onSpeak = onSpeak,
                         onWordClick = { sheetWord = it },
                     )
 
                     HudTab.Drill -> DrillScreen(
                         state = state,
+                        player = player,
+                        feedback = feedback,
                         onSpeak = onSpeak,
-                        onJumpToScene = { scene ->
-                            state.goToSceneById(scene.id)
-                            tab = HudTab.Listen
-                        },
+                        onWatchOriginalClip = jumpToOriginalClip,
                     )
 
                     HudTab.Bank -> BankScreen(
@@ -139,8 +153,7 @@ fun CsVocabShell(
             onJumpToScene = if (tab != HudTab.Listen) {
                 { scene ->
                     sheetWord = null
-                    state.goToSceneById(scene.id)
-                    tab = HudTab.Listen
+                    jumpToOriginalClip(scene)
                 }
             } else {
                 null
