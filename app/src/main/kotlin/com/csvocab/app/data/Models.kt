@@ -8,7 +8,7 @@ import kotlinx.serialization.json.Json
 /** assets/scenes.json 的根节点 */
 @Serializable
 data class SceneDeck(
-    val version: Int = 3,
+    val version: Int = 4,
     val scenes: List<HighlightScene> = emptyList(),
 )
 
@@ -32,17 +32,24 @@ data class HighlightScene(
     val calloutZone: String = "",  // 关键交火报点：PALACE · CONNECTOR
     val stage: String,             // 阶段：Elimination Stage vs HEROIC
     val weapon: String,            // 武器：AK-47 / AWP / DEAGLE / DEFUSE
+    val casterName: String = "",   // 官方英文解说员：Machine & SPUNJ / Scrawny & Launders 等
+    val startSec: Int = 0,         // YouTube 官方高光句精确空降起点（秒）
+    val bilibiliStartSec: Int = -1,// B 站同源切片空降起点（秒，-1 表示复用 startSec）
     val bilibiliBvid: String = "", // 实测可用的 B 站原声解说 BV 号（国内直连）
     val youtubeId: String = "",    // 实测可嵌入的 YouTube 官方频道视频 ID
     val thumbnailUrl: String = "", // 真实比赛视频封面截图 URL（hdslb CDN，国内直连）
     val videoUrl: String = "",     // 可选自定义直链/本地 URI
     val loopStartMs: Long = 0L,    // 本地 Media3 片段循环起点（毫秒）
     val loopEndMs: Long = 15000L,  // 本地 Media3 片段循环终点（毫秒）
-    val commentary: String,        // 英文解说原句
+    val commentary: String,        // 100% 逐字对应官方视频原声的英文解说词
     val translation: String,       // 中文翻译
     val sourceNote: String = "",   // 语料来源说明
     val words: List<VocabWord> = emptyList(),
-)
+) {
+    /** B 站实际空降秒数（未单独指定时自动复用 startSec） */
+    val effectiveBilibiliStartSec: Int
+        get() = if (bilibiliStartSec >= 0) bilibiliStartSec else startSec
+}
 
 /** 词条来源维度：解说原词 / 地图报点 / 战队名称 */
 @Serializable

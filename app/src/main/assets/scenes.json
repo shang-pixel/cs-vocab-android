@@ -1,120 +1,215 @@
 {
-  "version": 3,
+  "version": 4,
   "scenes": [
     {
-      "id": "mlg-columbus-2016-coldzera-mirage",
-      "event": "MLG Columbus 2016",
-      "year": 2016,
-      "eraTag": "CS:GO",
-      "player": "coldzera",
-      "team": "Luminosity",
-      "map": "Mirage",
-      "calloutZone": "B APARTMENTS · VAN",
-      "stage": "Semi-final vs Team Liquid",
+      "id": "blast-austin-2025-zywoo-inferno",
+      "event": "BLAST.tv Austin Major 2025",
+      "year": 2025,
+      "eraTag": "CS2",
+      "player": "ZywOo",
+      "team": "Team Vitality",
+      "map": "Inferno",
+      "calloutZone": "BALCONY · LIBRARY · ARCH",
+      "stage": "Grand Final vs The MongolZ",
       "weapon": "AWP",
+      "casterName": "Machine & SPUNJ",
+      "startSec": 98,
+      "bilibiliStartSec": 98,
+      "bilibiliBvid": "BV1tuK4zXEVa",
+      "youtubeId": "_RQscvMlNe4",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/d1af97a04da89bbb129c253aad28840aad89620d.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Team Liquid push B Apartments as coldzera is desperate now — he jumps from the van — OH MY GOD! An absolutely incredible double kill in mid-air! That is the most spectacular shot of the entire tournament, and the crowd in Columbus is going insane!",
-      "translation": "Team Liquid 强攻 B 公寓（B 二楼），coldzera 已被逼入绝境——他从面包车旁起跳——我的天！空中跳狙双杀，简直不可思议！这是整届赛事最精彩的一枪，哥伦布的观众已经疯了！",
-      "sourceNote": "据经典赛事解说改编，融入地图报点与战队名词汇",
+      "loopStartMs": 98000,
+      "loopEndMs": 140000,
+      "commentary": "It's all in a damn near flawless form! Poetic ending on Inferno! And there is no denying that in the anatomy of Vitality, apEX and greatness are only one bone apart. Love him or hate him, you have to respect him, because this is a leader of men! ZywOo is extraordinary, and his evolution into the greatest of all time is truly underway. From the day he was born, this was his destiny — in Austin, they will seize their crown jewel!",
+      "translation": "一切都近乎无懈可击！炼狱小镇上极具诗意的谢幕！无可否认，在 Vitality 的肌体脉络里，apEX 与伟大仅一骨之隔。无论爱他还是恨他，你都必须敬重他，因为他是一位真正的领袖！ZywOo 非凡卓绝，他迈向历史最佳的进化之路正全面展开。从出生那天起，这就是他的宿命——在奥斯汀，他们将摘下皇冠上的明珠！",
+      "sourceNote": "实录原声逐字稿 · BLAST.tv Austin Major 2025 决赛官方英文解说（Machine，01:38 起）",
       "words": [
         {
-          "word": "liquid",
+          "word": "flawless",
           "forms": [],
-          "phonetic": "/ˈlɪkwɪd/",
-          "level": "CET4",
-          "category": "TEAM",
-          "pos": "n. / adj.",
-          "meaning": "液体；液态的；流畅的（Team Liquid 液体战队）",
-          "memoryTip": "【战队名记词】北美豪门 Team Liquid（液体队）队标是一匹由水流凝成的蓝色骏马！liquid = 液体、流动的，四级高频词；liquid assets 指“流动资产”。",
-          "example": "Team Liquid rushed B site like a wave of water."
+          "phonetic": "/ˈflɔːləs/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "无瑕疵的；完美的",
+          "memoryTip": "flaw(瑕疵) + less(无) → 零失误无瑕疵。小蜜蜂 2025 赛季横扫夺冠，解说盛赞其状态 damn near flawless form！",
+          "example": "Team Vitality maintained a flawless record throughout the Austin playoffs."
         },
         {
-          "word": "apartment",
+          "word": "poetic",
+          "forms": [],
+          "phonetic": "/pəʊˈetɪk/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "诗意的；富有诗情的",
+          "memoryTip": "poet(诗人) + ic → 如史诗般动人的。Inferno 决胜图完美收官，Machine 脱口而出 “Poetic ending on Inferno!”",
+          "example": "Winning the trophy on their signature map was a poetic ending."
+        },
+        {
+          "word": "deny",
           "forms": [
-            "apartments"
+            "denies",
+            "denied",
+            "denying"
           ],
-          "phonetic": "/əˈpɑːtmənt/",
+          "phonetic": "/dɪˈnaɪ/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "否认；拒绝承认",
+          "memoryTip": "四六级写作黄金句型 There is no denying that...（无可否认……），Machine 现场解说直接脱口而出！",
+          "example": "There is no denying that ZywOo carried the crucial rounds."
+        },
+        {
+          "word": "anatomy",
+          "forms": [],
+          "phonetic": "/əˈnætəmi/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "解剖结构；内在剖析",
+          "memoryTip": "ana(分开) + tom(切) + y → 解剖学/肌理构造。解说巧妙用 “in the anatomy of Vitality” 剖析这支王者之师的灵魂。",
+          "example": "Analysts broke down the anatomy of Vitality's dominant T-side."
+        },
+        {
+          "word": "vitality",
+          "forms": [],
+          "phonetic": "/vaɪˈtæləti/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "n.",
+          "meaning": "活力；生命力（Team Vitality 小蜜蜂战队）",
+          "memoryTip": "【战队名记词】vit(生命，同 vitamin 维生素) + ality → 充满生机与统治力！2025 统治全年的小蜜蜂正是 vitality 的代名词。",
+          "example": "Team Vitality lifted the Austin Major trophy with unstoppable vitality."
+        },
+        {
+          "word": "respect",
+          "forms": [
+            "respects",
+            "respected"
+          ],
+          "phonetic": "/rɪˈspekt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v. / n.",
+          "meaning": "尊重；敬重",
+          "memoryTip": "re(一再) + spect(看，同 spectator 观众) → 值得回头再看 → 敬重。老队长 apEX 率队再夺 Major，解说直呼 “you have to respect him!”",
+          "example": "Every rival in-game leader has to respect his longevity."
+        },
+        {
+          "word": "extraordinary",
+          "forms": [],
+          "phonetic": "/ɪkˈstrɔːdnri/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "非凡的；卓越的；惊人的",
+          "memoryTip": "extra(超出) + ordinary(普通) → 超凡脱俗。Machine 用 “ZywOo is extraordinary” 定调法国大狙神的传奇表现。",
+          "example": "He delivered an extraordinary rating across all three maps."
+        },
+        {
+          "word": "evolution",
+          "forms": [],
+          "phonetic": "/ˌiːvəˈluːʃn/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "演变；进化；逐步发展",
+          "memoryTip": "e(出) + volut(滚动展开) + ion → 逐步蜕变进化。从天才少年到历史第一人（GOAT），正是 ZywOo 的 evolution。",
+          "example": "His evolution into a complete rifler and AWPer amazed analysts."
+        },
+        {
+          "word": "underway",
+          "forms": [],
+          "phonetic": "/ˌʌndəˈweɪ/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj. / adv.",
+          "meaning": "正在进行中的；已启动的",
+          "memoryTip": "under + way → 航船已启程 → 正在进行中。六级新闻听力高频词：is truly underway（正在全面展开）。",
+          "example": "The grand final decider on Inferno is officially underway."
+        },
+        {
+          "word": "destiny",
+          "forms": [],
+          "phonetic": "/ˈdestəni/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "命运；宿命；天命",
+          "memoryTip": "destin(注定，同 destination 目的地) + y → 命中注定！“From the day he was born, this was his destiny” 燃爆全场。",
+          "example": "Lifting the Major trophy in front of the crowd felt like destiny."
+        },
+        {
+          "word": "seize",
+          "forms": [
+            "seizes",
+            "seized",
+            "seizing"
+          ],
+          "phonetic": "/siːz/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "抓住；夺取；把握",
+          "memoryTip": "seize the moment / seize the crown（夺下王冠）。四六级作文替换 catch/get 的高级高分动词！",
+          "example": "They seized full map control before executing onto A site."
+        },
+        {
+          "word": "jewel",
+          "forms": [
+            "jewels"
+          ],
+          "phonetic": "/ˈdʒuːəl/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "宝石；珍宝（crown jewel 皇冠明珠）",
+          "memoryTip": "crown jewel 字面即“皇冠上的明珠”，喻指整年最具含金量的 Major 冠军奖杯！",
+          "example": "The Austin Major title became the crown jewel of their season."
+        },
+        {
+          "word": "balcony",
+          "forms": [
+            "balconies"
+          ],
+          "phonetic": "/ˈbælkəni/",
           "level": "CET4",
           "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "公寓；套房（Mirage / Inferno 报点：B 二楼/公寓）",
-          "memoryTip": "【地图报点记词】打 Mirage 荒漠迷城和 Inferno 炼狱小镇必听的报点 “B Apps / Apartments”（B 二楼公寓）！apart(分开) + ment → 分割开的一间间套房。",
-          "example": "Two terrorists are sneaking quietly through B Apartments."
+          "meaning": "阳台（Inferno 报点：A 二楼阳台）",
+          "memoryTip": "【地图报点记词】Inferno A 二楼走出来俯瞰大坑的高台就是 Balcony（阳台）！跳下阳台清坑，四级词排位必听。",
+          "example": "Vitality flashed over Balcony before dropping into A Pit."
         },
         {
-          "word": "desperate",
-          "forms": [],
-          "phonetic": "/ˈdespərət/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "绝望的；不顾一切的；极度渴望的",
-          "memoryTip": "de(去掉) + sper(希望) + ate → 希望被抽干 → 绝望的。9:15 赛点被 Liquid 压进 B 点，coldzera 陷入绝境（desperate），只能搏命起跳盲狙。",
-          "example": "The defending squad made a desperate push to save match point."
-        },
-        {
-          "word": "absolutely",
-          "forms": [],
-          "phonetic": "/ˈæbsəluːtli/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adv.",
-          "meaning": "完全地；绝对地；（加强语气）简直",
-          "memoryTip": "CS 英文解说第一口头禅！只要出现名场面，解说必吼 “absolutely insane / absolutely incredible”——听到它就知道高光来了。",
-          "example": "That mid-air double kill was absolutely unbelievable."
-        },
-        {
-          "word": "incredible",
-          "forms": [],
-          "phonetic": "/ɪnˈkredəbl/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "难以置信的；惊人的",
-          "memoryTip": "in(不) + cred(相信，同 credit 信用) + ible → 不能相信的。跳在半空瞬镜一发双杀，全场观众根本不敢相信。",
-          "example": "Luminosity pulled off an incredible comeback on Mirage."
-        },
-        {
-          "word": "spectacular",
-          "forms": [],
-          "phonetic": "/spekˈtækjələ(r)/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "壮观的；惊人的；引人注目的",
-          "memoryTip": "spect(看，同 inspect 检视武器 / spectator 观战者) + acular → 值得所有人围观的。这一枪被画成 Mirage B 点永久涂鸦，所有 spectator 都在仰望。",
-          "example": "The semi-final delivered a spectacular show for fans worldwide."
-        },
-        {
-          "word": "tournament",
+          "word": "library",
           "forms": [
-            "tournaments"
+            "libraries"
           ],
-          "phonetic": "/ˈtʊənəmənt/",
-          "level": "CET6",
-          "category": "COMMENTARY",
+          "phonetic": "/ˈlaɪbrəri/",
+          "level": "CET4",
+          "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "锦标赛；联赛",
-          "memoryTip": "tourn(转，同 turn) + ament → 一轮轮淘汰“转”下去的比赛 → 锦标赛。Major 就是 CS 最高规格的 tournament。",
-          "example": "Twenty-four teams competed in the Major tournament."
+          "meaning": "图书馆；书房（Inferno 报点：A 点书房）",
+          "memoryTip": "【地图报点记词】Inferno A 包点后方摆满书架的回防走廊就叫 Library（书房），AWP 最爱在书房门口架枪。",
+          "example": "ZywOo fell back into Library to hold the post-plant angle."
         },
         {
-          "word": "insane",
-          "forms": [],
-          "phonetic": "/ɪnˈseɪn/",
+          "word": "arch",
+          "forms": [
+            "arches"
+          ],
+          "phonetic": "/ɑːtʃ/",
           "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "疯狂的；惊人的；荒唐的",
-          "memoryTip": "in(不) + sane(神志清醒的) → 疯狂的。哥伦布场馆观众席起立尖叫，“the crowd is going insane”——全场沸腾失控。",
-          "example": "The arena went completely insane after the jumping double."
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "拱门（Inferno 报点：A 拱门）",
+          "memoryTip": "【地图报点记词】Inferno 连接 A1 与警家的标志性石拱门叫 Arch（拱门），同词根 architect（建筑师）。",
+          "example": "Throw a deep smoke toward Arch to cut off CT rotations."
         }
-      ],
-      "bilibiliBvid": "BV1S24y1U7sQ",
-      "youtubeId": "cjOVXdarUTs",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/773de3a05ad439e05f798294524a3402d259f661.jpg"
+      ]
     },
     {
       "id": "pw-shanghai-2024-donk-mirage",
@@ -127,12 +222,18 @@
       "calloutZone": "PALACE · CONNECTOR · JUNGLE",
       "stage": "Elimination Stage vs HEROIC",
       "weapon": "AK-47",
+      "casterName": "Scrawny & Launders",
+      "startSec": 5,
+      "bilibiliStartSec": 4,
+      "bilibiliBvid": "BV1AwqVY6EFy",
+      "youtubeId": "Z4bY8ybSl5Q",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/4e439c3dd151fa364324d234f3e2526b5737ac4d.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Team Spirit are down to one against HEROIC! donk sneaks past Jungle and Connector, unleashing a relentless burst from Palace — five targets dropped in seconds! A phenomenal 1v5 clutch in Shanghai that leaves the arena stunned!",
-      "translation": "Team Spirit 面对 HEROIC 只剩最后一人！donk 悄然绕过丛林与连接，从 A 宫殿（A 二楼）打出毫不留情的扫射——数秒内五人全灭！上海 Major 现象级 1v5 残局让全场彻底震撼！",
-      "sourceNote": "2024 上海 Major 经典 1v5 改编，含 Mirage 三大高频报点与双战队名",
+      "loopStartMs": 5000,
+      "loopEndMs": 30000,
+      "commentary": "And it seemed like we were getting ready to put Team Spirit into the playoffs, but HEROIC decide to silence Spirit! And donk will go forward alone, but there are so many targets — and he can often prove enough on his own! And can this little nuisance pull off an unbelievable — no way! The Destroyer!",
+      "translation": "眼看我们正准备将 Team Spirit 送进淘汰赛，但 HEROIC 决定让绿龙彻底哑火！donk 孤身向前推进，眼前有这么多目标——但他常常凭借一己之力就足以证明一切！这个小麻烦制造者难道真能打出难以置信的——不可能！毁灭者降临！",
+      "sourceNote": "实录原声逐字稿 · 2024 上海 Major 荒漠迷城 1v5 残局官方英文解说（Scrawny，00:05 起）",
       "words": [
         {
           "word": "spirit",
@@ -142,8 +243,8 @@
           "category": "TEAM",
           "pos": "n.",
           "meaning": "精神；灵魂；气魄（Team Spirit 绿龙战队）",
-          "memoryTip": "【战队名记词】上海 Major 冠军 Team Spirit（绿龙/雪碧队），spir(呼吸) → 有气息的灵魂与精神！team spirit 也是四六级写作高频词组“团队精神”。",
-          "example": "Team Spirit lifted the Shanghai Major trophy in front of a roaring crowd."
+          "memoryTip": "【战队名记词】上海 Major 冠军 Team Spirit（绿龙/雪碧队），spir(呼吸) → 精神与灵魂；team spirit 也是四六级写作高频词组。",
+          "example": "Team Spirit clinched a historic playoff berth in Shanghai."
         },
         {
           "word": "heroic",
@@ -153,19 +254,85 @@
           "category": "TEAM",
           "pos": "adj.",
           "meaning": "英勇的；英雄气概的（HEROIC 战队）",
-          "memoryTip": "【战队名记词】丹麦劲旅 HEROIC（英勇战队）= hero(英雄) + ic(形容词后缀)。1v5 逆天改命也常被解说称作 a heroic clutch！",
-          "example": "He made a heroic stand to defend the bombsite alone."
+          "memoryTip": "【战队名记词】丹麦劲旅 HEROIC = hero(英雄) + ic！这局被 donk 1v5 翻盘的背景板正是 HEROIC。",
+          "example": "HEROIC tried to close out Mirage before donk's 1v5 miracle."
         },
         {
-          "word": "jungle",
+          "word": "silence",
+          "forms": [
+            "silences",
+            "silenced"
+          ],
+          "phonetic": "/ˈsaɪləns/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v. / n.",
+          "meaning": "使沉默；压制；寂静",
+          "memoryTip": "这里作动词“让对手哑火/鸦雀无声”：HEROIC decide to silence Spirit! 紧接着 donk 反手用 AK 爆头让对手鸦雀无声。",
+          "example": "His rapid headshots instantly silenced the opposing defenders."
+        },
+        {
+          "word": "target",
+          "forms": [
+            "targets"
+          ],
+          "phonetic": "/ˈtɑːɡɪt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "目标；靶子；瞄准",
+          "memoryTip": "1v5 眼前满屏敌人，解说感叹 “there are so many targets”，但 donk 像打靶一样五发精准清场！",
+          "example": "The rifler switched smoothly between five separate targets."
+        },
+        {
+          "word": "prove",
+          "forms": [
+            "proves",
+            "proved",
+            "proving"
+          ],
+          "phonetic": "/pruːv/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "证明；证实；结果是",
+          "memoryTip": "解说原话 “he can often prove enough on his own”——一个人就足以证明能顶一整支队伍！",
+          "example": "donk proved once again why he was the tournament MVP."
+        },
+        {
+          "word": "nuisance",
+          "forms": [
+            "nuisances"
+          ],
+          "phonetic": "/ˈnjuːsns/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "讨厌的人/麻烦家伙；令人头疼的存在",
+          "memoryTip": "六级超级高频词！Scrawny 带着爱意调侃 17 岁的 donk 是对手的 “this little nuisance”（令人头皮发麻的小魔王）！",
+          "example": "An aggressive entry fragger is a constant nuisance for CT anchors."
+        },
+        {
+          "word": "unbelievable",
           "forms": [],
-          "phonetic": "/ˈdʒʌŋɡl/",
+          "phonetic": "/ˌʌnbɪˈliːvəbl/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "难以置信的；惊人的",
+          "memoryTip": "un(不) + believe(相信) + able → 看到 1v5 完成瞬间，解说只来得及吼出 unbelievable 就破音了！",
+          "example": "Pulling off a 1v5 clutch on match point was unbelievable."
+        },
+        {
+          "word": "palace",
+          "forms": [],
+          "phonetic": "/ˈpælɪs/",
           "level": "CET4",
           "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "丛林；热带雨林（Mirage 报点：A 点跳台下“丛林”）",
-          "memoryTip": "【地图报点记词】荒漠迷城 A 包点衔接警中与窗口的必争点位就叫 Jungle（丛林）——每局必听报点 “Smoke Jungle!”（封丛林烟！）。",
-          "example": "Throw a smoke to block the AWPer watching from Jungle."
+          "meaning": "宫殿（Mirage 报点：A 二楼宫殿）",
+          "memoryTip": "【地图报点记词】Mirage A 二楼雕梁画栋的大厅英文报点就是 Palace（宫殿），donk 正是从这一带撕裂防线！",
+          "example": "donk cleared the first defender while pushing near A Palace."
         },
         {
           "word": "connector",
@@ -176,715 +343,140 @@
           "level": "CET4",
           "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "连接器；连接通道（Mirage / Overpass 报点：连接）",
-          "memoryTip": "【地图报点记词】connect(连接) + or → 连接中路与 A 点的通道就是 Connector（玩家口中的“连接/警中”）！每天打排位都在报这个四级派生词。",
-          "example": "Control of Connector gives your team fast rotations to A."
+          "meaning": "连接通道（Mirage 报点：警中连接）",
+          "memoryTip": "【地图报点记词】connect(连接) + or → 连接中路与 A 包点的咽喉通道就是 Connector！",
+          "example": "Controlling Connector prevents fast defender rotations across Mirage."
         },
         {
-          "word": "palace",
+          "word": "jungle",
           "forms": [],
-          "phonetic": "/ˈpælɪs/",
+          "phonetic": "/ˈdʒʌŋɡl/",
           "level": "CET4",
           "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "宫殿；豪宅（Mirage 报点：A 二楼“宫殿”）",
-          "memoryTip": "【地图报点记词】Mirage A 二楼雕梁画栋的建筑大厅英文报点就是 Palace（宫殿）！听到队友喊 “One coming out of Palace!” 立刻架准二楼出口。",
-          "example": "The lurker waited silently inside A Palace for the flank."
-        },
-        {
-          "word": "relentless",
-          "forms": [],
-          "phonetic": "/rɪˈlentləs/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "毫不留情的；持续不断的；猛烈的",
-          "memoryTip": "re + lent(缓慢、变软) + less(不) → 绝不心软松懈的。17 岁的 donk 在 CS2 中持续压枪、步步紧逼的打法正是 relentless！",
-          "example": "His relentless entry fragging broke the defenders' economy."
-        },
-        {
-          "word": "phenomenal",
-          "forms": [],
-          "phonetic": "/fəˈnɒmɪnl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "非凡的；现象级的；惊人的",
-          "memoryTip": "phenomenon(现象，复数 phenomena) + al → 堪称“现象级”的。donk 17 岁荣膺上海 Major 最年轻 MVP，解说反复高呼 phenomenal！",
-          "example": "donk posted a phenomenal rating across the entire playoffs."
-        },
-        {
-          "word": "stun",
-          "forms": [
-            "stuns",
-            "stunned",
-            "stunning"
-          ],
-          "phonetic": "/stʌn/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "使震惊；打晕；使目瞪口呆",
-          "memoryTip": "联想游戏里的“眩晕控制（stun）”和闪光弹致盲效果！上海梅奔场馆万名观众被这记 1v5 打得集体 stunned（目瞪口呆）。",
-          "example": "The sudden 1v5 ace left the Shanghai arena completely stunned."
+          "meaning": "丛林（Mirage 报点：A 点丛林）",
+          "memoryTip": "【地图报点记词】荒漠迷城 A 包点衔接警中与 VIP 窗口的必争点位就叫 Jungle，每局必听 “Smoke Jungle!”",
+          "example": "Throw a smoke toward Jungle before stepping onto A site."
         }
-      ],
-      "bilibiliBvid": "BV1AwqVY6EFy",
-      "youtubeId": "Z4bY8ybSl5Q",
-      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/4e439c3dd151fa364324d234f3e2526b5737ac4d.jpg"
+      ]
     },
     {
-      "id": "blast-austin-2025-zywoo-inferno",
-      "event": "BLAST.tv Austin Major 2025",
-      "year": 2025,
-      "eraTag": "CS2",
-      "player": "ZywOo",
-      "team": "Team Vitality",
-      "map": "Inferno",
-      "calloutZone": "BALCONY · LIBRARY · ARCH",
-      "stage": "Grand Final vs The MongolZ",
-      "weapon": "AWP",
-      "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Team Vitality lock down Balcony and Library with surgical discipline! ZywOo holds the Arch angle without blinking, maintaining total supremacy to clinch an unprecedented trophy run in Austin!",
-      "translation": "Team Vitality 以手术刀般的纪律锁死阳台与书房！ZywOo 纹丝不动架死拱门枪线，保持绝对统治力，在奥斯汀拿下史无前例的连冠王朝！",
-      "sourceNote": "2025 奥斯汀 Major 夺冠王朝改编，含 Inferno 经典 A 点三报点与 Vitality 战队名",
-      "words": [
-        {
-          "word": "vitality",
-          "forms": [],
-          "phonetic": "/vaɪˈtæləti/",
-          "level": "CET6",
-          "category": "TEAM",
-          "pos": "n.",
-          "meaning": "活力；生命力；生机（Team Vitality 小蜜蜂战队）",
-          "memoryTip": "【战队名记词】vit(生命，同 vitamin 维生素 / vital 至关重要的) + ality → 充满生命力！小蜜蜂 Team Vitality 2025 年横扫各大赛事，正是团队 vitality 的最佳注脚。",
-          "example": "Team Vitality showcased unstoppable vitality throughout 2025."
-        },
-        {
-          "word": "balcony",
-          "forms": [
-            "balconies"
-          ],
-          "phonetic": "/ˈbælkəni/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "阳台；包厢（Inferno / Mirage 报点：二楼阳台）",
-          "memoryTip": "【地图报点记词】Inferno A 二楼走出来那个高台就是 Balcony（阳台）！跳下阳台进坑抓背身，四级核心生活词一把排位就记住。",
-          "example": "Flash over Balcony before your entry fragger jumps into Pit."
-        },
-        {
-          "word": "library",
-          "forms": [
-            "libraries"
-          ],
-          "phonetic": "/ˈlaɪbrəri/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "图书馆；书房（Inferno 报点：A 点“书房”）",
-          "memoryTip": "【地图报点记词】Inferno A 包点后方摆满书架的回防通道就是 Library（书房）！AWP 最爱架在 Library 门口偷人。",
-          "example": "The sniper fell back into Library to reload safely."
-        },
-        {
-          "word": "arch",
-          "forms": [
-            "arches"
-          ],
-          "phonetic": "/ɑːtʃ/",
-          "level": "CET6",
-          "category": "CALLOUT",
-          "pos": "n. / v.",
-          "meaning": "拱门；拱形结构（Inferno 报点：A 拱门）",
-          "memoryTip": "【地图报点记词】Inferno 连接 A1 与警家那座标志性石拱门叫 Arch（拱门）！arch- 作前缀还表示“主要的”（同 architect 建筑师）。",
-          "example": "Smoke Arch side to cut off rotations from CT spawn."
-        },
-        {
-          "word": "discipline",
-          "forms": [],
-          "phonetic": "/ˈdɪsəplɪn/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "n. / v.",
-          "meaning": "纪律；自制力；训练",
-          "memoryTip": "trigger discipline（扳机纪律）是 CS 玩家最熟悉的高级意识：看到背身忍住不开枪、等摸清全队位置再收割！",
-          "example": "Incredible trigger discipline earned him a triple kill from behind."
-        },
-        {
-          "word": "supremacy",
-          "forms": [],
-          "phonetic": "/suːˈpreməsi/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "至高无上；霸权；统治地位",
-          "memoryTip": "supreme(至高的，就是潮流品牌 Supreme / CS 段位“大地球前一级”小地球 Supreme Master!) + acy → 霸主地位。",
-          "example": "Vitality established complete supremacy across the 2025 season."
-        },
-        {
-          "word": "unprecedented",
-          "forms": [],
-          "phonetic": "/ʌnˈpresɪdentɪd/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "史无前例的；空前的",
-          "memoryTip": "un(无) + pre(之前) + ced(走，同 precede) + ented → 以前从未走过的 → 史无前例的。六级阅读与翻译最高频长难词之一！",
-          "example": "Their consecutive tournament streak was an unprecedented feat."
-        }
-      ],
-      "bilibiliBvid": "BV1tuK4zXEVa",
-      "youtubeId": "2GeYxpuibiE",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/d1af97a04da89bbb129c253aad28840aad89620d.jpg"
-    },
-    {
-      "id": "iem-katowice-2024-donk-anubis",
-      "event": "IEM Katowice 2024",
-      "year": 2024,
-      "eraTag": "CS2",
-      "player": "donk",
-      "team": "Team Spirit",
-      "map": "Anubis",
-      "calloutZone": "CANAL · TEMPLE",
-      "stage": "Grand Final vs FaZe Clan",
-      "weapon": "AK-47",
-      "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Sliding out of Canal into Temple, donk dismantles FaZe with sheer aggression! No defender can withstand this ferocious entry pace — a terrifying breakout masterpiece in Katowice!",
-      "translation": "从水下运河滑步切入神庙，donk 以纯粹的进攻侵略性将 FaZe 彻底拆解！没有任何防守者能抵挡这股凶猛的突破节奏——卡托维兹令人胆寒的封神首秀！",
-      "sourceNote": "2024 卡托维兹 1.70 Rating 震撼首秀改编，含 Anubis 水下/神庙报点",
-      "words": [
-        {
-          "word": "canal",
-          "forms": [
-            "canals"
-          ],
-          "phonetic": "/kəˈnæl/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "运河；水道（Anubis 报点：水下运河）",
-          "memoryTip": "【地图报点记词】CS2 热门竞技图 Anubis（阿努比斯）中间贯穿 A/B 两点的水路就叫 Canal（运河/水下）！辨析 channel（海峡/频道）与 canal（人工运河）。",
-          "example": "Listen for footsteps splashing through Canal toward B connector."
-        },
-        {
-          "word": "temple",
-          "forms": [
-            "temples"
-          ],
-          "phonetic": "/ˈtempl/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "神庙；寺庙（Anubis / Ancient 报点：神庙）",
-          "memoryTip": "【地图报点记词】Anubis B 点后方和 Ancient A 点回防的石柱神殿区域都叫 Temple（神庙）！埃及与玛雅遗迹风地图的标志性报点。",
-          "example": "Two CTs are retaking B site from Temple."
-        },
-        {
-          "word": "dismantle",
-          "forms": [
-            "dismantles",
-            "dismantled",
-            "dismantling"
-          ],
-          "phonetic": "/dɪsˈmæntl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "拆解；瓦解；彻底击溃",
-          "memoryTip": "dis(分开) + mantle(外衣/覆盖物) → 扒光拆散 → 拆解、瓦解。Spirit 3:0 横扫 FaZe，像拆零件一样把对手防线彻底 dismantle。",
-          "example": "Team Spirit dismantled the opposing defense round after round."
-        },
-        {
-          "word": "aggression",
-          "forms": [],
-          "phonetic": "/əˈɡreʃn/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "侵略性；攻击性；进取气势",
-          "memoryTip": "ag(向前) + gress(走，同 progress 进步) + ion → 步步前压的气势。CS 解说夸突破手（Entry Fragger）最爱说 “controlled aggression（可控的侵略性）”。",
-          "example": "Early mid aggression caught the defenders off guard."
-        },
-        {
-          "word": "withstand",
-          "forms": [
-            "withstands",
-            "withstood"
-          ],
-          "phonetic": "/wɪðˈstænd/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "经受住；抵挡；顶住",
-          "memoryTip": "with(反抗、对着) + stand(站立) → 顶着冲击站稳不倒 → 抵挡住！面对 donk 暴雨般的 AK 爆头，没人能 withstand。",
-          "example": "Few anchor players can withstand a five-man rush without utility."
-        },
-        {
-          "word": "ferocious",
-          "forms": [],
-          "phonetic": "/fəˈrəʊʃəs/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "凶猛的；猛烈的；残酷的",
-          "memoryTip": "词根 fer(野兽、凶猛，同 fierce) + ocious → 如猛兽扑食般凶悍。形容 donk 见人就拉爆头的凶狠枪法再贴切不过。",
-          "example": "He unleashed a ferocious spray transfer across three enemies."
-        },
-        {
-          "word": "terrifying",
-          "forms": [],
-          "phonetic": "/ˈterɪfaɪɪŋ/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "令人恐惧的；可怕的；极具威慑力的",
-          "memoryTip": "terr(恐惧，同 terrorist 匪徒 / terror 恐怖) + ify(使) + ing → 让人胆寒的。1.70 Rating 夺冠让整个 CS2 职业圈直呼 terrifying。",
-          "example": "Facing his AK-47 in an open duel is a terrifying prospect."
-        }
-      ],
-      "bilibiliBvid": "BV1dJ4m1Y77a",
-      "youtubeId": "JyppNmeXZAY",
-      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/83d93129fda131df1157943699845ce91a6eac3c.jpg"
-    },
-    {
-      "id": "pgl-copenhagen-2024-jl-ancient",
+      "id": "pgl-copenhagen-2024-jl-inferno",
       "event": "PGL Major Copenhagen 2024",
       "year": 2024,
       "eraTag": "CS2",
       "player": "jL",
       "team": "NAVI",
-      "map": "Ancient",
-      "calloutZone": "B CAVE · LANE",
-      "stage": "Playoffs vs Eternal Fire / FaZe",
+      "map": "Inferno",
+      "calloutZone": "A SITE · CAVE (ANCIENT)",
+      "stage": "Grand Final vs FaZe Clan",
       "weapon": "AK-47",
-      "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Emerging from the dark Cave with Eternal conviction, jL refuses to surrender the first CS2 Major! Against overwhelming odds, NAVI defy every skeptical prediction in Copenhagen!",
-      "translation": "怀着永恒的信念从幽暗黑屋（洞穴）冲出，jL 拒绝交出首届 CS2 Major！面对悬殊劣势，NAVI 在哥本哈根粉碎所有质疑的预测！",
-      "sourceNote": "2024 首届 CS2 Major 黑马逆袭改编，含 Ancient 黑屋报点与 Eternal Fire 战队名",
-      "words": [
-        {
-          "word": "cave",
-          "forms": [
-            "caves"
-          ],
-          "phonetic": "/keɪv/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "洞穴；山洞（Ancient 报点：B 点“黑屋/洞穴”）",
-          "memoryTip": "【地图报点记词】远古遗迹 Ancient B 点连接中路那条阴暗石洞就叫 Cave（玩家俗称黑屋/洞穴）！四级词源同 cavity（空腔/蛀牙）。",
-          "example": "Molotov Cave early so terrorists cannot split B site."
-        },
-        {
-          "word": "eternal",
-          "forms": [],
-          "phonetic": "/ɪˈtɜːnl/",
-          "level": "CET6",
-          "category": "TEAM",
-          "pos": "adj.",
-          "meaning": "永恒的；不朽的（Eternal Fire 永恒之火战队）",
-          "memoryTip": "【战队名记词】土耳其铁血战队 Eternal Fire（永恒之火）！etern(永恒) + al → 永不熄灭的火焰，六级阅读与作文高频高分形容词。",
-          "example": "Eternal Fire pushed NAVI to the absolute limit in the quarter-final."
-        },
-        {
-          "word": "conviction",
-          "forms": [
-            "convictions"
-          ],
-          "phonetic": "/kənˈvɪkʃn/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "坚定的信念；确信；定罪",
-          "memoryTip": "con(完全) + vict(征服，同 victory) + ion → 内心完全被说服 → 坚定信念！NAVI 赛前普遍不被看好，靠顽强 conviction 捧起首座 CS2 Major。",
-          "example": "Every call from Aleksib was executed with absolute conviction."
-        },
-        {
-          "word": "surrender",
-          "forms": [
-            "surrenders",
-            "surrendered"
-          ],
-          "phonetic": "/səˈrendə(r)/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "v. / n.",
-          "meaning": "投降；放弃；交出",
-          "memoryTip": "CS 排位里队友掉线后控制台菜单选项 “Call Vote → Surrender”（发起投降投票）！但 Major 赛场上绝不轻言 surrender。",
-          "example": "Down 4–10, the underdogs refused to surrender a single inch."
-        },
-        {
-          "word": "overwhelming",
-          "forms": [],
-          "phonetic": "/ˌəʊvəˈwelmɪŋ/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "压倒性的；势不可挡的；巨大的",
-          "memoryTip": "over(超过) + whelm(淹没) + ing → 铺天盖地淹没一切 → 压倒性的。overwhelming odds（极其悬殊的劣势）是六级翻译常考搭配。",
-          "example": "They overcame overwhelming odds to claim the first CS2 Major."
-        },
-        {
-          "word": "defy",
-          "forms": [
-            "defies",
-            "defied",
-            "defying"
-          ],
-          "phonetic": "/dɪˈfaɪ/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "违抗；藐视；挑战（常规/预测）",
-          "memoryTip": "de(反) + fy(信任，同 fidelity) → 不信邪、公然挑战！NAVI 在哥本哈根一路 defy expectations（打破所有人预期）逆袭夺冠。",
-          "example": "jL defied every analyst's prediction by winning Major MVP."
-        },
-        {
-          "word": "skeptical",
-          "forms": [],
-          "phonetic": "/ˈskeptɪkl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "持怀疑态度的；质疑的",
-          "memoryTip": "六级阅读“作者态度题”头号高频选项词！赛前解说台几乎全员对新阵容 NAVI 持 skeptical（怀疑）态度，结果惨遭打脸。",
-          "example": "Many fans were skeptical about the international roster at first."
-        }
-      ],
+      "casterName": "Scrawny & Launders",
+      "startSec": 9,
+      "bilibiliStartSec": 9,
       "bilibiliBvid": "BV1bC411V7aj",
       "youtubeId": "TSmgAT_5dF0",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/ef4ddeebcc0025c796c1edf4fd6856695c2c00f3.jpg"
-    },
-    {
-      "id": "blast-paris-2023-zywoo-nuke",
-      "event": "BLAST.tv Paris Major 2023",
-      "year": 2023,
-      "eraTag": "CS:GO",
-      "player": "ZywOo",
-      "team": "Team Vitality",
-      "map": "Nuke",
-      "calloutZone": "VENT · RAMP",
-      "stage": "Grand Final vs GamerLegion",
-      "weapon": "AWP",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/ef4ddeebcc0025c796c1edf4fd6856695c2c00f3.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Dropping cleanly through the Vent onto Ramp, ZywOo remains completely composed as Vitality execute a flawless retake! Such a dominant display before Paris — we are witnessing a glorious triumph that closes an entire era!",
-      "translation": "利落穿过管道落到铁板（斜坡），Vitality 执行无懈可击的回防，ZywOo 全程沉着冷静！巴黎主场统治级表现——我们正见证为整个时代画上句号的凯旋！",
-      "sourceNote": "2023 巴黎 CS:GO 终章 Major 改编，含 Nuke 管道与铁板斜坡报点",
+      "loopStartMs": 9000,
+      "loopEndMs": 80000,
+      "commentary": "With each kill, with each second, they can feel that they are on their way to the crowning achievement of Counter-Strike! In the city of spires, a new kingdom looks to arise! And the gamble of taking breakout players from Paris and molding them in their image pays off! Vindication for one of Counter-Strike's brightest minds to propel this roster to new heights — in their first outing as an international squad at the Major, they etch their names into the history books!",
+      "translation": "随着每一次击杀、每一秒流逝，他们能感受到自己正迈向反恐精英至高无上的桂冠成就！在尖塔之城（哥本哈根），一座全新王朝正拔地而起！从巴黎 Major 发掘黑马新人并将其按自身理念雕琢成型的豪赌终于开花结果！这是对 CS 最具智慧的大脑之一（B1ad3 / Aleksib）最有力的正名，他将这支阵容推向全新高度——作为国际纵队首次征战 Major，他们将名字深深镌刻进史册！",
+      "sourceNote": "实录原声逐字稿 · 首届 CS2 Major 哥本哈根决赛夺冠官方英文解说（Scrawny，00:09 起）",
       "words": [
         {
-          "word": "vent",
+          "word": "achievement",
           "forms": [
-            "vents"
+            "achievements"
           ],
-          "phonetic": "/vent/",
-          "level": "CET6",
-          "category": "CALLOUT",
-          "pos": "n. / v.",
-          "meaning": "通风口；管道；发泄（Nuke / Mirage 报点：管道）",
-          "memoryTip": "【地图报点记词】Nuke 核子危机从 A 点直通 B 点的铁皮竖井就叫 Vent（管道）！词根 vent = wind（风），做动词还能表示“发泄情绪（vent anger）”。",
-          "example": "Break the Vent glass to drop straight into B site."
-        },
-        {
-          "word": "ramp",
-          "forms": [
-            "ramps"
-          ],
-          "phonetic": "/ræmp/",
-          "level": "CET6",
-          "category": "CALLOUT",
+          "phonetic": "/əˈtʃiːvmənt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
           "pos": "n.",
-          "meaning": "斜坡；坡道（Nuke 报点：铁板斜坡 / Mirage A 坡）",
-          "memoryTip": "【地图报点记词】Nuke 的铁板斜坡、Mirage 的 A1 斜坡（A Ramp）、Vertigo 的 A 坡全都叫 Ramp！六级核心词，ramp up 还表示“迅速增加”。",
-          "example": "Hold Ramp aggressively with an incendiary grenade."
+          "meaning": "成就；功绩；伟业",
+          "memoryTip": "achieve(实现) + ment → crowning achievement（至高成就/封顶伟业），四六级作文高分搭配！",
+          "example": "Winning the inaugural CS2 Major was their crowning achievement."
         },
         {
-          "word": "compose",
+          "word": "spire",
           "forms": [
-            "composes",
-            "composed",
-            "composing"
+            "spires"
           ],
-          "phonetic": "/kəmˈpəʊz/",
+          "phonetic": "/ˈspaɪə(r)/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "尖塔；尖顶（哥本哈根别称“尖塔之城”）",
+          "memoryTip": "词根 spir(螺旋上升) → 哥本哈根以众多古老教堂尖顶闻名，Scrawny 出口成章称其为 “the city of spires”！",
+          "example": "Copenhagen is famously known across Europe as the city of spires."
+        },
+        {
+          "word": "kingdom",
+          "forms": [
+            "kingdoms"
+          ],
+          "phonetic": "/ˈkɪŋdəm/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "王国；领域；王朝",
+          "memoryTip": "king(王者) + dom(领域) → 丹麦王国首都见证 NAVI 建立全新 CS2 王朝（a new kingdom）！",
+          "example": "A new Counter-Strike kingdom rose in Denmark that night."
+        },
+        {
+          "word": "arise",
+          "forms": [
+            "arises",
+            "arose",
+            "arisen"
+          ],
+          "phonetic": "/əˈraɪz/",
           "level": "CET4",
           "category": "COMMENTARY",
           "pos": "v.",
-          "meaning": "使镇静；组成；创作（composed adj. 沉着的）",
-          "memoryTip": "com(一起) + pose(放) → 把心神稳稳放定 → 沉着镇静。巴黎万人主场山呼海啸，ZywOo 始终 stay composed（稳如泰山）。",
-          "example": "Even in a 1v3 clutch, he stays remarkably composed."
+          "meaning": "出现；升起；崛起",
+          "memoryTip": "a(向上) + rise(升起) → 崭新王朝崛起（looks to arise）！注意与 rise / raise 辨析。",
+          "example": "New champions arise whenever a major title transitions to a new engine."
         },
         {
-          "word": "execute",
+          "word": "gamble",
           "forms": [
-            "executes",
-            "executed",
-            "executing"
+            "gambles",
+            "gambled"
           ],
-          "phonetic": "/ˈeksɪkjuːt/",
+          "phonetic": "/ˈɡæmbl/",
           "level": "CET6",
           "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "执行；实施；（CS 战术）爆弹一波展开",
-          "memoryTip": "CS 战术最核心动词：A execute = 道具齐飞的 A 点一波战术执行！ex(出) + secute(跟进到底) → 彻底执行。",
-          "example": "Vitality executed their textbook A-site retake to perfection."
+          "pos": "n. / v.",
+          "meaning": "豪赌；冒险；赌博",
+          "memoryTip": "NAVI 转型国际纵队签下 jL、iM 等巴黎黑马，赛前被普遍质疑是一场豪赌（gamble），最终收获回报（pays off）！",
+          "example": "Signing unproven breakout players proved to be a brilliant gamble."
         },
         {
-          "word": "flawless",
-          "forms": [],
-          "phonetic": "/ˈflɔːləs/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "完美的；无瑕疵的",
-          "memoryTip": "flaw(瑕疵) + less(无) → 零失误无瑕疵。满编无伤回防就是 flawless retake。",
-          "example": "Their utility coordination made the defense completely flawless."
-        },
-        {
-          "word": "dominant",
-          "forms": [],
-          "phonetic": "/ˈdɒmɪnənt/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "占主导地位的；有统治力的",
-          "memoryTip": "domin(统治、主人) + ant → 统治全场的。巴黎 Major 一图未失夺冠，ZywOo 展现了绝对 dominant 的统治力。",
-          "example": "Vitality showcased a dominant run throughout the playoffs."
-        },
-        {
-          "word": "witness",
+          "word": "mold",
           "forms": [
-            "witnesses",
-            "witnessed",
-            "witnessing"
+            "molds",
+            "molded",
+            "molding"
           ],
-          "phonetic": "/ˈwɪtnəs/",
-          "level": "CET4",
+          "phonetic": "/məʊld/",
+          "level": "CET6",
           "category": "COMMENTARY",
           "pos": "v. / n.",
-          "meaning": "目击；见证；目击者",
-          "memoryTip": "wit(知晓) + ness → 亲眼所见。2023 巴黎 Major 是 CS:GO 的谢幕演出，全球玩家共同 witnessing 历史瞬间。",
-          "example": "Millions of viewers witnessed the final CS:GO Major championship."
+          "meaning": "塑造；锻造；模具",
+          "memoryTip": "六级高频动词！B1ad3 把几位风格各异的新人打磨成型——“molding them in their image”（按体系塑造成型）。",
+          "example": "A master coach can mold raw talent into championship winners."
         },
         {
-          "word": "triumph",
-          "forms": [
-            "triumphs",
-            "triumphed"
-          ],
-          "phonetic": "/ˈtraɪʌmf/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n. / v.",
-          "meaning": "伟大胜利；凯旋；大获成功",
-          "memoryTip": "巴黎地标“凯旋门”法语正是 Arc de Triomphe！法国战队在巴黎主场捧杯，字面意义上的 triumph（凯旋）。",
-          "example": "Lifting the trophy in Paris was the ultimate triumph for Vitality."
-        },
-        {
-          "word": "era",
-          "forms": [
-            "eras"
-          ],
-          "phonetic": "/ˈɪərə/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "时代；纪元",
-          "memoryTip": "CS 电竞圈高频词：Astralis era（A 队王朝）、CS:GO era（CS:GO 时代）。短短 3 个字母，四六级作文万能词。",
-          "example": "The Paris Major marked the glorious finale of the CS:GO era."
-        }
-      ],
-      "bilibiliBvid": "BV1Rd4y1Z74s",
-      "youtubeId": "8peaeECnDz8",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/0bd3e53f8c7917901f3df07ba2cde9f46369fc55.png"
-    },
-    {
-      "id": "iem-rio-2022-jame-dust2",
-      "event": "IEM Rio Major 2022",
-      "year": 2022,
-      "eraTag": "CS:GO",
-      "player": "Jame",
-      "team": "Outsiders",
-      "map": "Dust2",
-      "calloutZone": "UPPER TUNNEL · A LONG PIT",
-      "stage": "Playoffs vs FURIA / HEROIC",
-      "weapon": "AWP",
-      "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Facing the roaring fury of Rio outside Upper Tunnel, Jame calculates every angle from the Pit with cold patience! His Imperial control of economy turns restraint into a Major crown!",
-      "translation": "在 B 洞（上隧道）外顶住里约如雷的狂怒主场上呼海啸，Jame 在 A 大坑冷静算尽每个角度！帝国般的经济掌控把克制保枪化作了 Major 桂冠！",
-      "sourceNote": "2022 里约 Major 经典 Jame Time 改编，含 Dust2 报点与 FURIA / Imperial 战队词",
-      "words": [
-        {
-          "word": "fury",
+          "word": "vindication",
           "forms": [],
-          "phonetic": "/ˈfjʊəri/",
-          "level": "CET6",
-          "category": "TEAM",
-          "pos": "n.",
-          "meaning": "狂怒；狂暴；激烈（巴西黑豹 FURIA 同源词）",
-          "memoryTip": "【战队名记词】巴西人气战队 FURIA（黑豹）正是葡萄牙语“狂怒”，对应英语六级词 fury（形容词 furious 速度与激情 Fast & Furious）！里约主场黑豹粉丝助威如雷贯耳。",
-          "example": "The Brazilian crowd cheered with unmatched fury in Rio."
-        },
-        {
-          "word": "tunnel",
-          "forms": [
-            "tunnels"
-          ],
-          "phonetic": "/ˈtʌnl/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "隧道；地道（Dust2 报点：B 洞 Upper / Lower Tunnel）",
-          "memoryTip": "【地图报点记词】沙漠二 Dust2 进攻 B 点的必经暗道就叫 Upper Tunnel（上 B 洞）与 Lower Tunnel（下 B 洞）！开局 “Rush B through Tunnel!” 刻进 DNA。",
-          "example": "Listen closely for five pairs of footsteps inside Upper Tunnel."
-        },
-        {
-          "word": "pit",
-          "forms": [
-            "pits"
-          ],
-          "phonetic": "/pɪt/",
-          "level": "CET4",
-          "category": "CALLOUT",
-          "pos": "n.",
-          "meaning": "深坑；凹坑（Dust2 A 大坑 / Inferno A 大坑）",
-          "memoryTip": "【地图报点记词】Dust2 A 大道底部那个只露头皮的大坑、Inferno A 阳台下的大坑统称 Pit！短小精悍的四级核心词，pitfall = 陷阱。",
-          "example": "Clearing the rifler hiding in A Pit takes coordinated flashes."
-        },
-        {
-          "word": "calculate",
-          "forms": [
-            "calculates",
-            "calculated",
-            "calculating"
-          ],
-          "phonetic": "/ˈkælkjuleɪt/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "计算；估算；权衡",
-          "memoryTip": "Jame 以精打细算每回合经济、果断保枪（Jame Time）闻名——他脑中时刻都在 calculate 胜率与经济收益。",
-          "example": "Good in-game leaders always calculate the opponent's economy."
-        },
-        {
-          "word": "imperial",
-          "forms": [],
-          "phonetic": "/ɪmˈpɪəriəl/",
-          "level": "CET6",
-          "category": "TEAM",
-          "pos": "adj.",
-          "meaning": "帝国的；皇家的；威严的（Imperial 巴西战队）",
-          "memoryTip": "【战队名记词】巴西老将 FalleN 曾领衔的经典战队 Imperial（帝国战队），来自 empire（帝国）的形容词形式，六级高频阅读词。",
-          "example": "Imperial fought fiercely in front of their home fans in Brazil."
-        },
-        {
-          "word": "restraint",
-          "forms": [
-            "restraints"
-          ],
-          "phonetic": "/rɪˈstreɪnt/",
+          "phonetic": "/ˌvɪndɪˈkeɪʃn/",
           "level": "CET6",
           "category": "COMMENTARY",
           "pos": "n.",
-          "meaning": "克制；约束；冷静控制",
-          "memoryTip": "re(回) + strain(拉紧) + t → 把冲动拉回来 → 克制。别人上头乱冲时，Jame 靠极致 restraint 保住大狙赢下整场 Major。",
-          "example": "Saving the AWP required remarkable tactical restraint."
-        }
-      ],
-      "bilibiliBvid": "BV1aW4y1x7vc",
-      "youtubeId": "i4uZCFZ55R4",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/6c7befd0feb070ab7635766824c6d6db61029ec2.jpg"
-    },
-    {
-      "id": "pgl-antwerp-2022-ropz-nuke",
-      "event": "PGL Major Antwerp 2022",
-      "year": 2022,
-      "eraTag": "CS:GO",
-      "player": "ropz",
-      "team": "FaZe Clan",
-      "map": "Nuke",
-      "calloutZone": "LOBBY · SQUEAKY",
-      "stage": "Grand Final vs NAVI",
-      "weapon": "AK-47",
-      "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Creeping silently out of Lobby, ropz unravels the complexity of NAVI's defense with impeccable timing! His calculated lurk breaks the deadlock in overtime, propelling FaZe to an unforgettable breakthrough!",
-      "translation": "悄无声息潜出大厅，ropz 以无懈可击的时机拆解了 NAVI 复杂的防守体系！这波精妙摸背在加时打破僵局，将 FaZe 推向难忘的突破夺冠！",
-      "sourceNote": "2022 安特卫普 Major FaZe 银河战舰首冠改编，含 Nuke 大厅报点与 Complexity 战队名",
-      "words": [
-        {
-          "word": "lobby",
-          "forms": [
-            "lobbies"
-          ],
-          "phonetic": "/ˈlɒbi/",
-          "level": "CET6",
-          "category": "CALLOUT",
-          "pos": "n. / v.",
-          "meaning": "大厅；门厅；游说（Nuke 报点：大厅 / 组队大厅）",
-          "memoryTip": "【地图报点记词】开黑拉人进房间叫 Lobby（游戏大厅），Nuke 核子危机匪徒进 A/铁板的室内大厅也叫 Lobby！六级常考动词义“游说”。",
-          "example": "Two terrorists are waiting quietly in Lobby before hitting Squeaky."
-        },
-        {
-          "word": "complexity",
-          "forms": [
-            "complexities"
-          ],
-          "phonetic": "/kəmˈpleksəti/",
-          "level": "CET6",
-          "category": "TEAM",
-          "pos": "n.",
-          "meaning": "复杂性；错综复杂的事物（Complexity 北美战队）",
-          "memoryTip": "【战队名记词】北美老牌战队 Complexity（缩写 COL）！complex(复杂的) + ity → 复杂性，六级学术阅读与科技文高频核心名词。",
-          "example": "Modern CS2 utility lineups add immense tactical complexity."
-        },
-        {
-          "word": "unravel",
-          "forms": [
-            "unravels",
-            "unraveled",
-            "unravelling"
-          ],
-          "phonetic": "/ʌnˈrævl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "解开；拆穿；使瓦解",
-          "memoryTip": "un(解开) + ravel(缠结) → 像抽丝剥茧一样解开缠结。自由人 ropz 单摸找到防线破绽，瞬间 unravel 对手整个防守阵型。",
-          "example": "One clever flank can completely unravel a stacked defense."
-        },
-        {
-          "word": "impeccable",
-          "forms": [],
-          "phonetic": "/ɪmˈpekəbl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "无可挑剔的；完美的",
-          "memoryTip": "im(无) + pecc(过错) + able → 找不出半点毛病的。ropz 的静步时机（timing）被誉为“机器级”，解说常用 impeccable timing 赞叹。",
-          "example": "His impeccable lurk timing secured the overtime map point."
-        },
-        {
-          "word": "deadlock",
-          "forms": [
-            "deadlocks"
-          ],
-          "phonetic": "/ˈdedlɒk/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "僵局；死锁",
-          "memoryTip": "dead(死) + lock(锁) → 咬死打不开 → 僵局！决赛加时 15:15 咬得死紧，需要关键一击 break the deadlock（打破僵局）。",
-          "example": "A surprise B-site fake finally broke the overtime deadlock."
+          "meaning": "证明无误；昭雪；正名",
+          "memoryTip": "六级高阶神词！教练 B1ad3 与指挥 Aleksib 顶着漫天质疑逆袭夺冠，Scrawny 高呼 “Vindication!”（彻底正名！）",
+          "example": "Lifting the trophy in Copenhagen was pure vindication for Aleksib."
         },
         {
           "word": "propel",
@@ -897,27 +489,351 @@
           "level": "CET6",
           "category": "COMMENTARY",
           "pos": "v.",
-          "meaning": "推进；推动；驱使",
-          "memoryTip": "pro(向前) + pel(推，同 expel 驱逐 / compel 强迫) → 向前强力推动（飞机螺旋桨就是 propeller）。这一分把 FaZe 推向首个 Major 冠军！",
-          "example": "The overtime clutch propelled FaZe to their first Major trophy."
+          "meaning": "推动；推进；驱使",
+          "memoryTip": "pro(向前) + pel(推，同 expel 驱逐) → 像螺旋桨（propeller）一样把战队推向新高（propel this roster to new heights）！",
+          "example": "Tactical discipline propelled the international lineup to the title."
         },
         {
-          "word": "breakthrough",
+          "word": "international",
+          "forms": [],
+          "phonetic": "/ˌɪntəˈnæʃnəl/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "国际的；跨国的",
+          "memoryTip": "inter(在……之间) + nation(国家) + al → NAVI 首次以多国选手组成的 international squad 捧起 Major！",
+          "example": "NAVI claimed their first trophy as an international roster."
+        },
+        {
+          "word": "etch",
           "forms": [
-            "breakthroughs"
+            "etches",
+            "etched",
+            "etching"
           ],
-          "phonetic": "/ˈbreɪkθruː/",
+          "phonetic": "/etʃ/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "铭刻；蚀刻；深深印入",
+          "memoryTip": "六级文学高分动词！“etch their names into the history books”（把名字镌刻进历史书），比 write 高级十倍！",
+          "example": "The five players etched their names into Counter-Strike folklore."
+        },
+        {
+          "word": "eternal",
+          "forms": [],
+          "phonetic": "/ɪˈtɜːnl/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "adj.",
+          "meaning": "永恒的；不朽的（Eternal Fire 永恒之火战队）",
+          "memoryTip": "【战队名记词】哥本哈根 Major 八强淘汰赛与 NAVI 激战的土耳其铁血劲旅 Eternal Fire（永恒之火）！",
+          "example": "Eternal Fire pushed NAVI to the limit in the Copenhagen quarter-final."
+        },
+        {
+          "word": "cave",
+          "forms": [
+            "caves"
+          ],
+          "phonetic": "/keɪv/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "洞穴；黑屋（Ancient 报点：B 点洞穴）",
+          "memoryTip": "【地图报点记词】哥本哈根 Major 关键战图远古遗迹 Ancient 的 B 点阴暗石洞报点就是 Cave（黑屋）！",
+          "example": "Molotov Cave early on Ancient to delay the B-site split."
+        }
+      ]
+    },
+    {
+      "id": "blast-paris-2023-zywoo-nuke",
+      "event": "BLAST.tv Paris Major 2023",
+      "year": 2023,
+      "eraTag": "CS:GO",
+      "player": "ZywOo",
+      "team": "Team Vitality",
+      "map": "Nuke",
+      "calloutZone": "VENT · LOBBY · A SITE",
+      "stage": "Grand Final vs GamerLegion",
+      "weapon": "AWP",
+      "casterName": "Scrawny & Launders",
+      "startSec": 6,
+      "bilibiliStartSec": 6,
+      "bilibiliBvid": "BV1Rd4y1Z74s",
+      "youtubeId": "X2JDhtkt-l8",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/0bd3e53f8c7917901f3df07ba2cde9f46369fc55.png",
+      "videoUrl": "",
+      "loopStartMs": 6000,
+      "loopEndMs": 104000,
+      "commentary": "dupreeh, already the only one to attend every single Major, and one round away to be the most decorated Major champion in the history books of CS:GO! Never have they felt the pressure of a moment like this! ... They will take it — a Major on French soil! Unbelievable moment here, if you're here to witness it for the first time! So get up, because you've just witnessed greatness, and you've just witnessed history! You've witnessed dupreeh break a record!",
+      "translation": "dupreeh 已经是唯一一位出席过每一届 Major 的传奇，如今只差一回合就将成为 CS:GO 史册上荣誉最显赫的五冠王！他们从未感受过如此沉重的决胜压力！……他们拿下了——在法兰西土地上捧起 Major！如果你是第一次亲临现场见证这一刻，简直难以置信！起立欢呼吧，因为你刚刚见证了伟大，见证了历史！你见证了 dupreeh 打破纪录！",
+      "sourceNote": "实录原声逐字稿 · 2023 巴黎 CS:GO 终章 Major 决赛官方英文解说（Scrawny，00:06 起）",
+      "words": [
+        {
+          "word": "attend",
+          "forms": [
+            "attends",
+            "attended",
+            "attending"
+          ],
+          "phonetic": "/əˈtend/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "出席；参加；到场",
+          "memoryTip": "at(去) + tend(伸展) → 亲自到场参加。dupreeh 出席了 CS:GO 时代全部 19 届 Major（attend every single Major）！",
+          "example": "dupreeh is the only pro to attend all nineteen CS:GO Majors."
+        },
+        {
+          "word": "decorate",
+          "forms": [
+            "decorates",
+            "decorated",
+            "decorating"
+          ],
+          "phonetic": "/ˈdekəreɪt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "授予勋章；装饰（decorated adj. 功勋卓著的）",
+          "memoryTip": "四六级熟词僻义必考！体育报道里 “the most decorated champion” 不是“被装修的”，而是“佩戴最多勋章/荣誉最显赫的”！",
+          "example": "Five Major trophies made him the most decorated player in CS:GO."
+        },
+        {
+          "word": "soil",
+          "forms": [],
+          "phonetic": "/sɔɪl/",
           "level": "CET4",
           "category": "COMMENTARY",
           "pos": "n.",
-          "meaning": "重大突破；突围",
-          "memoryTip": "break(打破) + through(穿过) → 突破重围！karrigan 苦等十年终于在安特卫普实现国际纵队的首冠 breakthrough。",
-          "example": "Winning Antwerp was a historic breakthrough for international rosters."
+          "meaning": "土地；国土；土壤",
+          "memoryTip": "on French soil / on home soil（在本土/在法兰西土地上）。法国战队在巴黎万人主场夺冠，排面拉满！",
+          "example": "Vitality celebrated their historic Major title on French soil."
+        },
+        {
+          "word": "witness",
+          "forms": [
+            "witnesses",
+            "witnessed",
+            "witnessing"
+          ],
+          "phonetic": "/ˈwɪtnəs/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v. / n.",
+          "meaning": "见证；目击；目击者",
+          "memoryTip": "wit(知晓) + ness → 亲眼所见。Scrawny 连用三句排比 “you've just witnessed greatness... history... break a record!”",
+          "example": "Fans in Paris stood up to witness the final CS:GO Major."
+        },
+        {
+          "word": "greatness",
+          "forms": [],
+          "phonetic": "/ˈɡreɪtnəs/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "伟大；卓越；非凡成就",
+          "memoryTip": "great + ness 名词化。见证 ZywOo 首个 Major MVP 与 CS:GO 时代的完美落幕，就是见证 greatness！",
+          "example": "Every fan in the arena knew they had just seen true greatness."
+        },
+        {
+          "word": "record",
+          "forms": [
+            "records"
+          ],
+          "phonetic": "/ˈrekɔːd/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "纪录；记录（break a record 打破纪录）",
+          "memoryTip": "注意名词重音在前 /ˈrekɔːd/，动词重音在后 /rɪˈkɔːd/。dupreeh 拿下第五座 Major 奖杯，独享历史纪录！",
+          "example": "dupreeh broke the all-time Major championship record in Paris."
+        },
+        {
+          "word": "vent",
+          "forms": [
+            "vents"
+          ],
+          "phonetic": "/vent/",
+          "level": "CET6",
+          "category": "CALLOUT",
+          "pos": "n. / v.",
+          "meaning": "通风管道；发泄（Nuke 报点：管道）",
+          "memoryTip": "【地图报点记词】巴黎决赛图 Nuke 核子危机从 A 点直通 B 点的铁皮竖井就叫 Vent（管道），做动词指“发泄情绪”。",
+          "example": "Drop quickly through the Nuke Vent to flank B site."
+        },
+        {
+          "word": "lobby",
+          "forms": [
+            "lobbies"
+          ],
+          "phonetic": "/ˈlɒbi/",
+          "level": "CET6",
+          "category": "CALLOUT",
+          "pos": "n. / v.",
+          "meaning": "大厅；游说（Nuke 报点：大厅）",
+          "memoryTip": "【地图报点记词】Nuke 匪徒进攻铁板与铁门前汇合的室内区域就叫 Lobby（大厅），六级阅读常考动词义“游说”。",
+          "example": "Terrorists gathered inside Lobby before faking an A-site hit."
         }
-      ],
-      "bilibiliBvid": "BV1iY4y167Nj",
-      "youtubeId": "DviO2W_EAEg",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/b538a5558f4b98b56e7e00ba0f79f06b8aad2be9.jpg"
+      ]
+    },
+    {
+      "id": "blast-fall-2022-cadian-mirage",
+      "event": "BLAST Premier Fall Final 2022",
+      "year": 2022,
+      "eraTag": "CS:GO",
+      "player": "cadiaN",
+      "team": "HEROIC",
+      "map": "Mirage",
+      "calloutZone": "B SITE · MARKET",
+      "stage": "Playoffs vs Team Vitality",
+      "weapon": "AWP",
+      "casterName": "Scrawny & Launders",
+      "startSec": 4,
+      "bilibiliStartSec": 4,
+      "bilibiliBvid": "BV1h24y1r7EL",
+      "youtubeId": "wopVDZ4qnW0",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/3db4f231dcd1b701222267e0801111b7599f11ec.jpg",
+      "videoUrl": "",
+      "loopStartMs": 4000,
+      "loopEndMs": 55000,
+      "commentary": "cadiaN, the one-man army — two kills already to his name! Three kills already claimed, and a fourth could be had! Oh my God, cadiaN from start to finish with the bomb! But here comes dupreeh, quietly creeping, lurking... and cadiaN saw a sliver! Oh my God! An absolute beast! Feels like he gets clutch of the century every week! cadiaN the captain — a monster on the B site today, and a clutch for the ages!",
+      "translation": "cadiaN 化身一人成军——已经两杀入账！三杀到手，第四个击杀也近在眼前！我的天，cadiaN 从头到尾独自守包！但 dupreeh 悄然摸来，静步潜行、暗中埋伏……cadiaN 竟然捕捉到了一丝缝隙！天哪！绝对的野兽！感觉他每周都在上演世纪残局！队长 cadiaN——今天 B 包点的统治级怪兽，一记载入史册的史诗残局！",
+      "sourceNote": "实录原声逐字稿 · 2022 BLAST 秋决 cadiaN 1v5 小蜜蜂 B站/YT 完全同源原声（Scrawny，00:04 起）",
+      "words": [
+        {
+          "word": "claim",
+          "forms": [
+            "claims",
+            "claimed",
+            "claiming"
+          ],
+          "phonetic": "/kleɪm/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v. / n.",
+          "meaning": "赢得；拿下；声称；认领",
+          "memoryTip": "解说原话 “Three kills already claimed”——体育新闻里“夺冠/拿分/斩获击杀”最地道的动词就是 claim！",
+          "example": "cadiaN claimed all five kills in a breathtaking Mirage clutch."
+        },
+        {
+          "word": "creep",
+          "forms": [
+            "creeps",
+            "crept",
+            "creeping"
+          ],
+          "phonetic": "/kriːp/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "悄无声息地移动；匍匐前进",
+          "memoryTip": "CS 静步摸点（按住 Shift 慢慢靠近）用 creep 最传神！解说压低声音形容 dupreeh “quietly creeping”！",
+          "example": "The final attacker tried creeping silently past B Market."
+        },
+        {
+          "word": "lurk",
+          "forms": [
+            "lurks",
+            "lurked",
+            "lurking"
+          ],
+          "phonetic": "/lɜːk/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "潜伏；埋伏；单摸断后",
+          "memoryTip": "CS 五大位置之一“自由人/老六”英文就叫 Lurker！来自六级核心动词 lurk（潜伏暗处寻找背身时机）。",
+          "example": "A patient lurker waits for enemy rotations before striking."
+        },
+        {
+          "word": "sliver",
+          "forms": [
+            "slivers"
+          ],
+          "phonetic": "/ˈslɪvə(r)/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "极小的一条缝隙；细长薄片",
+          "memoryTip": "高阶精准名词！狙击手隔着箱缝只漏出 2 像素肩膀就一枪毙命，Scrawny 惊叹 “cadiaN saw a sliver!”",
+          "example": "The AWPer spotted a tiny sliver of movement through the gap."
+        },
+        {
+          "word": "absolute",
+          "forms": [],
+          "phonetic": "/ˈæbsəluːt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "绝对的；完全的；十足的",
+          "memoryTip": "名词前加 absolute 极度强化语气：“An absolute beast!”（十足的赛场猛兽！）",
+          "example": "He displayed absolute composure in a 1v5 bombsite defense."
+        },
+        {
+          "word": "century",
+          "forms": [
+            "centuries"
+          ],
+          "phonetic": "/ˈsentʃəri/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "世纪；一百年",
+          "memoryTip": "cent(百，同 percent 百分比) + ury → 百年一遇的残局叫 “clutch of the century”！",
+          "example": "Fans immediately voted the ace as the clutch of the century."
+        },
+        {
+          "word": "captain",
+          "forms": [
+            "captains"
+          ],
+          "phonetic": "/ˈkæptɪn/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "队长；指挥官；船长",
+          "memoryTip": "cap(头，同 capital 首都) + tain → 一队之首。点子哥 cadiaN 身兼狙击手与战队 captain（队长），带队绝地翻盘。",
+          "example": "The team captain led from the front with an AWP ace."
+        },
+        {
+          "word": "monster",
+          "forms": [
+            "monsters"
+          ],
+          "phonetic": "/ˈmɒnstə(r)/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "怪兽；庞然大物；怪物级强者",
+          "memoryTip": "既指 Overpass 经典 B 点下水道报点“工地/怪兽道（Monster）”，也指手感火热到像怪兽一样的选手！",
+          "example": "He played like an unstoppable monster anchoring B bombsite."
+        },
+        {
+          "word": "market",
+          "forms": [
+            "markets"
+          ],
+          "phonetic": "/ˈmɑːkɪt/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "超市；市场（Mirage 报点：B 超市/警家厨房）",
+          "memoryTip": "【地图报点记词】Mirage B 点连接警家的商店区域英文报点就是 Market（超市），残局回防必经之路！",
+          "example": "Two defenders rotated through Market to retake B site."
+        },
+        {
+          "word": "fury",
+          "forms": [],
+          "phonetic": "/ˈfjʊəri/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "n.",
+          "meaning": "狂怒；激烈气势（巴西黑豹 FURIA 同源词）",
+          "memoryTip": "【战队名记词】巴西人气战队 FURIA（黑豹）即葡语“狂怒”，对应英语六级词 fury（形容词 furious）。",
+          "example": "The arena erupted with fury after the fifth headshot landed."
+        }
+      ]
     },
     {
       "id": "pgl-stockholm-2021-s1mple-nuke",
@@ -930,127 +846,295 @@
       "calloutZone": "A HEAVEN · OUTSIDE",
       "stage": "Grand Final vs G2",
       "weapon": "AWP",
+      "casterName": "Machine & SPUNJ",
+      "startSec": 39,
+      "bilibiliStartSec": 0,
+      "bilibiliBvid": "BV1qq4y137Qu",
+      "youtubeId": "W9vQeyReVH4",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/b0c907e6319a37fea6d8291b74d7ce3fc2b253a1.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "s1mple anticipates every single move, he eliminates two with surgical precision, and Natus Vincere are on the verge of claiming the Major! This is a performance that will define his legacy!",
-      "translation": "s1mple 预判了对手的每一步，以手术刀般的精准连杀两人，NAVI 已经站在捧起 Major 奖杯的边缘！这是一场将定义他职业生涯传奇的表现！",
-      "sourceNote": "2021 斯德哥尔摩 Major 一图未丢夺冠改编，含 Legacy 战队同名词",
+      "loopStartMs": 39000,
+      "loopEndMs": 124000,
+      "commentary": "A lifelong dream! They found the right team — the constellation of five. Remember their names: Perfecto, Boombl4, electroNic, b1t, and you'll never forget his name: s1mple! History's been made today! Undefeated in a CS:GO Major, not a single map dropped! And they were pushed, they were tested... Stockholm, stand up and celebrate, because you're champions of the PGL Major Stockholm 2021!",
+      "translation": "毕生的梦想！他们终于找到了对的阵容——五颗星辰交相辉映的星座。记住他们的名字：Perfecto、Boombl4、electroNic、b1t，而你永远不会忘记他的名字：s1mple！今天缔造了历史！一图未失、全胜制霸 CS:GO Major！他们曾被逼至绝境、历经考验……斯德哥尔摩，起立欢庆吧，因为你们是 2021 PGL 斯德哥尔摩 Major 的冠军！",
+      "sourceNote": "实录原声逐字稿 · 2021 斯德哥尔摩 Major 全胜夺冠官方英文解说（Machine，00:39 起）",
       "words": [
         {
-          "word": "anticipate",
-          "forms": [
-            "anticipates",
-            "anticipated",
-            "anticipating"
-          ],
-          "phonetic": "/ænˈtɪsɪpeɪt/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "预期；预料；预判",
-          "memoryTip": "anti(= ante 提前) + cip(抓) + ate → 提前抓在手里 → 预判。s1mple 提前架好对手拉枪点位，顶级“预瞄意识”就是 anticipate。",
-          "example": "He anticipated the late flank and secured the entry frag."
-        },
-        {
-          "word": "eliminate",
-          "forms": [
-            "eliminates",
-            "eliminated",
-            "eliminating"
-          ],
-          "phonetic": "/ɪˈlɪmɪneɪt/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "消除；淘汰；（比赛中）击杀",
-          "memoryTip": "e(出) + limin(门槛，同 limit) + ate → 踢出门槛外 → 淘汰/消灭。Major 淘汰赛段也叫 Elimination Stage。",
-          "example": "NAVI eliminated every opponent without dropping a single map."
-        },
-        {
-          "word": "precision",
+          "word": "lifelong",
           "forms": [],
-          "phonetic": "/prɪˈsɪʒn/",
+          "phonetic": "/ˈlaɪflɒŋ/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "毕生的；终身的",
+          "memoryTip": "life(一生) + long(长久) → s1mple 苦等八年终于捧起首座 Major，正是他的 lifelong dream（毕生梦想）！",
+          "example": "Lifting the Stockholm Major trophy fulfilled his lifelong dream."
+        },
+        {
+          "word": "constellation",
+          "forms": [
+            "constellations"
+          ],
+          "phonetic": "/ˌkɒnstəˈleɪʃn/",
           "level": "CET6",
           "category": "COMMENTARY",
           "pos": "n.",
-          "meaning": "精确；精准度",
-          "memoryTip": "pre(提前) + cis(切，同 scissors) + ion → 手术刀般精准（surgical precision）：大狙准星丝毫不差锁在头线。",
-          "example": "His crosshair placement demonstrated extraordinary precision."
+          "meaning": "星座；群星璀璨的杰出群体",
+          "memoryTip": "con(一起) + stell(星星，同 stellar 星际的) + ation → Machine 封神比喻：NAVI 夺冠五人组是 “the constellation of five”！",
+          "example": "The five-man roster formed a true constellation of champions."
         },
         {
-          "word": "verge",
+          "word": "undefeated",
           "forms": [],
-          "phonetic": "/vɜːdʒ/",
+          "phonetic": "/ˌʌndɪˈfiːtɪd/",
           "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "不败的；全胜的",
+          "memoryTip": "un(未) + defeat(击败) + ed → NAVI 整个斯德哥尔摩 Major 一张图都没输（undefeated, not a single map dropped）！",
+          "example": "NAVI completed an undefeated Major run without losing a map."
+        },
+        {
+          "word": "celebrate",
+          "forms": [
+            "celebrates",
+            "celebrated",
+            "celebrating"
+          ],
+          "phonetic": "/ˈselɪbreɪt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v.",
+          "meaning": "庆祝；欢庆；颂扬",
+          "memoryTip": "夺冠时刻解说对着全场嘶吼 “Stockholm, stand up and celebrate!”——万人场馆瞬间沸腾。",
+          "example": "Thousands of fans stood up to celebrate NAVI's triumph."
+        },
+        {
+          "word": "champion",
+          "forms": [
+            "champions"
+          ],
+          "phonetic": "/ˈtʃæmpiən/",
+          "level": "CET4",
           "category": "COMMENTARY",
           "pos": "n. / v.",
-          "meaning": "边缘；濒临",
-          "memoryTip": "六级高频搭配 on the verge of（濒临、即将）。决赛赛点，NAVI 离一图未丢夺冠只差最后一步！",
-          "example": "G2 were on the verge of forcing a third map before the comeback."
+          "meaning": "冠军；拥护者；捍卫",
+          "memoryTip": "除了“冠军”，六级阅读里 champion 作动词还常考“大力倡导/捍卫（某项事业）”！",
+          "example": "Natus Vincere were crowned PGL Major Stockholm champions."
         },
         {
-          "word": "claim",
-          "forms": [
-            "claims",
-            "claimed",
-            "claiming"
-          ],
-          "phonetic": "/kleɪm/",
+          "word": "heaven",
+          "forms": [],
+          "phonetic": "/ˈhevn/",
           "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "v. / n.",
-          "meaning": "声称；索取；赢得（奖杯、冠军）",
-          "memoryTip": "体育报道高频表达 claim the title / claim the Major = 夺冠；机场行李提取叫 baggage claim，本质都是“拿下属于自己的东西”。",
-          "example": "Natus Vincere claimed their first Major title in Stockholm."
-        },
-        {
-          "word": "performance",
-          "forms": [
-            "performances"
-          ],
-          "phonetic": "/pəˈfɔːməns/",
-          "level": "CET4",
-          "category": "COMMENTARY",
+          "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "表现；表演；性能",
-          "memoryTip": "赛后 HLTV Rating 衡量的正是选手的 performance；同时电脑显卡帧数“性能”也是 performance。",
-          "example": "s1mple delivered a tournament-best individual performance."
+          "meaning": "天堂；高台二楼（Nuke / Overpass 报点：天堂高台）",
+          "memoryTip": "【地图报点记词】Nuke A 包点上方俯瞰全场的金属高台叫 Heaven（天堂），正下方叫 Hell（地狱），成对记一秒不忘！",
+          "example": "An AWPer holding A Heaven controls every entry onto Nuke A site."
         },
         {
           "word": "legacy",
-          "forms": [],
+          "forms": [
+            "legacies"
+          ],
           "phonetic": "/ˈleɡəsi/",
           "level": "CET6",
           "category": "TEAM",
           "pos": "n.",
-          "meaning": "遗产；历史传奇（巴西 Legacy 战队同名）",
-          "memoryTip": "【战队名+解说双记】既指巴西 Major 参赛队 Legacy（传承战队），也是 s1mple 捧起斯德哥尔摩奖杯后铸就的“职业传奇（legacy）”！",
-          "example": "Winning undefeated cemented his legacy among the all-time greats."
+          "meaning": "历史传奇；遗产（巴西 Legacy 战队同名）",
+          "memoryTip": "【战队名+传奇双记】既是巴西劲旅 Legacy（传承战队）之名，也是 s1mple 捧杯后铸就的不朽历史传奇！",
+          "example": "Winning undefeated in Stockholm cemented s1mple's lasting legacy."
         }
-      ],
-      "bilibiliBvid": "BV1qq4y137Qu",
-      "youtubeId": "W9vQeyReVH4",
-      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/b0c907e6319a37fea6d8291b74d7ce3fc2b253a1.jpg"
+      ]
     },
     {
-      "id": "eleague-boston-2018-cloud9-inferno",
+      "id": "epl-s13-2021-cadian-mirage",
+      "event": "ESL Pro League S13 2021",
+      "year": 2021,
+      "eraTag": "CS:GO",
+      "player": "cadiaN",
+      "team": "HEROIC",
+      "map": "Mirage",
+      "calloutZone": "A RAMP · CT SPAWN · STAIRS",
+      "stage": "Grand Final Map 5 vs Gambit",
+      "weapon": "P250 / AWP",
+      "casterName": "Machine & SPUNJ",
+      "startSec": 10,
+      "bilibiliStartSec": 10,
+      "bilibiliBvid": "BV1z6HD6eESe",
+      "youtubeId": "FFESGKu-b7w",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/25b5272a375060cd324dcf64e13a87090bcd922f.jpg",
+      "videoUrl": "",
+      "loopStartMs": 10000,
+      "loopEndMs": 62000,
+      "commentary": "Oh my God, he's knifed him and he's gotten away with the AWP! I'm starting to get nervous! There's no way, cadiaN! You can't win Pro League like this! Take your time, son, you're about to make the play of your career! Thirty seconds now, Ax1Le's on Ramp... He's got thirty seconds to think this one through... Gets the info — he just has to hit this shot and he's done it for HEROIC! You're an animal!",
+      "translation": "我的天啊，他刀掉了对手还顺走了大狙！我都开始紧张起来了！不可能吧 cadiaN！你不能用这种方式赢下职业联赛啊！稳住别急孩子，你即将打出职业生涯最神的一波操作！还剩三十秒，Ax1Le 在 A 坡……他有整整三十秒来思考这一枪……拿到信息了——只要命中这一枪他就为 HEROIC 赢下冠军！你简直就是头野兽！",
+      "sourceNote": "实录原声逐字稿 · 2021 EPL S13 决胜图 cadiaN P250+刀杀 1v4 夺冠官方原声（Machine & SPUNJ，00:10 起）",
+      "words": [
+        {
+          "word": "nervous",
+          "forms": [],
+          "phonetic": "/ˈnɜːvəs/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "紧张的；焦虑不安的",
+          "memoryTip": "nerve(神经) + ous → 神经紧绷。连身经百战的官方解说看到刀杀换狙 1v4 都直呼 “I'm starting to get nervous!”",
+          "example": "Even the veteran casters grew nervous during the 1v4 clutch."
+        },
+        {
+          "word": "league",
+          "forms": [
+            "leagues"
+          ],
+          "phonetic": "/liːɡ/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "联赛；联盟；等级",
+          "memoryTip": "ESL Pro League（EPL 职业联赛）就是 CS 最具含金量的顶级联赛之一；in a league of one's own = 独一档！",
+          "example": "Winning ESL Pro League with a 1v4 clutch stunned the world."
+        },
+        {
+          "word": "career",
+          "forms": [
+            "careers"
+          ],
+          "phonetic": "/kəˈrɪə(r)/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "职业生涯；事业",
+          "memoryTip": "“the play of your career”（职业生涯代表作）——这记 1v4 让 cadiaN 的名字响彻整个电竞史！",
+          "example": "That Mirage clutch became the defining highlight of his career."
+        },
+        {
+          "word": "ramp",
+          "forms": [
+            "ramps"
+          ],
+          "phonetic": "/ræmp/",
+          "level": "CET6",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "斜坡；坡道（Mirage A 坡 / Nuke 铁板斜坡）",
+          "memoryTip": "【地图报点+原声双命中】解说原声直接报出 “Ax1Le's on Ramp”！Mirage A1 斜坡、Nuke 铁板斜坡全都叫 Ramp！",
+          "example": "Ax1Le waited patiently on A Ramp with thirty seconds left."
+        },
+        {
+          "word": "animal",
+          "forms": [
+            "animals"
+          ],
+          "phonetic": "/ˈænɪml/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "动物；（体育赞叹）野兽级猛人",
+          "memoryTip": "英语解说最高规格的狂热赞叹：“You're an animal!”——形容选手操作凶悍到超越人类极限！",
+          "example": "SPUNJ screamed in disbelief after the final AWP shot landed."
+        },
+        {
+          "word": "complexity",
+          "forms": [
+            "complexities"
+          ],
+          "phonetic": "/kəmˈpleksəti/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "n.",
+          "meaning": "复杂性；错综复杂（Complexity 北美战队）",
+          "memoryTip": "【战队名记词】EPL 赛场常客北美老牌战队 Complexity（缩写 COL）= complex(复杂) + ity，六级科技阅读高频词。",
+          "example": "Modern CS utility executes bring immense tactical complexity."
+        },
+        {
+          "word": "tunnel",
+          "forms": [
+            "tunnels"
+          ],
+          "phonetic": "/ˈtʌnl/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "隧道；地道（Dust2 报点：上/下 B 洞）",
+          "memoryTip": "【地图报点记词】Dust2 进攻 B 点的必经暗道就叫 Upper / Lower Tunnel，开局 Rush B 必喊报点！",
+          "example": "Listen closely for footsteps running inside Upper Tunnel."
+        }
+      ]
+    },
+    {
+      "id": "eleague-boston-2018-stewie2k-inferno",
       "event": "ELEAGUE Major Boston 2018",
       "year": 2018,
       "eraTag": "CS:GO",
-      "player": "Skadoodle",
+      "player": "Stewie2k",
       "team": "Cloud9",
       "map": "Inferno",
-      "calloutZone": "BOILER · RUINS",
-      "stage": "Grand Final vs FaZe",
+      "calloutZone": "B SITE · BOILER · RUINS",
+      "stage": "Grand Final Map 3 vs FaZe",
       "weapon": "AWP",
+      "casterName": "James Bardolph & DDK",
+      "startSec": 11,
+      "bilibiliStartSec": 18,
+      "bilibiliBvid": "BV1J34y1R7zr",
+      "youtubeId": "ri5zxSy_9yM",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/45e0deb9c6720b432ab9f904a1c0241064cab72b.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Holding near Boiler and Ruins under enormous pressure in double overtime, Cloud9 stay calm as the bomb is defused! With pure passion, they have achieved a historic victory for North America!",
-      "translation": "双加时在锅炉房与棺材废墟旁顶住巨大压力，Cloud9 沉着冷静完成拆包！凭借纯粹的激情，他们为北美赢下了载入史册的胜利！",
-      "sourceNote": "2018 波士顿 Major 双加时封神战改编，含 Inferno 锅炉房/废墟报点与 Passion UA 战队词",
+      "loopStartMs": 11000,
+      "loopEndMs": 42000,
+      "commentary": "The Molotov comes in, but so does the rotation! Stewie's on his own! But look at the time! Look at the time! There's seven seconds to plant the bomb! They're trying to build pyramids, but there's no more clay! Stewie won the round! We go to overtime! They've done it! How have they done that?!",
+      "translation": "燃烧瓶飞进来了，但回防也赶到了！Stewie 独自一人守在 B 点！快看时间！快看时间！只剩七秒下包了！他们想盖起金字塔，却早已没有泥土！Stewie 赢下了这一回合！我们进入加时赛！他们做到了！他们究竟是怎么做到的？！",
+      "sourceNote": "实录原声逐字稿 · 2018 波士顿 Major 决赛 Stewie2k B 点绝境守包原声（James Bardolph，00:11 起）",
       "words": [
+        {
+          "word": "rotation",
+          "forms": [
+            "rotations"
+          ],
+          "phonetic": "/rəʊˈteɪʃn/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "回防；轮转；旋转",
+          "memoryTip": "CS 每局必喊高频词 rotate（回防/转点）的名词形式！“so does the rotation” 就是队友火速赶来回防！",
+          "example": "A fast CT rotation saved the bombsite with seconds remaining."
+        },
+        {
+          "word": "pyramid",
+          "forms": [
+            "pyramids"
+          ],
+          "phonetic": "/ˈpɪrəmɪd/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "金字塔；锥形堆叠",
+          "memoryTip": "波士顿 Major 史上最经典神比喻：FaZe 企图强行搭人梯/拖时间强下包，Bardolph 脱口而出 “trying to build pyramids”！",
+          "example": "FaZe tried to build pyramids in the final seven seconds."
+        },
+        {
+          "word": "clay",
+          "forms": [],
+          "phonetic": "/kleɪ/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "黏土；泥土；陶土",
+          "memoryTip": "紧接上一句神级典故：“there's no more clay!”（想建金字塔却没砖没土了——时间耗尽、无力回天！）",
+          "example": "Without enough time or clay, their late B execute collapsed."
+        },
+        {
+          "word": "overtime",
+          "forms": [],
+          "phonetic": "/ˈəʊvətaɪm/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n. / adv.",
+          "meaning": "加时赛；加班",
+          "memoryTip": "over(超出) + time(时间) → 15:15 拖入加时赛（We go to overtime!），最终 Cloud9 双加时为北美捧起首座 Major！",
+          "example": "Stewie2k's solo B-site hold forced the grand final into overtime."
+        },
         {
           "word": "boiler",
           "forms": [
@@ -1061,8 +1145,8 @@
           "category": "CALLOUT",
           "pos": "n.",
           "meaning": "锅炉；锅炉房（Inferno 报点：A1 锅炉房）",
-          "memoryTip": "【地图报点记词】boil(煮沸) + er → 烧水锅炉！Inferno 炼狱小镇连接中路与 A 二楼的那个小房间，老玩家张口就是 “One in Boiler!”。",
-          "example": "Watch the door inside Boiler before walking up mid."
+          "memoryTip": "【地图报点记词】boil(煮沸) + er → Inferno 连接中路与 A 二楼的那个小房就是 Boiler（锅炉房）！",
+          "example": "Check the tight corner inside Boiler before walking up mid."
         },
         {
           "word": "ruin",
@@ -1073,42 +1157,9 @@
           "level": "CET4",
           "category": "CALLOUT",
           "pos": "n. / v.",
-          "meaning": "废墟（常作复数 ruins）；毁坏（Inferno 报点：B 教堂废墟/棺材）",
-          "memoryTip": "【地图报点记词】Inferno B 点后方教堂残垣区域英文就叫 Ruins（废墟）！做动词意为“毁掉（ruin the economy 摧毁对手经济）”。",
-          "example": "Smoke off Ruins so the CTs cannot spam through the doorway."
-        },
-        {
-          "word": "enormous",
-          "forms": [],
-          "phonetic": "/ɪˈnɔːməs/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "巨大的；庞大的",
-          "memoryTip": "e(超出) + norm(标准，同 normal) + ous → 远超正常范围的。Major 决赛双加时的心理重压正是 enormous pressure。",
-          "example": "There was enormous pressure on both teams during double overtime."
-        },
-        {
-          "word": "pressure",
-          "forms": [],
-          "phonetic": "/ˈpreʃə(r)/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "压力；压强；迫使",
-          "memoryTip": "press(按压) + ure。under pressure（处于高压下）是四六级阅读与听力高频词组。",
-          "example": "Under intense pressure, Stewie2K anchored B site alone."
-        },
-        {
-          "word": "calm",
-          "forms": [],
-          "phonetic": "/kɑːm/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj. / v.",
-          "meaning": "冷静的；平静的；使镇定",
-          "memoryTip": "注意字母 l 不发音 /kɑːm/。联想 Skadoodle 的著名“冰山面瘫脸”——双加时决胜局依然 calm 到连 l 都懒得读。",
-          "example": "Stay calm and trade your teammate cleanly."
+          "meaning": "废墟（常作 ruins）；毁坏（Inferno 报点：B 教堂废墟）",
+          "memoryTip": "【地图报点记词】Inferno B 包点后方教堂残垣区域英文报点就是 Ruins（废墟/棺材），做动词意为“摧毁经济”。",
+          "example": "Smoke off Ruins so defenders cannot spam toward B bombsite."
         },
         {
           "word": "passion",
@@ -1119,53 +1170,257 @@
           "level": "CET4",
           "category": "TEAM",
           "pos": "n.",
-          "meaning": "激情；热情；酷爱（Passion UA 战队同名）",
-          "memoryTip": "【战队名记词】上海 Major 亮眼黑马战队 Passion UA（激情战队）！passion = 炽热激情，热情洋溢的形容词是 passionate。",
-          "example": "Passion UA surprised veterans with fearless CS2 tactics."
+          "meaning": "激情；热情（Passion UA 战队同名）",
+          "memoryTip": "【战队名记词】Major 黑马战队 Passion UA（激情战队）！波士顿主场粉丝的炽热呐喊也是最纯粹的 passion。",
+          "example": "Cloud9 played with fearless passion in front of the Boston crowd."
+        }
+      ]
+    },
+    {
+      "id": "esl-cologne-2016-s1mple-cache",
+      "event": "ESL One Cologne 2016",
+      "year": 2016,
+      "eraTag": "CS:GO",
+      "player": "s1mple",
+      "team": "Team Liquid",
+      "map": "Cache",
+      "calloutZone": "B HEAVEN · CHECKERS",
+      "stage": "Semi-final vs Fnatic",
+      "weapon": "AWP",
+      "casterName": "James Bardolph & DDK",
+      "startSec": 3,
+      "bilibiliStartSec": 3,
+      "bilibiliBvid": "BV1qcHJe8EYT",
+      "youtubeId": "Nj-3kUXmRoc",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/a3807917065d89d402331e36c021b9cefcf05c0e.jpg",
+      "videoUrl": "",
+      "loopStartMs": 3000,
+      "loopEndMs": 26000,
+      "commentary": "s1mple just jumping casually into the site! What is this from s1mple?! Are you serious?! What is that?! You can't do that, s1mple! That's not allowed! This is not FPL, this is a Major! James, s1mple is an assassin! This guy is absolutely unbelievable! He's the X-factor for Team Liquid — there is no question!",
+      "translation": "s1mple 就这么漫不经心地纵身跳进包点！s1mple 这是什么操作？！你是认真的吗？！那是什么鬼？！你不能这么打啊 s1mple！这是不被允许的！这不是 FPL 路人局，这是 Major 啊！James，s1mple 简直就是一名冷血刺客！这家伙实在太不可思议了！他就是 Team Liquid 的胜负手 X 因素——毫无疑问！",
+      "sourceNote": "实录原声逐字稿 · 2016 科隆 Major Cache 盲狙天使涂鸦原声（James Bardolph & DDK，00:03 起）",
+      "words": [
+        {
+          "word": "casually",
+          "forms": [],
+          "phonetic": "/ˈkæʒuəli/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adv.",
+          "meaning": "漫不经心地；随意地；轻描淡写地",
+          "memoryTip": "casual(随意的) + ly → 18 岁森破从 B 点天堂纵身跃下盲狙，解说调侃他跳得像散步一样 casually！",
+          "example": "He dropped casually from Heaven and hit two no-scopes."
         },
         {
-          "word": "achieve",
+          "word": "serious",
+          "forms": [],
+          "phonetic": "/ˈsɪəriəs/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "认真的；严肃的；严重的",
+          "memoryTip": "口语第一高频惊叹句 “Are you serious?!”（你认真的吗？！/ 没开玩笑吧？！），CS 听力与日常交流必备。",
+          "example": "Are you serious? He didn't even scope in for either shot!"
+        },
+        {
+          "word": "allow",
           "forms": [
-            "achieved",
-            "achieves",
-            "achieving"
+            "allows",
+            "allowed",
+            "allowing"
           ],
-          "phonetic": "/əˈtʃiːv/",
+          "phonetic": "/əˈlaʊ/",
           "level": "CET4",
           "category": "COMMENTARY",
           "pos": "v.",
-          "meaning": "实现；达到；赢得（成功）",
-          "memoryTip": "a + chieve(≈ chief 顶端) → 登顶。名词 achievement 就是 Steam 成就徽章！",
-          "example": "They finally achieved their dream of lifting a Major trophy."
+          "meaning": "允许；准许",
+          "memoryTip": "CS 史诗级梗台词：“You can't do that, s1mple! That's not allowed!”（开挂般的操作简直犯规不允许！）",
+          "example": "Hitting two falling no-scopes in a Major should not be allowed."
         },
         {
-          "word": "historic",
-          "forms": [],
-          "phonetic": "/hɪˈstɒrɪk/",
+          "word": "assassin",
+          "forms": [
+            "assassins"
+          ],
+          "phonetic": "/əˈsæsn/",
           "level": "CET6",
           "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "有历史意义的；载入史册的",
-          "memoryTip": "六级常考辨析：historic = 载入史册的（北美首个 Major 冠军）；historical = 与历史题材相关的。",
-          "example": "Boston witnessed a historic night for North American esports."
+          "pos": "n.",
+          "meaning": "刺客；暗杀者",
+          "memoryTip": "经典拼写巧记：ass + ass + in → 两条驴夹着 in！DDK 惊呼 “s1mple is an assassin!”（冷血暗杀者！）",
+          "example": "With an AWP in hand, s1mple moves like a silent assassin."
         },
         {
-          "word": "victory",
+          "word": "absolutely",
+          "forms": [],
+          "phonetic": "/ˈæbsəluːtli/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adv.",
+          "meaning": "完全地；简直；绝对地",
+          "memoryTip": "CS 英文解说第一强化副词：“This guy is absolutely unbelievable!”（简直不可思议！）",
+          "example": "The Cache graffiti play was absolutely unforgettable."
+        },
+        {
+          "word": "liquid",
+          "forms": [],
+          "phonetic": "/ˈlɪkwɪd/",
+          "level": "CET4",
+          "category": "TEAM",
+          "pos": "n. / adj.",
+          "meaning": "液体；液态的；流畅的（Team Liquid 液体战队）",
+          "memoryTip": "【战队名+原声双命中】北美豪门 Team Liquid（液体队），队标是水流凝成的蓝色骏马；liquid assets = 流动资产。",
+          "example": "s1mple served as the ultimate X-factor for Team Liquid."
+        },
+        {
+          "word": "question",
           "forms": [
-            "victories"
+            "questions"
           ],
-          "phonetic": "/ˈvɪktəri/",
+          "phonetic": "/ˈkwestʃən/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "疑问；问题；质疑（no question 毫无疑问）",
+          "memoryTip": "固定搭配 “there is no question” = 毫无疑问（同 without a doubt），四六级写作高频强调句！",
+          "example": "There is no question that his play earned a permanent graffiti."
+        },
+        {
+          "word": "warehouse",
+          "forms": [
+            "warehouses"
+          ],
+          "phonetic": "/ˈweəhaʊs/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "仓库（Cache 报点：中路/A 仓库）",
+          "memoryTip": "【地图报点记词】ware(货物) + house(屋子) → Cache 死城之谜充满切尔诺贝利工业风，核心区域正是仓库 Warehouse！",
+          "example": "Terrorists smoked mid outside the Warehouse before splitting B."
+        },
+        {
+          "word": "imperial",
+          "forms": [],
+          "phonetic": "/ɪmˈpɪəriəl/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "adj.",
+          "meaning": "帝国的；威严的（Imperial 巴西战队）",
+          "memoryTip": "【战队名记词】巴西老将 FalleN 曾领衔的传奇战队 Imperial（帝国战队），来自 empire 的形容词形式。",
+          "example": "Imperial brought veteran composure to every Major qualifier."
+        }
+      ]
+    },
+    {
+      "id": "mlg-columbus-2016-coldzera-mirage",
+      "event": "MLG Columbus 2016",
+      "year": 2016,
+      "eraTag": "CS:GO",
+      "player": "coldzera",
+      "team": "Luminosity",
+      "map": "Mirage",
+      "calloutZone": "B APARTMENTS · VAN",
+      "stage": "Semi-final vs Team Liquid",
+      "weapon": "AWP",
+      "casterName": "DDK & James Bardolph",
+      "startSec": 5,
+      "bilibiliStartSec": 19,
+      "bilibiliBvid": "BV1S24y1U7sQ",
+      "youtubeId": "cjOVXdarUTs",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/773de3a05ad439e05f798294524a3402d259f661.jpg",
+      "videoUrl": "",
+      "loopStartMs": 5000,
+      "loopEndMs": 33000,
+      "commentary": "Yeah, there's a lot of pressure on him — he's got to hit these shots. We saw FalleN in this spot before, the same spot, but with much more utility to work with. Here it comes once again... The first face is adreN, he's gonna hit the ground, there's cold — OH WHAT?! THE JUMPING DOUBLE FROM COLD! What is going on right now?! How does he do this?! Cold has saved Luminosity with the AWP play — unthinkable scenes there on the B Apartments!",
+      "translation": "是的，他身上背负着巨大压力——他必须命中这几枪。我们之前见过 FalleN 站在这个点位，同一个位置，但当时手头道具要充裕得多。进攻又来了……第一个露头的是 adreN，他倒地了，cold 还在——哦什么鬼？！来自 cold 的空中跳狙双杀！现在到底发生了什么？！他究竟是怎么做到的？！cold 用这波大狙拯救了 Luminosity——B 公寓（B 二楼）上演了不可思议的惊世一幕！",
+      "sourceNote": "实录原声逐字稿 · 2016 MLG 哥伦布 Major 冷神跳狙涂鸦 ESEA 官方原声（DDK & Bardolph，00:05 起）",
+      "words": [
+        {
+          "word": "pressure",
+          "forms": [],
+          "phonetic": "/ˈpreʃə(r)/",
           "level": "CET4",
           "category": "COMMENTARY",
           "pos": "n.",
-          "meaning": "胜利；成功",
-          "memoryTip": "vict(征服) + ory → 胜利。拆包完成全员举起 V 字手势，波士顿主场沸腾。",
-          "example": "The dramatic victory cemented Cloud9's place in Major history."
+          "meaning": "压力；压强",
+          "memoryTip": "9:15 赛点绝境独守 B 点，解说开篇即点出 “there's a lot of pressure on him”——高压之下方见真章！",
+          "example": "Facing six match points put enormous pressure on coldzera."
+        },
+        {
+          "word": "utility",
+          "forms": [
+            "utilities"
+          ],
+          "phonetic": "/juːˈtɪləti/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "道具（烟闪火雷）；实用性；公用事业",
+          "memoryTip": "CS 玩家最熟悉的六级神词！烟雾弹、闪光弹、燃烧瓶、手雷统称 utility（道具）；生活中还指水电煤公用事业！",
+          "example": "Defending B Apartments without utility seemed almost impossible."
+        },
+        {
+          "word": "luminosity",
+          "forms": [],
+          "phonetic": "/ˌluːmɪˈnɒsəti/",
+          "level": "CET6",
+          "category": "TEAM",
+          "pos": "n.",
+          "meaning": "光辉；亮度；耀眼光芒（Luminosity 战队）",
+          "memoryTip": "【战队名+原声双命中】巴西传奇夺冠战队 Luminosity（光辉队）= lumin(光，同 illuminate 照亮) + osity！",
+          "example": "coldzera saved Luminosity at 9–15 to spark a legendary comeback."
+        },
+        {
+          "word": "unthinkable",
+          "forms": [],
+          "phonetic": "/ʌnˈθɪŋkəbl/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "不可想象的；难以置信的",
+          "memoryTip": "un(不) + think(想) + able → 连做梦都想不到的神操作！DDK 经典名句 “Unthinkable scenes there on the B Apartments!”",
+          "example": "Landing a jumping AWP double kill at match point was unthinkable."
+        },
+        {
+          "word": "scene",
+          "forms": [
+            "scenes"
+          ],
+          "phonetic": "/siːn/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "场面；景象；现场",
+          "memoryTip": "名场面英文就叫 iconic scene！解说脱口而出 “Unthinkable scenes”——全场观众起立陷入疯狂！",
+          "example": "Unforgettable scenes unfolded inside the Columbus arena."
+        },
+        {
+          "word": "apartment",
+          "forms": [
+            "apartments"
+          ],
+          "phonetic": "/əˈpɑːtmənt/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "公寓（Mirage 报点：B 二楼公寓）",
+          "memoryTip": "【地图报点+原声双命中】DDK 亲口喊出 “on the B Apartments”！打 Mirage 必听报点 B Apps = B Apartments！",
+          "example": "Five attackers rushed straight out of B Apartments toward Van."
+        },
+        {
+          "word": "pit",
+          "forms": [
+            "pits"
+          ],
+          "phonetic": "/pɪt/",
+          "level": "CET4",
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "深坑；凹坑（Inferno / Dust2 报点：A 大坑）",
+          "memoryTip": "【地图报点记词】Inferno 与 Dust2 A 点那个只露头皮的大坑统称 Pit，短小精悍的四级高频词，pitfall = 陷阱。",
+          "example": "Flashing the rifler tucked inside A Pit takes careful timing."
         }
-      ],
-      "bilibiliBvid": "BV1J34y1R7zr",
-      "youtubeId": "ri5zxSy_9yM",
-      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/45e0deb9c6720b432ab9f904a1c0241064cab72b.jpg"
+      ]
     },
     {
       "id": "dh-london-2015-happy-inferno",
@@ -1178,13 +1433,116 @@
       "calloutZone": "BANANA · ALLEY",
       "stage": "Grand Final vs TSM",
       "weapon": "DEAGLE",
+      "casterName": "Semmler",
+      "startSec": 7,
+      "bilibiliStartSec": 0,
+      "bilibiliBvid": "BV1ZM4y1M7Zt",
+      "youtubeId": "nO5Z9J_d0p4",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/e295906fb0f72e4ae2648e0ee22da253cf6fde6f.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Stepping down the Alley with a Desert Eagle, Happy unleashes a devastating sequence of headshots! Five consecutive kills through the smoke — sheer chaos shattering enemy momentum in an astonishing ace!",
-      "translation": "手持沙漠之鹰踏入狭长小巷（香蕉道），Happy 打出一连串毁灭性爆头！穿烟五连杀——现场一片混乱，用一场令人震惊的五杀彻底击碎对手势头！",
-      "sourceNote": "2015 伦敦香蕉道沙鹰穿烟五杀改编，含 Alley 小巷报点",
+      "loopStartMs": 7000,
+      "loopEndMs": 45000,
+      "commentary": "But TSM, they're scared about this — they aren't rushing this time around. They're taking their sweet time, hoping to catch somebody peek on EnVy's side... And well, that's what happens when you go around the corner: Happy with the Juan Deag! Oh, and another one! Oh, and a third! ... Happy gonna get the quad kill — and the ace! What is this?! A worthy sacrifice — a chair for a round that's going to go down in history without a doubt here! This is a ridiculous performance!",
+      "translation": "但 TSM 对此心存忌惮——这一回他们没有贸然快攻，而是不紧不慢地架枪，盼着抓一个 EnVy 主动拉出来对枪的人……好吧，这就是你拐过转角会付出的代价：Happy 一发沙鹰爆头！哦，又来一个！哦，第三个！！……Happy 要拿四杀了——五杀 ACE！！这是什么啊？！值得的牺牲——砸坏一把椅子换来一回合毫无疑问载入史册的神迹！这简直是荒谬绝伦的逆天表现！",
+      "sourceNote": "实录原声逐字稿 · 2015 伦敦香蕉道沙鹰五杀 HLTV 官方原声（Semmler，00:07 起）",
       "words": [
+        {
+          "word": "scared",
+          "forms": [],
+          "phonetic": "/skeəd/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "害怕的；心存忌惮的",
+          "memoryTip": "scare(惊吓) + d → 忌惮 EnVy 强起沙鹰翻盘，TSM 放慢脚步，“they're scared about this”！",
+          "example": "TSM were scared of rushing blindly into an eco stack."
+        },
+        {
+          "word": "corner",
+          "forms": [
+            "corners"
+          ],
+          "phonetic": "/ˈkɔːnə(r)/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "转角；墙角",
+          "memoryTip": "清点搜角就叫 clear corners！Semmler 刚说完 “when you go around the corner”，Happy 沙鹰一发入魂！",
+          "example": "Never swing wide around the Banana corner without a flash."
+        },
+        {
+          "word": "worthy",
+          "forms": [],
+          "phonetic": "/ˈwɜːði/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "值得的；配得上的",
+          "memoryTip": "Semmler 激动到直接把解说椅坐塌了，笑着大喊 “A worthy sacrifice — a chair for a round...” （椅子塌得太值了！）",
+          "example": "Breaking the caster chair was a worthy sacrifice for that ace."
+        },
+        {
+          "word": "sacrifice",
+          "forms": [
+            "sacrifices",
+            "sacrificed"
+          ],
+          "phonetic": "/ˈsækrɪfaɪs/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "牺牲；献出",
+          "memoryTip": "sacr(神圣) + fice(做) → 庄严献祭。用一把椅子换来 CS 史诗第一沙鹰五杀，堪称史上最欢乐的 sacrifice！",
+          "example": "He laughed that the broken chair was a worthy sacrifice."
+        },
+        {
+          "word": "history",
+          "forms": [],
+          "phonetic": "/ˈhɪstri/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "历史（go down in history 载入史册）",
+          "memoryTip": "四六级翻译与作文超级加分短语：go down in history（载入史册/青史留名），原声直接听懂！",
+          "example": "Happy's five Desert Eagle headshots went down in history."
+        },
+        {
+          "word": "doubt",
+          "forms": [
+            "doubts"
+          ],
+          "phonetic": "/daʊt/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "怀疑；疑问（without a doubt 毫无疑问）",
+          "memoryTip": "注意字母 b 不发音 /daʊt/！固定搭配 without a doubt（毫无疑问）是解说与雅思/六级最高频表达。",
+          "example": "It remains without a doubt the most iconic Deagle ace ever."
+        },
+        {
+          "word": "ridiculous",
+          "forms": [],
+          "phonetic": "/rɪˈdɪkjələs/",
+          "level": "CET6",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "荒谬的；离谱到令人震惊的",
+          "memoryTip": "六级高频词！在电竞英文解说里 ridiculous 常用来狂赞“离谱到不讲道理的神操作”！",
+          "example": "Landing three blind headshots through smoke was simply ridiculous."
+        },
+        {
+          "word": "performance",
+          "forms": [
+            "performances"
+          ],
+          "phonetic": "/pəˈfɔːməns/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "表现；发挥；性能",
+          "memoryTip": "HLTV 赛后评分衡量的就是选手的 performance，电脑显卡帧数性能也是 performance。",
+          "example": "EnVyUs rode that ridiculous performance straight to the title."
+        },
         {
           "word": "alley",
           "forms": [
@@ -1194,97 +1552,24 @@
           "level": "CET6",
           "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "小巷；窄街（Inferno / Anubis 报点：狭长巷道）",
-          "memoryTip": "【地图报点记词】Inferno 匪家通往中路与香蕉道的窄巷（T Alley / Banana Alley）以及 Anubis B 外小巷都叫 Alley！别和 ally（盟友）混了。",
-          "example": "Watch the narrow Alley with a Desert Eagle on an eco round."
+          "meaning": "小巷；窄道（Inferno 报点：香蕉道/匪家窄巷）",
+          "memoryTip": "【地图报点记词】Inferno 狭长通道（T Alley / Banana Alley）就叫 Alley，注意别与 ally（盟友）混淆！",
+          "example": "Happy held the narrow Banana Alley with a Desert Eagle."
         },
         {
-          "word": "devastating",
-          "forms": [],
-          "phonetic": "/ˈdevəsteɪtɪŋ/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "毁灭性的；极具破坏力的",
-          "memoryTip": "de(彻底) + vast(荒芜) + ating → 扫荡一空。700 块沙鹰团灭全起长枪的对手，破坏力堪称 devastating。",
-          "example": "A single eco-round win can have a devastating impact on economy."
-        },
-        {
-          "word": "sequence",
+          "word": "canal",
           "forms": [
-            "sequences"
+            "canals"
           ],
-          "phonetic": "/ˈsiːkwəns/",
+          "phonetic": "/kəˈnæl/",
           "level": "CET4",
-          "category": "COMMENTARY",
+          "category": "CALLOUT",
           "pos": "n.",
-          "meaning": "连续；一连串；次序",
-          "memoryTip": "sequ(跟随，同 sequel 续集) + ence → 一枪接一枪节奏分明的爆头序列。",
-          "example": "The replay broke down the exact sequence of five one-taps."
-        },
-        {
-          "word": "consecutive",
-          "forms": [],
-          "phonetic": "/kənˈsekjətɪv/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "连续不断的；连贯的",
-          "memoryTip": "con(一起) + secut(跟随) + ive → 接连不断。five consecutive kills = 五连杀！",
-          "example": "He landed five consecutive headshots through thick smoke."
-        },
-        {
-          "word": "chaos",
-          "forms": [],
-          "phonetic": "/ˈkeɪɒs/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "混乱；无秩序状态",
-          "memoryTip": "注意读音 /ˈkeɪɒs/（ch 发 /k/）。烟雾里连倒五人，TSM 阵型瞬间彻底陷入 sheer chaos。",
-          "example": "A well-timed flashbang turned the site execute into total chaos."
-        },
-        {
-          "word": "shatter",
-          "forms": [
-            "shatters",
-            "shattered",
-            "shattering"
-          ],
-          "phonetic": "/ˈʃætə(r)/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "粉碎；打碎；彻底破坏",
-          "memoryTip": "拟声记忆：玻璃“哗啦”碎裂声。沙鹰翻盘直接把对手心态与经济彻底 shatter。",
-          "example": "The unexpected ace shattered the opponents' confidence."
-        },
-        {
-          "word": "momentum",
-          "forms": [],
-          "phonetic": "/məˈmentəm/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "势头；动力；动量",
-          "memoryTip": "物理“动量”引申为赛场“势头/气势”：叫战术暂停（timeout）最核心的目的就是打断对手的 momentum。",
-          "example": "Calling a tactical timeout can halt the enemy's momentum."
-        },
-        {
-          "word": "astonishing",
-          "forms": [],
-          "phonetic": "/əˈstɒnɪʃɪŋ/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "令人大为震惊的；惊人的",
-          "memoryTip": "同源词 stun（击晕）→ 像被惊雷劈懵一样！沙鹰穿烟五杀，连对手都愣在座位上。",
-          "example": "Fans watched in disbelief at the astonishing eco-round ace."
+          "meaning": "运河；水道（Anubis 报点：水下运河）",
+          "memoryTip": "【地图报点记词】CS2 竞技图阿努比斯 Anubis 贯穿 A/B 两点的水路就叫 Canal（运河），辨析 channel（频道/海峡）。",
+          "example": "Listen for splashes echoing from Canal toward B connector."
         }
-      ],
-      "bilibiliBvid": "BV1ZM4y1M7Zt",
-      "youtubeId": "nO5Z9J_d0p4",
-      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/e295906fb0f72e4ae2648e0ee22da253cf6fde6f.jpg"
+      ]
     },
     {
       "id": "esl-cologne-2014-olofmeister-overpass",
@@ -1294,16 +1579,89 @@
       "player": "olofmeister",
       "team": "Fnatic",
       "map": "Overpass",
-      "calloutZone": "FOUNTAIN · B SITE",
+      "calloutZone": "B SITE · FOUNTAIN",
       "stage": "Semi-final vs Dignitas",
       "weapon": "DEFUSE",
+      "casterName": "Anders & Semmler",
+      "startSec": 11,
+      "bilibiliStartSec": 10,
+      "bilibiliBvid": "BV1ra411K71U",
+      "youtubeId": "sky3WydyiX8",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/ca60299a114229511a24b2a331e68c5878b64548.jpg",
       "videoUrl": "",
-      "loopStartMs": 0,
-      "loopEndMs": 15000,
-      "commentary": "Past the Fountain as flames are consuming the bombsite, olofmeister refuses to hesitate! With extraordinary courage like a rising Aurora, he makes the ultimate sacrifice to secure a critical round — an immortal moment!",
-      "translation": "越过游乐园喷泉，烈焰正在吞噬包点，但 olofmeister 毫不犹豫！怀着如极光般耀眼的非凡勇气，他做出终极牺牲拿下关键一分——永载史册的不朽瞬间！",
-      "sourceNote": "2014 科隆 Major 火中强拆经典改编，含 Overpass 喷泉报点与 Aurora 战队名",
+      "loopStartMs": 11000,
+      "loopEndMs": 30000,
+      "commentary": "But it's a 2v4, and it's going to be desperately hard to hold on to... But the defuse — the defuse is coming in! He's still going! Oh, olof just about gets it as the flames come in! And look at the little dance of happiness! That is how to control your nerves in a situation!",
+      "translation": "但这是个 2 打 4，想要守住局势会极其艰难……但是拆包——拆包开始了！他还在坚持强拆！哦，就在烈焰吞噬的瞬间，olof 刚好拆掉了雷包！快看他开心跳起的小碎步！这就是在高压局势下控制住自己神经的教科书示范！",
+      "sourceNote": "实录原声逐字稿 · 2014 科隆 Major 奥拉夫火中强拆涂鸦原声（Anders，00:11 起）",
       "words": [
+        {
+          "word": "desperate",
+          "forms": [
+            "desperately"
+          ],
+          "phonetic": "/ˈdespərət/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "adj.",
+          "meaning": "绝望的；极其艰难的（desperately adv. 极度地）",
+          "memoryTip": "de(去掉) + sper(希望) + ate → 14:14 天王山残局，解说直呼 “desperately hard to hold on to”！",
+          "example": "Dignitas fought desperately to defend the 14–14 bombsite."
+        },
+        {
+          "word": "flame",
+          "forms": [
+            "flames"
+          ],
+          "phonetic": "/fleɪm/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n. / v.",
+          "meaning": "火焰；烈焰；燃烧",
+          "memoryTip": "Overpass B 包点燃烧瓶烈火熊熊燃起，“as the flames come in”——拆包瞬间角色倒在火海，成就永久天使涂鸦！",
+          "example": "olofmeister kept defusing even as the Molotov flames rose."
+        },
+        {
+          "word": "control",
+          "forms": [
+            "controls",
+            "controlled",
+            "controlling"
+          ],
+          "phonetic": "/kənˈtrəʊl/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "v. / n.",
+          "meaning": "控制；掌控；克制",
+          "memoryTip": "解说金句 “That is how to control your nerves”——血条狂掉却纹丝不动按死 E 键，极致的心理掌控！",
+          "example": "Map control and emotional control win Major semi-finals."
+        },
+        {
+          "word": "nerve",
+          "forms": [
+            "nerves"
+          ],
+          "phonetic": "/nɜːv/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "神经；胆量；冷静镇定（nerves 紧张情绪）",
+          "memoryTip": "nerves of steel（钢铁般的神经）！常人见火松手保枪，唯有奥拉夫在火海中稳住 nerves 极限强拆！",
+          "example": "Staying on the bomb at 14–14 required nerves of steel."
+        },
+        {
+          "word": "situation",
+          "forms": [
+            "situations"
+          ],
+          "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+          "level": "CET4",
+          "category": "COMMENTARY",
+          "pos": "n.",
+          "meaning": "局势；处境；局面",
+          "memoryTip": "CS 残局叫 clutch situation，四六级作文与听力最高频基础名词之一。",
+          "example": "He handled an impossible post-plant situation with ice-cold calm."
+        },
         {
           "word": "fountain",
           "forms": [
@@ -1314,60 +1672,8 @@
           "category": "CALLOUT",
           "pos": "n.",
           "meaning": "喷泉；源泉（Overpass 报点：游乐园喷泉）",
-          "memoryTip": "【地图报点记词】死亡游乐园 Overpass 进攻 A 大道前必经的那座中央喷水池就叫 Fountain（喷泉）！排位常喊 “Two pushing Fountain!”。",
-          "example": "Throw a deep smoke toward Fountain to delay the A push."
-        },
-        {
-          "word": "consume",
-          "forms": [
-            "consumes",
-            "consumed",
-            "consuming"
-          ],
-          "phonetic": "/kənˈsjuːm/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "消耗；吞噬；烧毁",
-          "memoryTip": "con(全部) + sume(拿光) → 吞噬殆尽。燃烧瓶的烈火正在吞噬（consuming）B 包点，血条飞速见底。",
-          "example": "Fire quickly consumed the corner around the planted bomb."
-        },
-        {
-          "word": "hesitate",
-          "forms": [
-            "hesitates",
-            "hesitated",
-            "hesitating"
-          ],
-          "phonetic": "/ˈhezɪteɪt/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "v.",
-          "meaning": "犹豫；踌躇",
-          "memoryTip": "谐音记忆：he(他) + sit(坐着不动) + ate → 面对燃烧瓶一毫秒都没 hesitate，死按 E 键强拆到底。",
-          "example": "Never hesitate when the defuse timer is ticking down."
-        },
-        {
-          "word": "extraordinary",
-          "forms": [],
-          "phonetic": "/ɪkˈstrɔːdnri/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "非凡的；极其出色的",
-          "memoryTip": "extra(超出) + ordinary(普通) → 超凡脱俗。常人见火松手保枪，唯有他敢火海强拆。",
-          "example": "Pulling off a defuse inside a Molotov takes extraordinary nerve."
-        },
-        {
-          "word": "courage",
-          "forms": [],
-          "phonetic": "/ˈkʌrɪdʒ/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "n.",
-          "meaning": "勇气；胆量",
-          "memoryTip": "cour = cor(心，同 core 核心 / encourage 鼓励) → 来自内心的无畏力量。",
-          "example": "It took immense courage to stay on the bomb until the last tick."
+          "memoryTip": "【地图报点记词】死亡游乐园 Overpass 进攻 A 大道前必经的那座喷水池就叫 Fountain（喷泉）！",
+          "example": "Throw an early smoke toward Fountain on Overpass A side."
         },
         {
           "word": "aurora",
@@ -1377,50 +1683,23 @@
           "category": "TEAM",
           "pos": "n.",
           "meaning": "极光；曙光（Aurora Gaming 极光战队）",
-          "memoryTip": "【战队名记词】CS2 一线劲旅 Aurora Gaming（极光战队）！aurora 原指罗马黎明女神与北极光（aurora borealis），六级美文高频优雅词。",
-          "example": "Aurora Gaming rose rapidly through the CS2 world rankings."
+          "memoryTip": "【战队名记词】CS2 劲旅 Aurora Gaming（极光战队）！原指罗马黎明女神与北极光，六级美文高频优雅词。",
+          "example": "Aurora Gaming climbed steadily into the CS2 top ten rankings."
         },
         {
-          "word": "sacrifice",
+          "word": "temple",
           "forms": [
-            "sacrifices",
-            "sacrificed",
-            "sacrificing"
+            "temples"
           ],
-          "phonetic": "/ˈsækrɪfaɪs/",
+          "phonetic": "/ˈtempl/",
           "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "n. / v.",
-          "meaning": "牺牲；献出",
-          "memoryTip": "拆包成功的同时角色倒在火海——用自己一命的 sacrifice 换来全队 15:14 赛点。",
-          "example": "He made a selfless sacrifice so his team could reach match point."
-        },
-        {
-          "word": "critical",
-          "forms": [],
-          "phonetic": "/ˈkrɪtɪkl/",
-          "level": "CET4",
-          "category": "COMMENTARY",
-          "pos": "adj.",
-          "meaning": "关键的；危急的；批评的",
-          "memoryTip": "游戏里“暴击”叫 critical hit；14:14 天王山局正是最决定命运的 critical round。",
-          "example": "Winning that critical round shifted the entire semi-final."
-        },
-        {
-          "word": "immortal",
-          "forms": [],
-          "phonetic": "/ɪˈmɔːtl/",
-          "level": "CET6",
-          "category": "COMMENTARY",
-          "pos": "adj. / n.",
-          "meaning": "不朽的；永垂不朽的",
-          "memoryTip": "im(不) + mort(死亡，同 mortal 凡人) + al → 永生不朽。Overpass B 包点的火中拆包涂鸦让这一幕永远 immortal。",
-          "example": "Valve honored the play with an immortal graffiti on Overpass."
+          "category": "CALLOUT",
+          "pos": "n.",
+          "meaning": "神庙；寺庙（Anubis / Ancient 报点：神庙）",
+          "memoryTip": "【地图报点记词】Anubis B 点后方与 Ancient A 点回防石殿都叫 Temple（神庙），CS2 新图高频报点！",
+          "example": "Two defenders rotated from Temple to retake the bombsite."
         }
-      ],
-      "bilibiliBvid": "BV1T4411v7Cz",
-      "youtubeId": "Rd3Uc8Nr0vA",
-      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/4be359042c8ba7fbd709c00036f6feb482a9749d.jpg"
+      ]
     }
   ]
 }

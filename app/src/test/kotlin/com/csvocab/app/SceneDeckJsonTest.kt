@@ -3,15 +3,18 @@ package com.csvocab.app
 import com.csvocab.app.data.SceneRepository
 import com.csvocab.app.data.WordCategory
 import com.csvocab.app.ui.components.findWordMatches
+import com.csvocab.app.ui.components.resolveClozeContext
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 
 /**
- * 校验 app/src/main/assets/scenes.json 的完整性：
- * 12 场名场面（含近五年 CS2/CS:GO 赛事）、解说词/地图报点/战队名三维度覆盖、
- * 零重复词条，且每个词条都能在其解说句中准确命中（确保精听高亮与听解说填空正常挖空）。
+ * 校验 app/src/main/assets/scenes.json 的完整性与原声逐字一致性：
+ * 1. 12 场名场面（含 >=7 场 2021–2025 近年赛事）、具备真实解说员 casterName 与空降时间戳 startSec
+ * 2. >=100 个无重复 CET-4/6 词汇，完整覆盖原声解说 / 地图报点 / 战队名三维度
+ * 3. 所有 COMMENTARY 词 100% 逐字命中原声解说 commentary；所有 CALLOUT/TEAM 战场情报词在原声或例句中可准确挖空
+ * 4. 每场均具备真实 B 站 BV 号、11 位 YouTube ID 与 https 真实赛事封面，无任何合成假视频残留
  */
 class SceneDeckJsonTest {
 
@@ -26,7 +29,7 @@ class SceneDeckJsonTest {
     }
 
     @Test
-    fun `scenes json covers 12 scenes including recent 5-year CS2 events and all 3 categories`() {
+    fun `scenes json covers 12 verbatim scenes including recent 5-year events and all 3 categories`() {
         val deck = SceneRepository.decode(loadAssetsJson())
         assertTrue("Expected at least 12 highlight scenes", deck.scenes.size >= 12)
 
@@ -42,6 +45,9 @@ class SceneDeckJsonTest {
             assertTrue("${scene.id}: event blank", scene.event.isNotBlank())
             assertTrue("${scene.id}: player blank", scene.player.isNotBlank())
             assertTrue("${scene.id}: map blank", scene.map.isNotBlank())
+            assertTrue("${scene.id}: casterName blank", scene.casterName.isNotBlank())
+            assertTrue("${scene.id}: startSec must be >= 0", scene.startSec >= 0)
+            assertTrue("${scene.id}: effectiveBilibiliStartSec must be >= 0", scene.effectiveBilibiliStartSec >= 0)
             assertTrue("${scene.id}: commentary blank", scene.commentary.isNotBlank())
             assertTrue("${scene.id}: translation blank", scene.translation.isNotBlank())
             assertTrue(
@@ -59,7 +65,7 @@ class SceneDeckJsonTest {
                 assertTrue("$key: memoryTip blank", word.memoryTip.isNotBlank())
             }
         }
-        assertTrue("Expected >= 85 distinct CET-4/6 words, got ${allWordKeys.size}", allWordKeys.size >= 85)
+        assertTrue("Expected >= 100 distinct CET-4/6 words, got ${allWordKeys.size}", allWordKeys.size >= 100)
         assertEquals(
             "Deck must include COMMENTARY, CALLOUT, and TEAM vocabulary",
             setOf(WordCategory.COMMENTARY, WordCategory.CALLOUT, WordCategory.TEAM),
@@ -68,16 +74,24 @@ class SceneDeckJsonTest {
     }
 
     @Test
-    fun `every vocabulary word in scenes json matches inside its commentary for highlighting and cloze`() {
+    fun `every commentary word matches verbatim and every intel word resolves a valid cloze context`() {
         val deck = SceneRepository.decode(loadAssetsJson())
         deck.scenes.forEach { scene ->
-            val matchedWords = findWordMatches(scene.commentary, scene.words)
+            val matchedInCommentary = findWordMatches(scene.commentary, scene.words)
                 .map { it.word.word.lowercase() }
                 .toSet()
+
             scene.words.forEach { vocab ->
+                if (vocab.category == WordCategory.COMMENTARY) {
+                    assertTrue(
+                        "Scene '${scene.id}' verbatim commentary did not contain COMMENTARY word '${vocab.word}' (forms=${vocab.forms})",
+                        vocab.word.lowercase() in matchedInCommentary,
+                    )
+                }
+                val (clozeSentence, _) = resolveClozeContext(scene, vocab)
                 assertTrue(
-                    "Scene '${scene.id}' commentary did not match word '${vocab.word}' (forms=${vocab.forms})",
-                    vocab.word.lowercase() in matchedWords,
+                    "Scene '${scene.id}' failed to resolve cloze match for '${vocab.word}'",
+                    findWordMatches(clozeSentence, listOf(vocab)).isNotEmpty(),
                 )
             }
         }

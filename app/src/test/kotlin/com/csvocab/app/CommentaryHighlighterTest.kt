@@ -1,10 +1,14 @@
 package com.csvocab.app
 
 import com.csvocab.app.data.CetLevel
+import com.csvocab.app.data.HighlightScene
 import com.csvocab.app.data.VocabWord
 import com.csvocab.app.data.WordCategory
 import com.csvocab.app.ui.components.buildClozeAnnotatedString
+import com.csvocab.app.ui.components.extractFocusedContext
 import com.csvocab.app.ui.components.findWordMatches
+import com.csvocab.app.ui.components.partitionSceneWords
+import com.csvocab.app.ui.components.resolveClozeContext
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -12,15 +16,21 @@ import org.junit.Test
 
 class CommentaryHighlighterTest {
 
-    private fun word(base: String, forms: List<String> = emptyList()) = VocabWord(
+    private fun word(
+        base: String,
+        forms: List<String> = emptyList(),
+        category: WordCategory = WordCategory.COMMENTARY,
+        example: String = "",
+    ) = VocabWord(
         word = base,
         forms = forms,
         phonetic = "/test/",
         level = CetLevel.CET6,
-        category = WordCategory.COMMENTARY,
+        category = category,
         pos = "v.",
         meaning = "测试",
         memoryTip = "记忆法",
+        example = example,
     )
 
     @Test
@@ -59,6 +69,47 @@ class CommentaryHighlighterTest {
         val matches = findWordMatches(text, listOf(shortWord, longPhrase))
         assertEquals(1, matches.size)
         assertEquals("shot clock", text.substring(matches[0].start, matches[0].end))
+    }
+
+    @Test
+    fun `partitions verbatim commentary words from tactical intel callout words and resolves cloze fallback`() {
+        val flawless = word("flawless", category = WordCategory.COMMENTARY)
+        val arch = word("arch", category = WordCategory.CALLOUT, example = "Smoke Arch before executing A.")
+        val scene = HighlightScene(
+            id = "test",
+            event = "Austin Major",
+            player = "ZywOo",
+            team = "Vitality",
+            map = "Inferno",
+            stage = "Final",
+            weapon = "AWP",
+            commentary = "It's all in a damn near flawless form!",
+            translation = "近乎完美！",
+            words = listOf(flawless, arch),
+        )
+
+        val (inCommentary, intel) = partitionSceneWords(scene)
+        assertEquals(listOf(flawless), inCommentary)
+        assertEquals(listOf(arch), intel)
+
+        val (c1, from1) = resolveClozeContext(scene, flawless)
+        assertTrue(from1)
+        assertEquals(scene.commentary, c1)
+
+        val (c2, from2) = resolveClozeContext(scene, arch)
+        assertFalse(from2)
+        assertEquals(arch.example, c2)
+    }
+
+    @Test
+    fun `extractFocusedContext narrows multi-sentence speech to target sentence cleanly`() {
+        val flawless = word("flawless")
+        val speech = "It's all in a damn near flawless form! Poetic ending on Inferno! " +
+            "And there is no denying that in the anatomy of Vitality, apEX and greatness are only one bone apart. " +
+            "From the day he was born, this was his destiny!"
+        val focused = extractFocusedContext(speech, flawless, maxChars = 155)
+        assertTrue(focused.contains("flawless"))
+        assertTrue(focused.length <= 155)
     }
 
     @Test
