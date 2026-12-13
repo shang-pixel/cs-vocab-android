@@ -2,15 +2,15 @@
 
 <img src="docs/logo.svg" alt="CS Vocab Logo" width="104" height="104" />
 
-# CS 名场面背单词 v2.0 (`cs-vocab-android`)
+# CS 名场面背单词 v2.1 (`cs-vocab-android`)
 
-**CS2 暗黑战术 HUD 风格的安卓原生四六级背单词 App —— 用 CS 近五年新旧名场面、地图报点与战队名把四六级核心词刻进 DNA**
+**CS2 暗黑战术 HUD 风格的安卓原生四六级背单词 App —— 用 CS 官方原声英语解说、地图报点与战队名把四六级核心词刻进 DNA**
 
-Jetpack Compose · AndroidX Media3 · Room 数据库持久化 · 听解说填空（SoundPool 爆头音效 + 震动）· 3D 翻转闪卡
+Jetpack Compose · B站直连 / YouTube 官方原声视频 · Media3 本地精听 · Room 数据库持久化 · SoundPool 爆头音效 · 3D 翻转闪卡
 
 <p>
-  <a href="https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.1/CS-Vocab-v2.0.1-release.apk">
-    <img src="https://img.shields.io/badge/直接下载%20v2.0.1%20APK-9.5%20MB%20全离线秒播-DE9B35?style=for-the-badge&logo=android&logoColor=white" alt="直接下载 APK" />
+  <a href="https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.1.0/CS-Vocab-v2.1.0-release.apk">
+    <img src="https://img.shields.io/badge/直接下载%20v2.1.0%20APK-2.4%20MB%20官方原声直装-DE9B35?style=for-the-badge&logo=android&logoColor=white" alt="直接下载 APK" />
   </a>
 </p>
 
@@ -44,9 +44,9 @@ Jetpack Compose · AndroidX Media3 · Room 数据库持久化 · 听解说填空
 
 ## 📥 直接下载安装 APK
 
-- **直链下载（推荐，9.5 MB，内置 12 条全离线 H.264+AAC 英语解说战术回放 MP4，断网/国内网络秒播，Android 8.0+ 直接安装）**：
-  👉 **[CS-Vocab-v2.0.1-release.apk](https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.1/CS-Vocab-v2.0.1-release.apk)**
-- **全部历史版本**：[GitHub Releases 页面](https://github.com/shang-pixel/cs-vocab-android/releases)
+- **直链下载（推荐，仅 2.43 MB，已签名直装，支持 Android 8.0+；内置 12 场官方原声 B 站国内直连 + YouTube 官方频道双源，亦支持导入本地真视频）**：
+  👉 **[CS-Vocab-v2.1.0-release.apk](https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.1.0/CS-Vocab-v2.1.0-release.apk)**
+- **Release 页面**：[GitHub Releases](https://github.com/shang-pixel/cs-vocab-android/releases)
 
 ---
 

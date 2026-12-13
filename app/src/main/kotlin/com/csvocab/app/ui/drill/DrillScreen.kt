@@ -90,9 +90,11 @@ import com.csvocab.app.audio.TacticalFeedbackActions
 import com.csvocab.app.data.CetLevel
 import com.csvocab.app.data.HighlightScene
 import com.csvocab.app.data.MasteryStatus
+import com.csvocab.app.data.VideoSourceMode
 import com.csvocab.app.data.WordCategory
 import com.csvocab.app.data.WordEntry
-import com.csvocab.app.ui.components.TacticalSceneArtwork
+import com.csvocab.app.ui.components.OfficialEmbedVideoPlayer
+import com.csvocab.app.ui.components.SceneRealThumbnail
 import com.csvocab.app.ui.components.buildClozeAnnotatedString
 import com.csvocab.app.ui.components.buildSingleWordHighlight
 import com.csvocab.app.ui.theme.CategoryBadge
@@ -307,7 +309,9 @@ fun DrillScreen(
         when (mode) {
             DrillMode.CLOZE -> ClozeTestBody(
                 entry = entry,
-                videoUrl = state.effectiveVideoUrl(entry.scene),
+                onlineSource = state.preferredOnlineSource,
+                onSelectOnlineSource = state::selectOnlineSource,
+                localVideoUrl = if (state.hasCustomVideo(entry.scene)) state.effectiveVideoUrl(entry.scene) else null,
                 allEntries = state.allWords,
                 indexKey = index,
                 player = player,
@@ -359,7 +363,9 @@ fun DrillScreen(
 @Composable
 private fun ClozeTestBody(
     entry: WordEntry,
-    videoUrl: String,
+    onlineSource: VideoSourceMode,
+    onSelectOnlineSource: (VideoSourceMode) -> Unit,
+    localVideoUrl: String?,
     allEntries: List<WordEntry>,
     indexKey: Int,
     player: ExoPlayer?,
@@ -397,10 +403,12 @@ private fun ClozeTestBody(
             .verticalScroll(rememberScrollState()),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        // 1. 顶部名场面视频区（16:9 紧凑播放，支持自动静音 / 原声切换 + 片段循环）
+        // 1. 顶部名场面官方原声视频区（支持 B站直连 / YouTube / 本地原片，静音与原声一键切换）
         ClozeVideoHeader(
             scene = entry.scene,
-            videoUrl = videoUrl,
+            onlineSource = onlineSource,
+            onSelectOnlineSource = onSelectOnlineSource,
+            localVideoUrl = localVideoUrl,
             player = player,
             muted = muted,
             onToggleMute = { muted = !muted },
@@ -676,40 +684,34 @@ private fun ClozeTestBody(
 @Composable
 private fun ClozeVideoHeader(
     scene: HighlightScene,
-    videoUrl: String,
+    onlineSource: VideoSourceMode,
+    onSelectOnlineSource: (VideoSourceMode) -> Unit,
+    localVideoUrl: String?,
     player: ExoPlayer?,
     muted: Boolean,
     onToggleMute: () -> Unit,
 ) {
-    val isPreview = LocalInspectionMode.current || player == null
-    var isPlaying by remember { mutableStateOf(if (isPreview) true else player!!.isPlaying) }
+    val isPreview = LocalInspectionMode.current
+    val useLocal = !localVideoUrl.isNullOrBlank() && player != null && !isPreview
+    var isPlaying by remember { mutableStateOf(if (isPreview) true else player?.isPlaying == true) }
     var loadError by remember { mutableStateOf<String?>(null) }
-    val mediaKey = "${scene.id}::$videoUrl"
+    val mediaKey = "${scene.id}::${localVideoUrl.orEmpty()}"
 
-    if (!isPreview && player != null) {
+    if (useLocal && player != null && localVideoUrl != null) {
         LaunchedEffect(mediaKey) {
             loadError = null
             if (player.currentMediaItem?.mediaId != mediaKey) {
-                player.setMediaItem(
-                    MediaItem.Builder().setMediaId(mediaKey).setUri(videoUrl).build()
-                )
+                player.setMediaItem(MediaItem.Builder().setMediaId(mediaKey).setUri(localVideoUrl).build())
                 player.prepare()
             }
             player.seekTo(scene.loopStartMs)
             player.playWhenReady = true
         }
-        LaunchedEffect(muted) {
-            player.volume = if (muted) 0f else 1f
-        }
+        LaunchedEffect(muted) { player.volume = if (muted) 0f else 1f }
         DisposableEffect(player) {
             val l = object : Player.Listener {
-                override fun onIsPlayingChanged(playing: Boolean) {
-                    isPlaying = playing
-                }
-
-                override fun onPlayerError(error: PlaybackException) {
-                    loadError = "回放异常：${error.errorCodeName}"
-                }
+                override fun onIsPlayingChanged(playing: Boolean) { isPlaying = playing }
+                override fun onPlayerError(error: PlaybackException) { loadError = "本地视频异常：${error.errorCodeName}" }
             }
             player.addListener(l)
             onDispose { player.removeListener(l) }
@@ -732,77 +734,102 @@ private fun ClozeVideoHeader(
             .clip(RoundedCornerShape(10.dp))
             .border(1.dp, Hud.Line, RoundedCornerShape(10.dp))
             .background(Color.Black)
-            .clickable {
-                if (!isPreview && player != null) {
-                    if (loadError != null) {
-                        loadError = null
-                        player.setMediaItem(MediaItem.Builder().setMediaId(scene.id).setUri(scene.videoUrl).build())
-                        player.prepare()
-                        player.play()
-                    } else if (player.isPlaying) {
-                        player.pause()
-                    } else {
-                        player.play()
+    ) {
+        if (isPreview) {
+            SceneRealThumbnail(scene = scene, compact = true, showPlayBadge = true, modifier = Modifier.fillMaxSize())
+        } else if (useLocal && player != null) {
+            Box(
+                Modifier
+                    .fillMaxSize()
+                    .clickable {
+                        if (player.isPlaying) player.pause() else player.play()
                     }
-                } else {
-                    isPlaying = !isPlaying
+            ) {
+                AndroidView(
+                    factory = { ctx ->
+                        (LayoutInflater.from(ctx).inflate(R.layout.view_hud_player, null) as PlayerView).apply {
+                            this.player = player
+                        }
+                    },
+                    update = { it.player = player },
+                    onRelease = { it.player = null },
+                    modifier = Modifier.fillMaxSize(),
+                )
+                HudCornerBrackets(Modifier.fillMaxSize())
+                loadError?.let { msg ->
+                    Text(
+                        text = msg,
+                        color = Hud.Amber,
+                        fontSize = 11.sp,
+                        modifier = Modifier
+                            .align(Alignment.Center)
+                            .background(Color.Black.copy(alpha = 0.72f), RoundedCornerShape(6.dp))
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                    )
+                }
+                if (!isPlaying) {
+                    Box(
+                        Modifier
+                            .align(Alignment.Center)
+                            .size(44.dp)
+                            .clip(CircleShape)
+                            .background(Color.Black.copy(alpha = 0.6f))
+                            .border(1.dp, Hud.Amber, CircleShape),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(Icons.Filled.PlayArrow, null, tint = Hud.Amber, modifier = Modifier.size(26.dp))
+                    }
                 }
             }
-    ) {
-        if (isPreview || player == null) {
-            TacticalSceneArtwork(scene = scene, compact = true, modifier = Modifier.fillMaxSize())
         } else {
-            AndroidView(
-                factory = { ctx ->
-                    (LayoutInflater.from(ctx).inflate(R.layout.view_hud_player, null) as PlayerView).apply {
-                        this.player = player
-                    }
-                },
-                update = { it.player = player },
-                onRelease = { it.player = null },
+            OfficialEmbedVideoPlayer(
+                scene = scene,
+                sourceMode = onlineSource,
+                muted = muted,
+                autoplay = false,
                 modifier = Modifier.fillMaxSize(),
             )
-            HudCornerBrackets(Modifier.fillMaxSize())
-            loadError?.let { msg ->
-                Text(
-                    text = "$msg · 点击重试",
-                    color = Hud.Amber,
-                    fontSize = 11.sp,
-                    modifier = Modifier
-                        .align(Alignment.Center)
-                        .background(Color.Black.copy(alpha = 0.72f), RoundedCornerShape(6.dp))
-                        .padding(horizontal = 10.dp, vertical = 6.dp),
-                )
-            }
         }
 
-        // 右上角：静音 / 原声 一键切换按钮 + 重播按钮
+        // 右上角：官方源快切（B站 / YT）+ 静音 / 原声开关
         Row(
             modifier = Modifier
                 .align(Alignment.TopEnd)
                 .padding(8.dp),
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            horizontalArrangement = Arrangement.spacedBy(5.dp),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
+            if (!useLocal) {
+                val nextSrc = if (onlineSource == VideoSourceMode.BILIBILI) VideoSourceMode.YOUTUBE else VideoSourceMode.BILIBILI
+                Text(
+                    text = if (onlineSource == VideoSourceMode.BILIBILI) "B站原声" else "YouTube",
+                    color = Hud.Amber,
+                    fontSize = 10.sp,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(5.dp))
+                        .background(Color.Black.copy(alpha = 0.72f))
+                        .border(1.dp, Hud.Amber.copy(alpha = 0.7f), RoundedCornerShape(5.dp))
+                        .clickable { onSelectOnlineSource(nextSrc) }
+                        .padding(horizontal = 7.dp, vertical = 4.dp),
+                )
+            }
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(5.dp))
-                    .background(Color.Black.copy(alpha = 0.68f))
-                    .border(
-                        1.dp,
-                        if (muted) Hud.Line else Hud.Amber,
-                        RoundedCornerShape(5.dp),
-                    )
+                    .background(Color.Black.copy(alpha = 0.72f))
+                    .border(1.dp, if (muted) Hud.Line else Hud.Amber, RoundedCornerShape(5.dp))
                     .clickable(onClick = onToggleMute)
-                    .padding(horizontal = 8.dp, vertical = 4.dp),
+                    .padding(horizontal = 7.dp, vertical = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Icon(
                     imageVector = if (muted) Icons.AutoMirrored.Filled.VolumeOff else Icons.AutoMirrored.Filled.VolumeUp,
                     contentDescription = "切换静音或原声",
                     tint = if (muted) Hud.TextSecondary else Hud.Amber,
-                    modifier = Modifier.size(14.dp),
+                    modifier = Modifier.size(13.dp),
                 )
-                Spacer(Modifier.width(4.dp))
+                Spacer(Modifier.width(3.dp))
                 Text(
                     text = if (muted) "静音" else "原声",
                     color = if (muted) Hud.TextSecondary else Hud.Amber,
@@ -810,49 +837,22 @@ private fun ClozeVideoHeader(
                     fontWeight = FontWeight.Bold,
                 )
             }
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(5.dp))
-                    .background(Color.Black.copy(alpha = 0.68f))
-                    .border(1.dp, Hud.Line, RoundedCornerShape(5.dp))
-                    .clickable {
-                        player?.seekTo(scene.loopStartMs)
-                        player?.play()
-                    }
-                    .padding(horizontal = 6.dp, vertical = 4.dp),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(
-                    Icons.Filled.Replay,
-                    contentDescription = "重播片段",
-                    tint = Hud.TextPrimary,
-                    modifier = Modifier.size(14.dp),
-                )
+            if (useLocal) {
+                Box(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(5.dp))
+                        .background(Color.Black.copy(alpha = 0.72f))
+                        .border(1.dp, Hud.Line, RoundedCornerShape(5.dp))
+                        .clickable {
+                            player?.seekTo(scene.loopStartMs)
+                            player?.play()
+                        }
+                        .padding(horizontal = 6.dp, vertical = 4.dp),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(Icons.Filled.Replay, "重播", tint = Hud.TextPrimary, modifier = Modifier.size(13.dp))
+                }
             }
-        }
-
-        if (!isPlaying) {
-            Box(
-                Modifier
-                    .align(Alignment.Center)
-                    .size(44.dp)
-                    .clip(CircleShape)
-                    .background(Color.Black.copy(alpha = 0.6f))
-                    .border(1.dp, Hud.Amber, CircleShape),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(Icons.Filled.PlayArrow, null, tint = Hud.Amber, modifier = Modifier.size(26.dp))
-            }
-        } else if (!isPreview) {
-            Icon(
-                Icons.Filled.Pause,
-                contentDescription = null,
-                tint = Color.White.copy(alpha = 0.4f),
-                modifier = Modifier
-                    .align(Alignment.BottomEnd)
-                    .padding(8.dp)
-                    .size(16.dp),
-            )
         }
     }
 }
@@ -1016,8 +1016,8 @@ private fun FlashcardFront(
         modifier = Modifier.fillMaxSize(),
     ) {
         Column(Modifier.fillMaxSize()) {
-            // 上半部：名场面战术视觉截图
-            TacticalSceneArtwork(
+            // 上半部：真实官方比赛名场面实拍截图
+            SceneRealThumbnail(
                 scene = entry.scene,
                 modifier = Modifier
                     .fillMaxWidth()

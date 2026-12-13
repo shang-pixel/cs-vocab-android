@@ -8,11 +8,18 @@ import kotlinx.serialization.json.Json
 /** assets/scenes.json 的根节点 */
 @Serializable
 data class SceneDeck(
-    val version: Int = 2,
+    val version: Int = 3,
     val scenes: List<HighlightScene> = emptyList(),
 )
 
-/** 一个“名场面”：视频片段 + Killfeed 信息 + 英文解说原句 + 四六级核心词（含解说/报点/战队） */
+/** 视频播放源模式：B站官方原声（国内直连） / YouTube官方频道 / 本地导入MP4（Media3 离线精听） */
+enum class VideoSourceMode(val label: String) {
+    BILIBILI("B站原声"),
+    YOUTUBE("YouTube"),
+    LOCAL("本地原片"),
+}
+
+/** 一个“名场面”：官方原声视频源 + 真实比赛封面 + Killfeed 信息 + 英文解说与四六级核心词 */
 @Serializable
 data class HighlightScene(
     val id: String,
@@ -22,12 +29,15 @@ data class HighlightScene(
     val player: String,            // 选手：donk
     val team: String,              // 战队：Team Spirit
     val map: String,               // 地图：Mirage
-    val calloutZone: String = "",  // 关键交火报点：PALACE / CONNECTOR
-    val stage: String,             // 阶段：Playoffs vs HEROIC
+    val calloutZone: String = "",  // 关键交火报点：PALACE · CONNECTOR
+    val stage: String,             // 阶段：Elimination Stage vs HEROIC
     val weapon: String,            // 武器：AK-47 / AWP / DEAGLE / DEFUSE
-    val videoUrl: String,          // 视频地址（http/https/android.resource 均可）
-    val loopStartMs: Long,         // 片段循环起点（毫秒）
-    val loopEndMs: Long,           // 片段循环终点（毫秒）
+    val bilibiliBvid: String = "", // 实测可用的 B 站原声解说 BV 号（国内直连）
+    val youtubeId: String = "",    // 实测可嵌入的 YouTube 官方频道视频 ID
+    val thumbnailUrl: String = "", // 真实比赛视频封面截图 URL（hdslb CDN，国内直连）
+    val videoUrl: String = "",     // 可选自定义直链/本地 URI
+    val loopStartMs: Long = 0L,    // 本地 Media3 片段循环起点（毫秒）
+    val loopEndMs: Long = 15000L,  // 本地 Media3 片段循环终点（毫秒）
     val commentary: String,        // 英文解说原句
     val translation: String,       // 中文翻译
     val sourceNote: String = "",   // 语料来源说明

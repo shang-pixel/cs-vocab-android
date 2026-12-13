@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "scenes": [
     {
       "id": "mlg-columbus-2016-coldzera-mirage",
@@ -12,9 +12,9 @@
       "calloutZone": "B APARTMENTS · VAN",
       "stage": "Semi-final vs Team Liquid",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_01_mirage.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 14571,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Team Liquid push B Apartments as coldzera is desperate now — he jumps from the van — OH MY GOD! An absolutely incredible double kill in mid-air! That is the most spectacular shot of the entire tournament, and the crowd in Columbus is going insane!",
       "translation": "Team Liquid 强攻 B 公寓（B 二楼），coldzera 已被逼入绝境——他从面包车旁起跳——我的天！空中跳狙双杀，简直不可思议！这是整届赛事最精彩的一枪，哥伦布的观众已经疯了！",
       "sourceNote": "据经典赛事解说改编，融入地图报点与战队名词汇",
@@ -111,7 +111,10 @@
           "memoryTip": "in(不) + sane(神志清醒的) → 疯狂的。哥伦布场馆观众席起立尖叫，“the crowd is going insane”——全场沸腾失控。",
           "example": "The arena went completely insane after the jumping double."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1S24y1U7sQ",
+      "youtubeId": "cjOVXdarUTs",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/773de3a05ad439e05f798294524a3402d259f661.jpg"
     },
     {
       "id": "pw-shanghai-2024-donk-mirage",
@@ -124,9 +127,9 @@
       "calloutZone": "PALACE · CONNECTOR · JUNGLE",
       "stage": "Elimination Stage vs HEROIC",
       "weapon": "AK-47",
-      "videoUrl": "asset:///videos/clip_02_mirage.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 13526,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Team Spirit are down to one against HEROIC! donk sneaks past Jungle and Connector, unleashing a relentless burst from Palace — five targets dropped in seconds! A phenomenal 1v5 clutch in Shanghai that leaves the arena stunned!",
       "translation": "Team Spirit 面对 HEROIC 只剩最后一人！donk 悄然绕过丛林与连接，从 A 宫殿（A 二楼）打出毫不留情的扫射——数秒内五人全灭！上海 Major 现象级 1v5 残局让全场彻底震撼！",
       "sourceNote": "2024 上海 Major 经典 1v5 改编，含 Mirage 三大高频报点与双战队名",
@@ -225,7 +228,10 @@
           "memoryTip": "联想游戏里的“眩晕控制（stun）”和闪光弹致盲效果！上海梅奔场馆万名观众被这记 1v5 打得集体 stunned（目瞪口呆）。",
           "example": "The sudden 1v5 ace left the Shanghai arena completely stunned."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1AwqVY6EFy",
+      "youtubeId": "Z4bY8ybSl5Q",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/4e439c3dd151fa364324d234f3e2526b5737ac4d.jpg"
     },
     {
       "id": "blast-austin-2025-zywoo-inferno",
@@ -238,9 +244,9 @@
       "calloutZone": "BALCONY · LIBRARY · ARCH",
       "stage": "Grand Final vs The MongolZ",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_03_inferno.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 11697,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Team Vitality lock down Balcony and Library with surgical discipline! ZywOo holds the Arch angle without blinking, maintaining total supremacy to clinch an unprecedented trophy run in Austin!",
       "translation": "Team Vitality 以手术刀般的纪律锁死阳台与书房！ZywOo 纹丝不动架死拱门枪线，保持绝对统治力，在奥斯汀拿下史无前例的连冠王朝！",
       "sourceNote": "2025 奥斯汀 Major 夺冠王朝改编，含 Inferno 经典 A 点三报点与 Vitality 战队名",
@@ -328,7 +334,10 @@
           "memoryTip": "un(无) + pre(之前) + ced(走，同 precede) + ented → 以前从未走过的 → 史无前例的。六级阅读与翻译最高频长难词之一！",
           "example": "Their consecutive tournament streak was an unprecedented feat."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1tuK4zXEVa",
+      "youtubeId": "2GeYxpuibiE",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/d1af97a04da89bbb129c253aad28840aad89620d.jpg"
     },
     {
       "id": "iem-katowice-2024-donk-anubis",
@@ -341,9 +350,9 @@
       "calloutZone": "CANAL · TEMPLE",
       "stage": "Grand Final vs FaZe Clan",
       "weapon": "AK-47",
-      "videoUrl": "asset:///videos/clip_04_anubis.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 10927,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Sliding out of Canal into Temple, donk dismantles FaZe with sheer aggression! No defender can withstand this ferocious entry pace — a terrifying breakout masterpiece in Katowice!",
       "translation": "从水下运河滑步切入神庙，donk 以纯粹的进攻侵略性将 FaZe 彻底拆解！没有任何防守者能抵挡这股凶猛的突破节奏——卡托维兹令人胆寒的封神首秀！",
       "sourceNote": "2024 卡托维兹 1.70 Rating 震撼首秀改编，含 Anubis 水下/神庙报点",
@@ -436,7 +445,10 @@
           "memoryTip": "terr(恐惧，同 terrorist 匪徒 / terror 恐怖) + ify(使) + ing → 让人胆寒的。1.70 Rating 夺冠让整个 CS2 职业圈直呼 terrifying。",
           "example": "Facing his AK-47 in an open duel is a terrifying prospect."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1dJ4m1Y77a",
+      "youtubeId": "JyppNmeXZAY",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/83d93129fda131df1157943699845ce91a6eac3c.jpg"
     },
     {
       "id": "pgl-copenhagen-2024-jl-ancient",
@@ -449,9 +461,9 @@
       "calloutZone": "B CAVE · LANE",
       "stage": "Playoffs vs Eternal Fire / FaZe",
       "weapon": "AK-47",
-      "videoUrl": "asset:///videos/clip_05_ancient.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 10871,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Emerging from the dark Cave with Eternal conviction, jL refuses to surrender the first CS2 Major! Against overwhelming odds, NAVI defy every skeptical prediction in Copenhagen!",
       "translation": "怀着永恒的信念从幽暗黑屋（洞穴）冲出，jL 拒绝交出首届 CS2 Major！面对悬殊劣势，NAVI 在哥本哈根粉碎所有质疑的预测！",
       "sourceNote": "2024 首届 CS2 Major 黑马逆袭改编，含 Ancient 黑屋报点与 Eternal Fire 战队名",
@@ -544,7 +556,10 @@
           "memoryTip": "六级阅读“作者态度题”头号高频选项词！赛前解说台几乎全员对新阵容 NAVI 持 skeptical（怀疑）态度，结果惨遭打脸。",
           "example": "Many fans were skeptical about the international roster at first."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1bC411V7aj",
+      "youtubeId": "TSmgAT_5dF0",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/ef4ddeebcc0025c796c1edf4fd6856695c2c00f3.jpg"
     },
     {
       "id": "blast-paris-2023-zywoo-nuke",
@@ -557,9 +572,9 @@
       "calloutZone": "VENT · RAMP",
       "stage": "Grand Final vs GamerLegion",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_06_nuke.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 13176,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Dropping cleanly through the Vent onto Ramp, ZywOo remains completely composed as Vitality execute a flawless retake! Such a dominant display before Paris — we are witnessing a glorious triumph that closes an entire era!",
       "translation": "利落穿过管道落到铁板（斜坡），Vitality 执行无懈可击的回防，ZywOo 全程沉着冷静！巴黎主场统治级表现——我们正见证为整个时代画上句号的凯旋！",
       "sourceNote": "2023 巴黎 CS:GO 终章 Major 改编，含 Nuke 管道与铁板斜坡报点",
@@ -684,7 +699,10 @@
           "memoryTip": "CS 电竞圈高频词：Astralis era（A 队王朝）、CS:GO era（CS:GO 时代）。短短 3 个字母，四六级作文万能词。",
           "example": "The Paris Major marked the glorious finale of the CS:GO era."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1Rd4y1Z74s",
+      "youtubeId": "8peaeECnDz8",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/0bd3e53f8c7917901f3df07ba2cde9f46369fc55.png"
     },
     {
       "id": "iem-rio-2022-jame-dust2",
@@ -697,9 +715,9 @@
       "calloutZone": "UPPER TUNNEL · A LONG PIT",
       "stage": "Playoffs vs FURIA / HEROIC",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_07_dust2.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 10502,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Facing the roaring fury of Rio outside Upper Tunnel, Jame calculates every angle from the Pit with cold patience! His Imperial control of economy turns restraint into a Major crown!",
       "translation": "在 B 洞（上隧道）外顶住里约如雷的狂怒主场上呼海啸，Jame 在 A 大坑冷静算尽每个角度！帝国般的经济掌控把克制保枪化作了 Major 桂冠！",
       "sourceNote": "2022 里约 Major 经典 Jame Time 改编，含 Dust2 报点与 FURIA / Imperial 战队词",
@@ -780,7 +798,10 @@
           "memoryTip": "re(回) + strain(拉紧) + t → 把冲动拉回来 → 克制。别人上头乱冲时，Jame 靠极致 restraint 保住大狙赢下整场 Major。",
           "example": "Saving the AWP required remarkable tactical restraint."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1aW4y1x7vc",
+      "youtubeId": "i4uZCFZ55R4",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/6c7befd0feb070ab7635766824c6d6db61029ec2.jpg"
     },
     {
       "id": "pgl-antwerp-2022-ropz-nuke",
@@ -793,9 +814,9 @@
       "calloutZone": "LOBBY · SQUEAKY",
       "stage": "Grand Final vs NAVI",
       "weapon": "AK-47",
-      "videoUrl": "asset:///videos/clip_08_nuke.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 11662,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Creeping silently out of Lobby, ropz unravels the complexity of NAVI's defense with impeccable timing! His calculated lurk breaks the deadlock in overtime, propelling FaZe to an unforgettable breakthrough!",
       "translation": "悄无声息潜出大厅，ropz 以无懈可击的时机拆解了 NAVI 复杂的防守体系！这波精妙摸背在加时打破僵局，将 FaZe 推向难忘的突破夺冠！",
       "sourceNote": "2022 安特卫普 Major FaZe 银河战舰首冠改编，含 Nuke 大厅报点与 Complexity 战队名",
@@ -893,7 +914,10 @@
           "memoryTip": "break(打破) + through(穿过) → 突破重围！karrigan 苦等十年终于在安特卫普实现国际纵队的首冠 breakthrough。",
           "example": "Winning Antwerp was a historic breakthrough for international rosters."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1iY4y167Nj",
+      "youtubeId": "DviO2W_EAEg",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/b538a5558f4b98b56e7e00ba0f79f06b8aad2be9.jpg"
     },
     {
       "id": "pgl-stockholm-2021-s1mple-nuke",
@@ -906,9 +930,9 @@
       "calloutZone": "A HEAVEN · OUTSIDE",
       "stage": "Grand Final vs G2",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_09_nuke.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 11056,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "s1mple anticipates every single move, he eliminates two with surgical precision, and Natus Vincere are on the verge of claiming the Major! This is a performance that will define his legacy!",
       "translation": "s1mple 预判了对手的每一步，以手术刀般的精准连杀两人，NAVI 已经站在捧起 Major 奖杯的边缘！这是一场将定义他职业生涯传奇的表现！",
       "sourceNote": "2021 斯德哥尔摩 Major 一图未丢夺冠改编，含 Legacy 战队同名词",
@@ -1004,7 +1028,10 @@
           "memoryTip": "【战队名+解说双记】既指巴西 Major 参赛队 Legacy（传承战队），也是 s1mple 捧起斯德哥尔摩奖杯后铸就的“职业传奇（legacy）”！",
           "example": "Winning undefeated cemented his legacy among the all-time greats."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1qq4y137Qu",
+      "youtubeId": "W9vQeyReVH4",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/b0c907e6319a37fea6d8291b74d7ce3fc2b253a1.jpg"
     },
     {
       "id": "eleague-boston-2018-cloud9-inferno",
@@ -1017,9 +1044,9 @@
       "calloutZone": "BOILER · RUINS",
       "stage": "Grand Final vs FaZe",
       "weapon": "AWP",
-      "videoUrl": "asset:///videos/clip_10_inferno.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 11432,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Holding near Boiler and Ruins under enormous pressure in double overtime, Cloud9 stay calm as the bomb is defused! With pure passion, they have achieved a historic victory for North America!",
       "translation": "双加时在锅炉房与棺材废墟旁顶住巨大压力，Cloud9 沉着冷静完成拆包！凭借纯粹的激情，他们为北美赢下了载入史册的胜利！",
       "sourceNote": "2018 波士顿 Major 双加时封神战改编，含 Inferno 锅炉房/废墟报点与 Passion UA 战队词",
@@ -1135,7 +1162,10 @@
           "memoryTip": "vict(征服) + ory → 胜利。拆包完成全员举起 V 字手势，波士顿主场沸腾。",
           "example": "The dramatic victory cemented Cloud9's place in Major history."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1J34y1R7zr",
+      "youtubeId": "ri5zxSy_9yM",
+      "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/45e0deb9c6720b432ab9f904a1c0241064cab72b.jpg"
     },
     {
       "id": "dh-london-2015-happy-inferno",
@@ -1148,9 +1178,9 @@
       "calloutZone": "BANANA · ALLEY",
       "stage": "Grand Final vs TSM",
       "weapon": "DEAGLE",
-      "videoUrl": "asset:///videos/clip_11_inferno.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 11107,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Stepping down the Alley with a Desert Eagle, Happy unleashes a devastating sequence of headshots! Five consecutive kills through the smoke — sheer chaos shattering enemy momentum in an astonishing ace!",
       "translation": "手持沙漠之鹰踏入狭长小巷（香蕉道），Happy 打出一连串毁灭性爆头！穿烟五连杀——现场一片混乱，用一场令人震惊的五杀彻底击碎对手势头！",
       "sourceNote": "2015 伦敦香蕉道沙鹰穿烟五杀改编，含 Alley 小巷报点",
@@ -1251,7 +1281,10 @@
           "memoryTip": "同源词 stun（击晕）→ 像被惊雷劈懵一样！沙鹰穿烟五杀，连对手都愣在座位上。",
           "example": "Fans watched in disbelief at the astonishing eco-round ace."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1ZM4y1M7Zt",
+      "youtubeId": "nO5Z9J_d0p4",
+      "thumbnailUrl": "https://i2.hdslb.com/bfs/archive/e295906fb0f72e4ae2648e0ee22da253cf6fde6f.jpg"
     },
     {
       "id": "esl-cologne-2014-olofmeister-overpass",
@@ -1264,9 +1297,9 @@
       "calloutZone": "FOUNTAIN · B SITE",
       "stage": "Semi-final vs Dignitas",
       "weapon": "DEFUSE",
-      "videoUrl": "asset:///videos/clip_12_overpass.mp4",
-      "loopStartMs": 1200,
-      "loopEndMs": 12572,
+      "videoUrl": "",
+      "loopStartMs": 0,
+      "loopEndMs": 15000,
       "commentary": "Past the Fountain as flames are consuming the bombsite, olofmeister refuses to hesitate! With extraordinary courage like a rising Aurora, he makes the ultimate sacrifice to secure a critical round — an immortal moment!",
       "translation": "越过游乐园喷泉，烈焰正在吞噬包点，但 olofmeister 毫不犹豫！怀着如极光般耀眼的非凡勇气，他做出终极牺牲拿下关键一分——永载史册的不朽瞬间！",
       "sourceNote": "2014 科隆 Major 火中强拆经典改编，含 Overpass 喷泉报点与 Aurora 战队名",
@@ -1384,7 +1417,10 @@
           "memoryTip": "im(不) + mort(死亡，同 mortal 凡人) + al → 永生不朽。Overpass B 包点的火中拆包涂鸦让这一幕永远 immortal。",
           "example": "Valve honored the play with an immortal graffiti on Overpass."
         }
-      ]
+      ],
+      "bilibiliBvid": "BV1T4411v7Cz",
+      "youtubeId": "Rd3Uc8Nr0vA",
+      "thumbnailUrl": "https://i1.hdslb.com/bfs/archive/4be359042c8ba7fbd709c00036f6feb482a9749d.jpg"
     }
   ]
 }

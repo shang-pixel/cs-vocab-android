@@ -14,6 +14,7 @@ import com.csvocab.app.data.MasteryStatus
 import com.csvocab.app.data.RoomVocabRepository
 import com.csvocab.app.data.SceneRepository
 import com.csvocab.app.data.StudyStats
+import com.csvocab.app.data.VideoSourceMode
 import com.csvocab.app.data.VocabProgressRepository
 import com.csvocab.app.data.VocabWord
 import com.csvocab.app.data.WordCategory
@@ -44,6 +45,10 @@ class VocabStateHolder(
     var currentIndex by mutableIntStateOf(0)
         private set
 
+    /** 全局偏好的在线原声源（默认 B 站国内直连，可一键切 YouTube） */
+    var preferredOnlineSource by androidx.compose.runtime.mutableStateOf(VideoSourceMode.BILIBILI)
+        private set
+
     val sceneStatus = mutableStateMapOf<String, MasteryStatus>()
     val wordStatus = mutableStateMapOf<String, MasteryStatus>()
     val dailyStats = mutableStateMapOf<String, DailyStudyRecord>()
@@ -57,6 +62,12 @@ class VocabStateHolder(
             wordStatus.putAll(snap.wordStatuses)
             dailyStats.putAll(snap.dailyStats)
             videoOverrides.putAll(snap.videoOverrides)
+        }
+    }
+
+    fun selectOnlineSource(mode: VideoSourceMode) {
+        if (mode == VideoSourceMode.BILIBILI || mode == VideoSourceMode.YOUTUBE) {
+            preferredOnlineSource = mode
         }
     }
 

@@ -24,8 +24,8 @@ android {
         applicationId = "com.csvocab.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "2.0.1"
+        versionCode = 4
+        versionName = "2.1.0"
     }
 
     signingConfigs {
@@ -67,8 +67,8 @@ android {
         warningsAsErrors = false
     }
     androidResources {
-        // 离线视频与爆头音效不压缩打包，确保 Media3 AssetDataSource 秒开且拖动无延迟
-        noCompress += listOf("mp4", "mp3")
+        // 爆头音效不压缩打包，SoundPool 加载零延迟
+        noCompress += listOf("mp3")
     }
     packaging {
         resources {
