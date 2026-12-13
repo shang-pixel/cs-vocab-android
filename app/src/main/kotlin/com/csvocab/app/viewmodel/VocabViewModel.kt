@@ -47,6 +47,7 @@ class VocabStateHolder(
     val sceneStatus = mutableStateMapOf<String, MasteryStatus>()
     val wordStatus = mutableStateMapOf<String, MasteryStatus>()
     val dailyStats = mutableStateMapOf<String, DailyStudyRecord>()
+    val videoOverrides = mutableStateMapOf<String, String>()
 
     init {
         scope.launch(ioDispatcher) {
@@ -55,7 +56,23 @@ class VocabStateHolder(
             sceneStatus.putAll(snap.sceneStatuses)
             wordStatus.putAll(snap.wordStatuses)
             dailyStats.putAll(snap.dailyStats)
+            videoOverrides.putAll(snap.videoOverrides)
         }
+    }
+
+    fun effectiveVideoUrl(scene: HighlightScene): String =
+        videoOverrides[scene.id] ?: scene.videoUrl
+
+    fun hasCustomVideo(scene: HighlightScene): Boolean =
+        !videoOverrides[scene.id].isNullOrBlank()
+
+    fun setCustomVideo(sceneId: String, uri: String?) {
+        if (uri.isNullOrBlank()) {
+            videoOverrides.remove(sceneId)
+        } else {
+            videoOverrides[sceneId] = uri
+        }
+        scope.launch(ioDispatcher) { repository.saveVideoOverride(sceneId, uri) }
     }
 
     val currentScene: HighlightScene? get() = scenes.getOrNull(currentIndex)

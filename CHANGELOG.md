@@ -2,6 +2,13 @@
 
 All notable changes to **CS Vocab (`cs-vocab-android`)** are documented in this file.
 
+## [2.0.1] - 2026-12-13
+
+### Fixed & Improved
+- **彻底修复全视频无法播放的问题**：原在线样片域名 `storage.googleapis.com` 返回 HTTP 403 且国内无法直连。现已为全部 12 场名场面内置标准 **H.264 + AAC 16:9 离线战术回放 MP4 视频**（含地图动态交火轨迹、音频波形、Killfeed 击杀播报与真实英语解说配音音轨），通过 Media3 `asset:///` 协议且关闭 APK 压缩打包，实现 **0 延迟、100% 离线秒播**。
+- **播放器兼容升级**：`PlayerView` 切换为 `TextureView` 渲染模式，消除圆角裁剪、底部抽屉遮罩及国产 ROM 下的黑屏穿透问题。
+- **支持一键导入本地比赛视频**：播放器右上角新增「换视频」按钮，可选取手机本地真实 CS 赛事 MP4 片段并写入 Room `scene_video_overrides` 表永久绑定（含 `MIGRATION_1_2` 无损升级迁移，覆盖安装保留全部学习进度）。
+
 ## [2.0.0] - 2026-12-13
 
 ### Added

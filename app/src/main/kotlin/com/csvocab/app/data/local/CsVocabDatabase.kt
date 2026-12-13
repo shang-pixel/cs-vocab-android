@@ -10,6 +10,8 @@ import androidx.room.PrimaryKey
 import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 
 /** 单词掌握状态持久化表（NEW 未学 / CLUTCH 复习中 / KILLED 已斩杀） */
 @Entity(tableName = "word_progress")
@@ -47,6 +49,13 @@ data class AppPreferenceEntity(
     val intValue: Int,
 )
 
+/** 用户为单个名场面自定义的本地 MP4 视频 URI 映射表（v2.0.1 新增） */
+@Entity(tableName = "scene_video_overrides")
+data class SceneVideoOverrideEntity(
+    @PrimaryKey val sceneId: String,
+    val videoUri: String,
+)
+
 @Dao
 interface VocabProgressDao {
 
@@ -82,6 +91,15 @@ interface VocabProgressDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertPref(entity: AppPreferenceEntity)
+
+    @Query("SELECT * FROM scene_video_overrides")
+    suspend fun getAllVideoOverrides(): List<SceneVideoOverrideEntity>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertVideoOverride(entity: SceneVideoOverrideEntity)
+
+    @Query("DELETE FROM scene_video_overrides WHERE sceneId = :sceneId")
+    suspend fun deleteVideoOverride(sceneId: String)
 }
 
 @Database(
@@ -90,14 +108,25 @@ interface VocabProgressDao {
         SceneProgressEntity::class,
         DailyStudyStatEntity::class,
         AppPreferenceEntity::class,
+        SceneVideoOverrideEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = false,
 )
 abstract class CsVocabDatabase : RoomDatabase() {
     abstract fun progressDao(): VocabProgressDao
 
     companion object {
+        /** v2.0.0 -> v2.0.1 无损数据库升级迁移：保留所有背词进度与每日统计 */
+        val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    "CREATE TABLE IF NOT EXISTS `scene_video_overrides` " +
+                        "(`sceneId` TEXT NOT NULL, `videoUri` TEXT NOT NULL, PRIMARY KEY(`sceneId`))"
+                )
+            }
+        }
+
         @Volatile
         private var instance: CsVocabDatabase? = null
 
@@ -107,7 +136,10 @@ abstract class CsVocabDatabase : RoomDatabase() {
                     context.applicationContext,
                     CsVocabDatabase::class.java,
                     "cs_vocab.db",
-                ).build().also { instance = it }
+                )
+                    .addMigrations(MIGRATION_1_2)
+                    .build()
+                    .also { instance = it }
             }
     }
 }

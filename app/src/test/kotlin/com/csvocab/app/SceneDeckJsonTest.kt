@@ -82,4 +82,24 @@ class SceneDeckJsonTest {
             }
         }
     }
+
+    @Test
+    fun `every offline asset video referenced by scenes json exists and is a valid MP4`() {
+        val assetsRoot = listOf(File("src/main/assets"), File("app/src/main/assets"))
+            .firstOrNull { it.exists() }
+            ?: error("Cannot find assets root")
+        val deck = SceneRepository.decode(loadAssetsJson())
+        deck.scenes.forEach { scene ->
+            assertTrue(
+                "Scene '${scene.id}' should default to offline asset:/// video, got ${scene.videoUrl}",
+                scene.videoUrl.startsWith("asset:///videos/"),
+            )
+            val relPath = scene.videoUrl.removePrefix("asset:///")
+            val mp4 = File(assetsRoot, relPath)
+            assertTrue("Missing bundled MP4: ${mp4.path}", mp4.exists() && mp4.length() > 10_000L)
+            val header = mp4.inputStream().use { ins -> ByteArray(12).also { ins.read(it) } }
+            val ftyp = String(header, 4, 4, Charsets.US_ASCII)
+            assertEquals("Invalid MP4 header in ${mp4.name}", "ftyp", ftyp)
+        }
+    }
 }

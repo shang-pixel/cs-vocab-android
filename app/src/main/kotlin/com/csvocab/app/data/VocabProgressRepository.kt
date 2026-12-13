@@ -3,6 +3,7 @@ package com.csvocab.app.data
 import com.csvocab.app.data.local.AppPreferenceEntity
 import com.csvocab.app.data.local.DailyStudyStatEntity
 import com.csvocab.app.data.local.SceneProgressEntity
+import com.csvocab.app.data.local.SceneVideoOverrideEntity
 import com.csvocab.app.data.local.VocabProgressDao
 import com.csvocab.app.data.local.WordProgressEntity
 
@@ -12,6 +13,7 @@ data class ProgressSnapshot(
     val sceneStatuses: Map<String, MasteryStatus> = emptyMap(),
     val wordStatuses: Map<String, MasteryStatus> = emptyMap(),
     val dailyStats: Map<String, DailyStudyRecord> = emptyMap(),
+    val videoOverrides: Map<String, String> = emptyMap(),
 )
 
 /** 持久化仓库抽象（生产使用 RoomVocabRepository，单测与预览使用 InMemoryVocabRepository） */
@@ -22,6 +24,7 @@ interface VocabProgressRepository {
     suspend fun saveWordStatus(word: String, status: MasteryStatus, isCorrectDelta: Int = 0, isWrongDelta: Int = 0)
     suspend fun saveSceneAndWordsStatus(sceneId: String, words: List<String>, status: MasteryStatus)
     suspend fun saveDailyRecord(record: DailyStudyRecord)
+    suspend fun saveVideoOverride(sceneId: String, uri: String?)
 }
 
 class RoomVocabRepository(
@@ -46,11 +49,13 @@ class RoomVocabRepository(
                 clozeTotalCount = e.clozeTotalCount,
             )
         }
+        val overrides = dao.getAllVideoOverrides().associate { it.sceneId to it.videoUri }
         return ProgressSnapshot(
             currentIndex = index,
             sceneStatuses = scenes,
             wordStatuses = words,
             dailyStats = daily,
+            videoOverrides = overrides,
         )
     }
 
@@ -121,6 +126,14 @@ class RoomVocabRepository(
         )
     }
 
+    override suspend fun saveVideoOverride(sceneId: String, uri: String?) {
+        if (uri.isNullOrBlank()) {
+            dao.deleteVideoOverride(sceneId)
+        } else {
+            dao.upsertVideoOverride(SceneVideoOverrideEntity(sceneId, uri))
+        }
+    }
+
     private fun parseStatus(raw: String): MasteryStatus? =
         runCatching { MasteryStatus.valueOf(raw) }.getOrNull()
 
@@ -136,10 +149,11 @@ class InMemoryVocabRepository(
     private val scenes = snapshot.sceneStatuses.toMutableMap()
     private val words = snapshot.wordStatuses.toMutableMap()
     private val daily = snapshot.dailyStats.toMutableMap()
+    private val overrides = snapshot.videoOverrides.toMutableMap()
     private var idx = snapshot.currentIndex
 
     override suspend fun loadSnapshot(): ProgressSnapshot =
-        ProgressSnapshot(idx, scenes.toMap(), words.toMap(), daily.toMap())
+        ProgressSnapshot(idx, scenes.toMap(), words.toMap(), daily.toMap(), overrides.toMap())
 
     override suspend fun saveCurrentIndex(index: Int) { idx = index }
 
@@ -167,5 +181,9 @@ class InMemoryVocabRepository(
 
     override suspend fun saveDailyRecord(record: DailyStudyRecord) {
         daily[record.dateIso] = record
+    }
+
+    override suspend fun saveVideoOverride(sceneId: String, uri: String?) {
+        if (uri.isNullOrBlank()) overrides.remove(sceneId) else overrides[sceneId] = uri
     }
 }

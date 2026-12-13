@@ -1,6 +1,6 @@
 package com.csvocab.app.ui.drill
 
-import android.view.ViewGroup
+import android.view.LayoutInflater
 import androidx.annotation.OptIn as AndroidXOptIn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -80,11 +80,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
-import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
+import com.csvocab.app.R
 import com.csvocab.app.audio.TacticalFeedbackActions
 import com.csvocab.app.data.CetLevel
 import com.csvocab.app.data.HighlightScene
@@ -306,6 +307,7 @@ fun DrillScreen(
         when (mode) {
             DrillMode.CLOZE -> ClozeTestBody(
                 entry = entry,
+                videoUrl = state.effectiveVideoUrl(entry.scene),
                 allEntries = state.allWords,
                 indexKey = index,
                 player = player,
@@ -357,6 +359,7 @@ fun DrillScreen(
 @Composable
 private fun ClozeTestBody(
     entry: WordEntry,
+    videoUrl: String,
     allEntries: List<WordEntry>,
     indexKey: Int,
     player: ExoPlayer?,
@@ -397,6 +400,7 @@ private fun ClozeTestBody(
         // 1. 顶部名场面视频区（16:9 紧凑播放，支持自动静音 / 原声切换 + 片段循环）
         ClozeVideoHeader(
             scene = entry.scene,
+            videoUrl = videoUrl,
             player = player,
             muted = muted,
             onToggleMute = { muted = !muted },
@@ -672,18 +676,22 @@ private fun ClozeTestBody(
 @Composable
 private fun ClozeVideoHeader(
     scene: HighlightScene,
+    videoUrl: String,
     player: ExoPlayer?,
     muted: Boolean,
     onToggleMute: () -> Unit,
 ) {
     val isPreview = LocalInspectionMode.current || player == null
     var isPlaying by remember { mutableStateOf(if (isPreview) true else player!!.isPlaying) }
+    var loadError by remember { mutableStateOf<String?>(null) }
+    val mediaKey = "${scene.id}::$videoUrl"
 
     if (!isPreview && player != null) {
-        LaunchedEffect(scene.id) {
-            if (player.currentMediaItem?.mediaId != scene.id) {
+        LaunchedEffect(mediaKey) {
+            loadError = null
+            if (player.currentMediaItem?.mediaId != mediaKey) {
                 player.setMediaItem(
-                    MediaItem.Builder().setMediaId(scene.id).setUri(scene.videoUrl).build()
+                    MediaItem.Builder().setMediaId(mediaKey).setUri(videoUrl).build()
                 )
                 player.prepare()
             }
@@ -698,11 +706,15 @@ private fun ClozeVideoHeader(
                 override fun onIsPlayingChanged(playing: Boolean) {
                     isPlaying = playing
                 }
+
+                override fun onPlayerError(error: PlaybackException) {
+                    loadError = "回放异常：${error.errorCodeName}"
+                }
             }
             player.addListener(l)
             onDispose { player.removeListener(l) }
         }
-        LaunchedEffect(player, scene.id) {
+        LaunchedEffect(player, mediaKey) {
             while (isActive) {
                 val pos = player.currentPosition
                 if (pos >= scene.loopEndMs || pos < scene.loopStartMs - 400) {
@@ -722,7 +734,16 @@ private fun ClozeVideoHeader(
             .background(Color.Black)
             .clickable {
                 if (!isPreview && player != null) {
-                    if (player.isPlaying) player.pause() else player.play()
+                    if (loadError != null) {
+                        loadError = null
+                        player.setMediaItem(MediaItem.Builder().setMediaId(scene.id).setUri(scene.videoUrl).build())
+                        player.prepare()
+                        player.play()
+                    } else if (player.isPlaying) {
+                        player.pause()
+                    } else {
+                        player.play()
+                    }
                 } else {
                     isPlaying = !isPlaying
                 }
@@ -733,14 +754,7 @@ private fun ClozeVideoHeader(
         } else {
             AndroidView(
                 factory = { ctx ->
-                    PlayerView(ctx).apply {
-                        useController = false
-                        resizeMode = AspectRatioFrameLayout.RESIZE_MODE_FIT
-                        setShutterBackgroundColor(android.graphics.Color.BLACK)
-                        layoutParams = ViewGroup.LayoutParams(
-                            ViewGroup.LayoutParams.MATCH_PARENT,
-                            ViewGroup.LayoutParams.MATCH_PARENT,
-                        )
+                    (LayoutInflater.from(ctx).inflate(R.layout.view_hud_player, null) as PlayerView).apply {
                         this.player = player
                     }
                 },
@@ -749,6 +763,17 @@ private fun ClozeVideoHeader(
                 modifier = Modifier.fillMaxSize(),
             )
             HudCornerBrackets(Modifier.fillMaxSize())
+            loadError?.let { msg ->
+                Text(
+                    text = "$msg · 点击重试",
+                    color = Hud.Amber,
+                    fontSize = 11.sp,
+                    modifier = Modifier
+                        .align(Alignment.Center)
+                        .background(Color.Black.copy(alpha = 0.72f), RoundedCornerShape(6.dp))
+                        .padding(horizontal = 10.dp, vertical = 6.dp),
+                )
+            }
         }
 
         // 右上角：静音 / 原声 一键切换按钮 + 重播按钮

@@ -9,8 +9,8 @@
 Jetpack Compose · AndroidX Media3 · Room 数据库持久化 · 听解说填空（SoundPool 爆头音效 + 震动）· 3D 翻转闪卡
 
 <p>
-  <a href="https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.0/CS-Vocab-v2.0.0-release.apk">
-    <img src="https://img.shields.io/badge/直接下载%20v2.0.0%20APK-2.4%20MB%20轻量直装-DE9B35?style=for-the-badge&logo=android&logoColor=white" alt="直接下载 APK" />
+  <a href="https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.1/CS-Vocab-v2.0.1-release.apk">
+    <img src="https://img.shields.io/badge/直接下载%20v2.0.1%20APK-9.5%20MB%20全离线秒播-DE9B35?style=for-the-badge&logo=android&logoColor=white" alt="直接下载 APK" />
   </a>
 </p>
 
@@ -44,8 +44,8 @@ Jetpack Compose · AndroidX Media3 · Room 数据库持久化 · 听解说填空
 
 ## 📥 直接下载安装 APK
 
-- **直链下载（推荐，仅 ~2.4 MB，R8 压缩已签名，Android 8.0+ 手机可直接安装）**：
-  👉 **[CS-Vocab-v2.0.0-release.apk](https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.0/CS-Vocab-v2.0.0-release.apk)**
+- **直链下载（推荐，9.5 MB，内置 12 条全离线 H.264+AAC 英语解说战术回放 MP4，断网/国内网络秒播，Android 8.0+ 直接安装）**：
+  👉 **[CS-Vocab-v2.0.1-release.apk](https://github.com/shang-pixel/cs-vocab-android/releases/download/v2.0.1/CS-Vocab-v2.0.1-release.apk)**
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/shang-pixel/cs-vocab-android/releases)
 
 ---

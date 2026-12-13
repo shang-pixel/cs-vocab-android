@@ -1,6 +1,9 @@
 package com.csvocab.app.ui.listen
 
-import android.view.ViewGroup
+import android.content.Intent
+import android.view.LayoutInflater
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.OptIn as AndroidXOptIn
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -43,6 +46,7 @@ import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.FolderOpen
 import androidx.compose.material.icons.filled.GpsFixed
 import androidx.compose.material.icons.filled.HourglassBottom
 import androidx.compose.material.icons.filled.Pause
@@ -79,6 +83,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -91,8 +96,8 @@ import androidx.media3.common.PlaybackParameters
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
-import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
+import com.csvocab.app.R
 import com.csvocab.app.data.HighlightScene
 import com.csvocab.app.data.MasteryStatus
 import com.csvocab.app.data.VocabWord
@@ -118,6 +123,20 @@ fun ListenScreen(
     onWordClick: (VocabWord) -> Unit,
 ) {
     val scene = state.currentScene ?: return
+    val context = LocalContext.current
+    val videoPicker = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument(),
+    ) { uri ->
+        if (uri != null) {
+            runCatching {
+                context.contentResolver.takePersistableUriPermission(
+                    uri,
+                    Intent.FLAG_GRANT_READ_URI_PERMISSION,
+                )
+            }
+            state.setCustomVideo(scene.id, uri.toString())
+        }
+    }
 
     DisposableEffect(player) {
         player?.volume = 1f
@@ -129,7 +148,11 @@ fun ListenScreen(
         HudVideoPlayer(
             player = player,
             scene = scene,
+            videoUrl = state.effectiveVideoUrl(scene),
+            isCustomVideo = state.hasCustomVideo(scene),
             replayJumpToken = replayJumpToken,
+            onPickLocalVideo = { videoPicker.launch(arrayOf("video/*")) },
+            onResetBuiltInVideo = { state.setCustomVideo(scene.id, null) },
         )
 
         // ── 12 场名场面横向快速切换条（含近五年 CS2 标识） ──
@@ -294,7 +317,11 @@ private fun SceneQuickStrip(
 fun HudVideoPlayer(
     player: ExoPlayer?,
     scene: HighlightScene,
+    videoUrl: String = scene.videoUrl,
+    isCustomVideo: Boolean = false,
     replayJumpToken: Int = 0,
+    onPickLocalVideo: () -> Unit = {},
+    onResetBuiltInVideo: () -> Unit = {},
 ) {
     val isPreview = LocalInspectionMode.current || player == null
     var isPlaying by remember { mutableStateOf(if (isPreview) true else player!!.isPlaying) }
@@ -307,13 +334,15 @@ fun HudVideoPlayer(
     var scrubbing by remember { mutableStateOf(false) }
     var scrubValue by remember { mutableFloatStateOf(0f) }
 
+    val mediaKey = "${scene.id}::$videoUrl"
+
     if (!isPreview && player != null) {
-        LaunchedEffect(scene.id, replayJumpToken) {
+        LaunchedEffect(mediaKey, replayJumpToken) {
             player.volume = 1f
-            if (player.currentMediaItem?.mediaId != scene.id) {
+            if (player.currentMediaItem?.mediaId != mediaKey) {
                 error = null
                 player.setMediaItem(
-                    MediaItem.Builder().setMediaId(scene.id).setUri(scene.videoUrl).build()
+                    MediaItem.Builder().setMediaId(mediaKey).setUri(videoUrl).build()
                 )
                 player.prepare()
             }
@@ -386,14 +415,7 @@ fun HudVideoPlayer(
             } else {
                 AndroidView(
                     factory = { ctx ->
-                        PlayerView(ctx).apply {
-                            useController = false
-                            resizeMode = AspectRatioFrameLayout.RESIZE_MODE_FIT
-                            setShutterBackgroundColor(android.graphics.Color.BLACK)
-                            layoutParams = ViewGroup.LayoutParams(
-                                ViewGroup.LayoutParams.MATCH_PARENT,
-                                ViewGroup.LayoutParams.MATCH_PARENT,
-                            )
+                        (LayoutInflater.from(ctx).inflate(R.layout.view_hud_player, null) as PlayerView).apply {
                             this.player = player
                         }
                     },
@@ -402,41 +424,67 @@ fun HudVideoPlayer(
                     modifier = Modifier.fillMaxSize(),
                 )
                 HudCornerBrackets(Modifier.fillMaxSize())
+            }
+
+            // 右上角：导入本地视频 + 倍速切换按钮
+            val speedLabel = "${SPEED_OPTIONS[speedIndex]}x"
+            Row(
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(10.dp),
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                if (isCustomVideo) {
+                    Text(
+                        text = "恢复内置",
+                        color = Hud.CtBlue,
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(3.dp))
+                            .background(Color.Black.copy(alpha = 0.68f))
+                            .border(1.dp, Hud.CtBlue, RoundedCornerShape(3.dp))
+                            .clickable(onClick = onResetBuiltInVideo)
+                            .padding(horizontal = 6.dp, vertical = 2.dp),
+                    )
+                }
+                Row(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(3.dp))
+                        .background(Color.Black.copy(alpha = 0.68f))
+                        .border(1.dp, Hud.Line, RoundedCornerShape(3.dp))
+                        .clickable(onClick = onPickLocalVideo)
+                        .padding(horizontal = 6.dp, vertical = 2.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(
+                        Icons.Filled.FolderOpen,
+                        contentDescription = "换本地视频",
+                        tint = Hud.Amber,
+                        modifier = Modifier.size(11.dp),
+                    )
+                    Spacer(Modifier.width(3.dp))
+                    Text("换视频", color = Hud.TextPrimary, fontSize = 10.sp, fontWeight = FontWeight.Medium)
+                }
                 Text(
-                    text = "● REPLAY  ${scene.weapon}",
-                    color = Hud.Amber,
+                    text = speedLabel,
+                    color = if (speedIndex != 1) Hud.Amber else Hud.TextPrimary,
                     fontFamily = Hud.Mono,
                     fontSize = 10.sp,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .padding(10.dp)
-                        .background(Color.Black.copy(alpha = 0.62f), RoundedCornerShape(3.dp))
+                        .clip(RoundedCornerShape(3.dp))
+                        .background(Color.Black.copy(alpha = 0.68f))
+                        .border(
+                            width = 1.dp,
+                            color = if (speedIndex != 1) Hud.Amber else Hud.Line,
+                            shape = RoundedCornerShape(3.dp),
+                        )
+                        .clickable { speedIndex = (speedIndex + 1) % SPEED_OPTIONS.size }
                         .padding(horizontal = 6.dp, vertical = 2.dp),
                 )
             }
-
-            // 右上角倍速切换按钮
-            val speedLabel = "${SPEED_OPTIONS[speedIndex]}x"
-            Text(
-                text = speedLabel,
-                color = if (speedIndex != 1) Hud.Amber else Hud.TextPrimary,
-                fontFamily = Hud.Mono,
-                fontSize = 10.sp,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .padding(10.dp)
-                    .clip(RoundedCornerShape(3.dp))
-                    .background(Color.Black.copy(alpha = 0.65f))
-                    .border(
-                        width = 1.dp,
-                        color = if (speedIndex != 1) Hud.Amber else Hud.Line,
-                        shape = RoundedCornerShape(3.dp),
-                    )
-                    .clickable { speedIndex = (speedIndex + 1) % SPEED_OPTIONS.size }
-                    .padding(horizontal = 6.dp, vertical = 2.dp),
-            )
 
             if (isBuffering && error == null) {
                 CircularProgressIndicator(
@@ -477,7 +525,7 @@ fun HudVideoPlayer(
                     Spacer(Modifier.height(4.dp))
                     Text(errMsg, color = Hud.TextPrimary, fontSize = 12.sp)
                     Text(
-                        text = "点击重试",
+                        text = if (isCustomVideo) "恢复内置离线视频" else "点击重试",
                         color = Hud.Amber,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.Bold,
@@ -485,8 +533,12 @@ fun HudVideoPlayer(
                             .padding(top = 6.dp)
                             .clickable {
                                 error = null
-                                player?.prepare()
-                                player?.play()
+                                if (isCustomVideo) {
+                                    onResetBuiltInVideo()
+                                } else {
+                                    player?.prepare()
+                                    player?.play()
+                                }
                             },
                     )
                 }
